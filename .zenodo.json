@@ -1,0 +1,30 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Structural Bounds and Mirror-Profile Evidence for the Palindrome Deletion Game (Lean 4 Formalization)",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 5/5 proved main results (100%) and all 5/5 abstract claims (100%) with zero external certificates (111 compared theorems in Challenge.lean / Solution.lean; 183/183 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only): Half-Weight Theorem and O(1/sqrt(k)) density vanishing, end-stripping and shell invariance, exact recurrence P(L) = 2P(L-2) + Q(L), shell lifting and P(2k+1) >= 2^(k-1), even-length profile companion (unconditional for 2k <= 16), and pure-kernel bitmask DP verification through odd length 15 (43,690 odd words), exact census P(1)..P(15) and odd Q(7), Q(9), Q(11), Q(13), Q(15), and all six worked positions. Conjecture 6 (Mirror-Prefix Band Conjecture) remains open. Generated and checked by AI research agents. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "combinatorial games",
+    "binary words",
+    "palindromes",
+    "deletion games"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/palindrome-game",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI research agents."
+}

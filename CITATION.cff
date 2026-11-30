@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI research agents. No human mathematician has yet refereed the proof."
+title: "Structural Bounds and Mirror-Profile Evidence for the Palindrome Deletion Game (Lean 4 Formalization)"
+abstract: "Pure-kernel Lean 4.35 + Mathlib formalization covering all 5/5 proved main results and all 5/5 abstract claims (111 compared theorems in Challenge.lean / Solution.lean; 183/183 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only), including the Half-Weight Theorem, O(1/sqrt(k)) density vanishing, end-stripping and shell invariance, exponential lower bound P(2k+1) >= 2^(k-1), even-length profile companion (unconditional for 2k <= 16), and pure-kernel bitmask DP verification of the Mirror-Prefix Band Conjecture through odd length 15 (43,690 odd words), exact counts P(1)..P(15) and odd Q(7), Q(9), Q(11), Q(13), Q(15), and all six worked positions. Conjecture 6 remains open. Generated and checked by AI research agents. No human mathematician has yet refereed the proof."
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v2.0.0"
+date-released: "2026-11-29"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/palindrome-game"
+url: "https://mathdiscoveries.org/results/palindrome-game"
+keywords:
+  - "Lean 4"
+  - "formalized mathematics"
+  - "combinatorial games"
+  - "binary words"
+  - "palindromes"
+  - "deletion games"
