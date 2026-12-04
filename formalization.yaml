@@ -31,6 +31,15 @@ sources:
       verification archive). Conjecture 6 (the odd-length Mirror-Prefix Band Conjecture
       |d_j(w)| <= 1) remains explicitly open. Generated and checked by AI research agents built
       and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
+  - title: "A new measure of asymmetry of binary words"
+    authors:
+      - "Alex Ravsky"
+    id: "https://arxiv.org/abs/1004.1279"
+    type: paper
+    location: "arXiv:1004.1279 (2010)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Antagonistic letter-deletion game in Remark 3 (p. 4) ending at a palindrome or antipalindrome with move-count payoff rather than impartial win/lose play."
 
 status:
   scope: >-

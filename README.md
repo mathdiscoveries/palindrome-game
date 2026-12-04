@@ -20,3 +20,7 @@ lake build Challenge Solution
 ```
 
 Conjecture 6 (every odd-length losing word keeps $|d_j(w)| \le 1$ for all $0 \le j \le k$) remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- **Alex Ravsky**, *"A new measure of asymmetry of binary words"* (`https://arxiv.org/abs/1004.1279`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Antagonistic letter-deletion game in Remark 3 (p. 4) ending at a palindrome or antipalindrome with...
