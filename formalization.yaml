@@ -29,7 +29,7 @@ sources:
       claims unconditionally in pure-kernel Lean 4 with zero external certificates (111 compared
       theorems in this repository; 183/183 audited public declarations in the companion
       verification archive). Conjecture 6 (the odd-length Mirror-Prefix Band Conjecture
-      |d_j(w)| <= 1) remains explicitly open. Generated and checked by AI research agents built
+      |d_j(w)| <= 1) remains explicitly open. Generated and checked by AI systems built
       and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
   - title: "A new measure of asymmetry of binary words"
     authors:
@@ -58,15 +58,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 5 proved main results, the abstract inventory, and the companion manuscript."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 5 proved main results, the abstract inventory, and the companion manuscript."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization with verified GMP-bitmask DP solver, 4-state profile-band automaton, and SWAR popcount."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on any of the 5 proved main results or 5 abstract claims (zero external certificates; Conjecture 6 on the odd-length mirror-prefix band |d_j(w)| <= 1 remains explicitly open)."
