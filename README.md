@@ -35,7 +35,17 @@ Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palind
 ```bash
 lake exe cache get
 lake build PalindromeGame Challenge Solution
+lake build PalindromeGame.Sanity PalindromeGame.Verify PalindromeGame.VerifyDraft2
+lake env lean PalindromeGame/Verify.lean > axioms.out
+lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
+
+The `lake env lean` line reprints the kernel axiom report for the 175
+theorems queried in `PalindromeGame/Verify.lean`; compare it with the shipped
+`PalindromeGame/axioms.out`. The last line replays
+the Palomar Comparator check of `Challenge.lean` against `Solution.lean` for
+the theorem names in `comparator.json` (it needs the Comparator tool on
+`PATH`). The same check runs in `.github/workflows/palomar-preflight.yml`.
 
 ## Prior Work and Literature Scope
 
