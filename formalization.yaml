@@ -96,7 +96,7 @@ sources:
       - "Alex Ravsky"
     id: "arXiv:1004.1279"
     type: paper
-    location: "Journal of Automata, Languages and Combinatorics 8(1) (2003), 71-74; arXiv:1004.1279"
+    location: "Journal of Automata, Languages and Combinatorics 8(1) (2003), 71-74; arXiv:1004.1279 (2010)"
     relationship: background
     author_endorsement: not-contacted
     note: "Read in full (4-page PDF including Remark 3). Counts minimum single-letter deletions to a palindrome or antipalindrome and sketches a move-count antagonistic game."
