@@ -18,15 +18,15 @@ Unconditional pure-kernel Lean 4 proofs (standard 3 axioms ONLY) of:
 
 - **Exhaustive Conjecture Verification (`L ≤ 15`):** `PalindromeProfileConjectureAt k` holds for
   every `k ≤ 7` (all odd binary words of lengths `1, 3, 5, 7, 9, 11, 13, 15`), and hence the
-  Even Companion (S4) holds unconditionally at every even length `2k ≤ 16`.
+  Even Companion holds unconditionally at every even length `2k ≤ 16`.
 - **Exact Losing Word Counts (`L = 1..15`):** `P(1)..P(15) = 0, 0, 0, 2, 0, 22, 4, 122, 24, 606,
-  84, 2854, 256, 12810, 708`, matching `census.out`.
+  84, 2854, 256, 12810, 708`.
 - **Exact Classifications at Lengths 4 and 7:** Length 4 has exact losing set `{0011, 1100}`;
   length 7 has exact losing set `{0010001, 1000100, 1101110, 0111011}`.
-- **Shell Theorem & Exponential Lower Bound (YE03 Lower Half):** For each of the 4 length-7
+- **Shell Theorem & Exponential Lower Bound:** For each of the 4 length-7
   losing cores `c` and every binary word `X`, `X ++ c ++ X.reverse` is losing, and for every
   `k ≥ 3`, `2 ^ (k - 1) ≤ losingCount (2 * k + 1)`.
-- **All Worked Examples from the Post and Dossier:**
+- **Worked Examples:**
   - `0010001`: losing, profile `[0, -1, -1, 0]`, 2 mismatched pairs, and all 4 moves with
     explicit palindromic replies.
   - `0000011`: winning, profile `[0, -1, -2, -2]`, no 1-move win to a palindrome, middle
@@ -45,7 +45,7 @@ Unconditional pure-kernel Lean 4 proofs (standard 3 axioms ONLY) of:
 
 namespace PalindromeGame
 
-/-! ### Explicit binary words from the post and dossier -/
+/-! ### Explicit binary words for worked examples -/
 
 /-- `0011` (length 4, losing). -/
 def w0011 : List Bool := [false, false, true, true]
@@ -246,10 +246,10 @@ private theorem batch_parts :
   rcases h with ⟨⟨⟨⟨h1, h2⟩, h3⟩, h4⟩, h5⟩
   exact ⟨h1, h2, h3, h4, h5⟩
 
-/-! ### Exhaustive pure-kernel verification of YE02 for all odd lengths `≤ 15` -/
+/-! ### Exhaustive pure-kernel verification of the profile conjecture for all odd lengths `≤ 15` -/
 
 /-- **Exhaustive Pure-Kernel Verification (`L ≤ 15`):** The Palindrome Game Profile Conjecture
-(YE02) holds unconditionally for every odd length `2k + 1 ≤ 15` (all `k ≤ 7`, covering all
+holds unconditionally for every odd length `2k + 1 ≤ 15` (all `k ≤ 7`, covering all
 `43,690` odd-length binary words up to length 15). -/
 theorem conjecture_exhaustive_le_15 : ∀ k ≤ 7, PalindromeProfileConjectureAt k := by
   have h := batch_parts.1
@@ -266,8 +266,8 @@ theorem conjecture_exhaustive_le_15 : ∀ k ≤ 7, PalindromeProfileConjectureAt
   · exact conjectureAt_of_mask_disjoint 6 h6
   · exact conjectureAt_of_mask_disjoint 7 h7
 
-/-- **Unconditional Even Companion for `2k ≤ 16`:** Combining S4 with the exhaustive proof of
-YE02 up to length 15 yields the even companion unconditionally for every even length `2k ≤ 16`. -/
+/-- **Unconditional Even Companion for `2k ≤ 16`:** Combining the conditional even companion with the exhaustive proof
+up to length 15 yields the even companion unconditionally for every even length `2k ≤ 16`. -/
 theorem even_companion_unconditional_le_16 {k : ℕ} (hk1 : 1 ≤ k) (hk8 : k ≤ 8)
     {w : List Bool} (hw : w.length = 2 * k)
     (hprof : (∃ j ≤ k, 3 ≤ |profileDiff w j|) ∨
@@ -362,7 +362,7 @@ theorem length7_losing_iff {w : List Bool} (hw : w.length = 7) :
     · exact Or.inl (Or.inl (Or.inr rfl))
     · exact Or.inr rfl
 
-/-! ### The Shell Theorem and Exponential Lower Bound (YE03 Lower Half) -/
+/-! ### The Shell Theorem and Exponential Lower Bound -/
 
 /-- **The Shell Theorem:** For each of the four length-7 losing cores `c ∈ {0010001, 1000100,
 1101110, 0111011}` and every binary word `X`, the shelled word `X ++ c ++ X.reverse` is losing. -/
@@ -373,7 +373,7 @@ theorem shell_core_losing (X c : List Bool)
   have hlen : c.length = 7 := by rcases hc with rfl | rfl | rfl | rfl <;> rfl
   exact (length7_losing_iff hlen).mpr hc
 
-/-- **Exponential Lower Bound (YE03 Lower Half):** For every `k ≥ 3`, the number of losing
+/-- **Exponential Lower Bound:** For every `k ≥ 3`, the number of losing
 binary words of odd length `2k + 1` satisfies `P(2k + 1) ≥ 2 ^ (k - 1)`. -/
 theorem losingCount_odd_lower_bound {k : ℕ} (hk : 3 ≤ k) :
     2 ^ (k - 1) ≤ losingCount (2 * k + 1) := by
@@ -390,7 +390,7 @@ theorem losingCount_odd_lower_bound {k : ℕ} (hk : 3 ≤ k) :
     rw [hexp, pow_succ]
     omega
 
-/-! ### Worked Examples from the Post and Dossier -/
+/-! ### Worked Examples -/
 
 /-- `0010001` is losing, has profile `[0, -1, -1, 0]`, and has `2` mismatched mirror pairs. -/
 theorem w0010001_losing : IsLosing w0010001 :=

@@ -1,26 +1,48 @@
 # Structural Bounds and Mirror-Profile Evidence for the Palindrome Deletion Game
 
-Pure-kernel Lean 4.35 + Mathlib formalization covering **all 5 of 5 proved main results (100%)** and **all 5 of 5 abstract claims (100%)** with **zero external certificates** (`111` compared theorems in `Challenge.lean` / `Solution.lean`; `183/183` axiom-audited public declarations in the companion verification archive at mathdiscoveries.org, zero `sorry` in `Solution.lean`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only). Conjecture 6 (the odd-length Mirror-Prefix Band Conjecture `|d_j(w)| <= 1`) remains explicitly open.
+Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palindrome deletion game on binary words, proving all 5 of 5 proved main results of the companion preprint (exposed as 62 compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`, including the 5 headline theorem bundles `paper_thm1_halfWeight`..`paper_prop5_censusAndExamples`, all 56 supporting atomic clauses, and the computable decidability bridge `isWinningBool_eq_true_iff`).
 
-- **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/palindrome-game
-- **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
+> **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof. This package has not been submitted to the Palomar Registry. Companion page and archive: <https://mathdiscoveries.org/results/palindrome-game>
 
-## Highlights
+## Mathematical Setup and Modeling Conventions
 
-- **Half-Weight Theorem & Density Corollaries (`halfWeight_odd_winning`, `halfWeight_even_losing`, `losing_odd_even_mismatches`, `losingCount_odd_add_pal_le`, `winningCount_even_le_three_choose`, `losingShare_odd_tendsto_zero`, `winningShare_even_tendsto_zero`, `paper_thm1_halfWeight`):** For every $k \ge 0$, every odd-length binary word with $d_k(w) \ne 0$ wins and every even-length word with $|d_k(w)| \ge 2$ loses; every losing odd word has $d_k(w) = 0$ and an even number of mismatched mirror pairs; $P(2k+1) + 2^{k+1} \le 2\binom{2k}{k}$ and $N(2k) \le 3\binom{2k}{k}$; and both density shares decay as $O(1/\sqrt{k})$ to $0$.
-- **End-Stripping Invariance, Recurrence & Reduction (`isLosing_wrap`, `isLosing_shell`, `losingCount_recurrence`, `losingCount_odd_telescope`, `palindromeProfileConjecture_iff_endDiff`, `minimal_counterexample_endDiff`, `paper_thm2_strip`):** Wrapping $v \mapsto a v a$ and shells $X v X^R$ preserve palindrome/winning/losing status, yielding $P(L) = 2P(L - 2) + Q(L)$ ($L \ge 2$), the telescoping sum in $Q$, and reduction of Conjecture 6 to differing ends ($w_1 \ne w_L$).
-- **Shell Lifting & Exponential Lower Bound (`length7_losing_iff`, `shell_core_losing`, `losingCount_odd_lower_bound`, `paper_thm3_shell`):** Exact classification of the four length-7 losing cores $\mathcal{C}_7 = \{0010001, 1000100, 1101110, 0111011\}$, losing invariance of $X c X^R$, and $P(2k + 1) \ge 2^{k-1}$ for all $k \ge 3$.
-- **Even-Length Profile Companion (`even_companion_losing`, `even_companion_winning`, `even_companion_unconditional_le_16`, `paper_prop4_evenCompanion`):** Assuming Conjecture 6 at odd length $2k - 1$ ($k \ge 1$), every even-length word reaching $\pm 3$ or both $+2$ and $-2$ is losing — unconditional for all even lengths $2k \le 16$.
-- **Pure-Kernel Exhaustion through Length 15, Census & Worked Positions (`conjecture_exhaustive_le_15`, `losingCount_table_le_15`, `endDiffLosingCount_table_odd_le_15`, `length4_losing_iff`, `paper_prop5_censusAndExamples`):** Verified GMP-bitmask DP solver, 4-state profile-band automaton, and SWAR popcount prove Conjecture 6 for all 43,690 odd binary words of length $L \le 15$, exact counts $P(1)\dots P(15)$ (65,534 words) and odd $Q(7), Q(9), Q(11), Q(13), Q(15)$, and all six worked positions with explicit reply witnesses and unique winning moves.
+- **Alphabet and indexing:** Binary words `w ∈ {0, 1}^L` are represented as `List Bool` with `false = 0` and `true = 1`. Single-letter deletion uses 0-based `w.eraseIdx i` for `0 ≤ i < w.length` (`DeletesTo w w'`), corresponding to 1-based position `i + 1` in paper prose.
+- **Palindromes and game outcomes:** `IsPalindrome w` is `w = w.reverse`; in particular, the empty word `[]` and every length-1 word `[b]` are palindromes. `IsWinning w` is defined by well-founded recursion on `w.length`: `w` is not a palindrome and some deletion `w.eraseIdx i.val` is either a palindrome or not winning. `IsLosing w` is `¬ IsPalindrome w ∧ ¬ IsWinning w`. `isWinningBool w` is the matching Boolean decision procedure, proved equivalent in `isWinningBool_eq_true_iff` to supply the `DecidablePred` instances used for exact word counts.
+- **Mirror-prefix profile and mismatch count:** `countOnes w` counts `true` entries (`w.count true`). `profileDiff w j` is `(countOnes (w.take j) : ℤ) - (countOnes (w.drop (w.length - j)) : ℤ)` (using truncating natural subtraction `w.length - j`, so `profileDiff w j` agrees with the exact prefix-minus-suffix excess of `1`s for `0 ≤ j ≤ w.length` and equals `0` for `j ≥ w.length`). `mirrorMismatches w` counts indices `i ∈ Finset.range (w.length / 2)` with `w[i]? ≠ w[w.length - 1 - i]?`.
+- **Exact counts:** `losingCount L` (`P(L)`), `winningCount L` (`N(L)`), and `endDiffLosingCount L` (`Q(L)`) count functions `v : Fin L → Bool` whose word `List.ofFn v` is losing, winning, or losing with `(List.ofFn v).head? ≠ (List.ofFn v).getLast?`, respectively.
+- **Open conjecture:** `PalindromeProfileConjectureAt k` states that every losing word of odd length `2k + 1` keeps `|profileDiff w j| ≤ 1` for all `j ≤ k`, and `PalindromeProfileConjecture` quantifies over all `k : ℕ`. This conjecture (Conjecture 6) remains open and is never assumed as an axiom.
+- **Explicit worked words:** The 15 constants `w0011`, `w1100`, `w000011`, `w0010001`, `w1000100`, `w1101110`, `w0111011`, `w0000011`, `w00110011`, `w001100011`, `w001010000011`, `w0010100100001`, `w0010010000011`, `w00010100000101`, and `w000100100000101` encode the binary strings named in Theorem 3 and Proposition 5 as exact `List Bool` literals.
 
-## Verification
+## Compared Theorems (62 Total; 5 of 5 Proved Main Results)
 
-```sh
-lake build Challenge Solution
+1. **Decidability bridge (1):** `isWinningBool_eq_true_iff`.
+2. **Theorem 1 — Half-Weight Theorem and Density Corollaries (11):** `paper_thm1_halfWeight` together with `halfWeight_odd_winning`, `halfWeight_even_losing`, `halfWeight_odd_losing`, `losing_odd_even_mismatches`, `losingCount_odd_add_pal_le`, `winningCount_even_le_three_choose`, `losingShare_odd_le`, `winningShare_even_le`, `losingShare_odd_tendsto_zero`, `winningShare_even_tendsto_zero`.
+3. **Theorem 2 — End-Stripping Invariance, Recurrence, and Conjecture Reduction (11):** `paper_thm2_strip` (which also carries the minimal-counterexample differing-end clause `minimal_counterexample_endDiff` as conjunct 6) together with `profileDiff_wrap`, `isPalindrome_wrap`, `isWinning_wrap`, `isLosing_wrap`, `isPalindrome_shell`, `isWinning_shell`, `isLosing_shell`, `losingCount_recurrence`, `losingCount_odd_telescope`, `palindromeProfileConjecture_iff_endDiff`.
+4. **Theorem 3 — Shell Lifting and Exponential Lower Bound (5):** `paper_thm3_shell` together with `length7_losing_iff`, `losingCount_seven`, `shell_core_losing`, `losingCount_odd_lower_bound`.
+5. **Proposition 4 — Even-Length Profile Companion (4):** `paper_prop4_evenCompanion` together with `even_companion_losing`, `even_companion_winning`, `even_companion_unconditional_le_16`.
+6. **Proposition 5 — Pure-Kernel Exhaustive Verification (`L ≤ 15`), Exact Census, and Six Worked Positions (30):** `paper_prop5_censusAndExamples` together with `conjecture_exhaustive_le_15`, `losingCount_table_le_15`, `endDiffLosingCount_table_odd_le_15`, `length4_losing_iff`, `w0010001_losing`, `w0010001_profile`, `w0010001_mismatches`, `w0010001_explicit_replies`, `w0000011_winning`, `w0000011_profile`, `w0000011_no_immediate_palindrome`, `w0000011_positions_one_to_five`, `w0000011_middle_move_losing`, `w000011_reply_tree`, `w001100011_winning`, `w001100011_profile`, `w00110011_losing`, `w001100011_unique_winning_move`, `w0010100100001_losing`, `w0010100100001_profile`, `w0010100100001_mismatches`, `w0010010000011_winning`, `w0010010000011_profile`, `w001010000011_losing`, `w0010010000011_unique_winning_move`, `w000100100000101_winning`, `w000100100000101_profile`, `w00010100000101_losing`, `w000100100000101_unique_winning_move`.
+
+## Verification Scope and Axiom Discipline
+
+- `Challenge.lean` contains the standalone definitions and 62 compared theorem statements with intentional `sorry` proof placeholders as required by the Palomar comparator format.
+- `Solution.lean` and the audited `PalindromeGame` library contain **zero `sorry`**, **zero `native_decide`**, and depend only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Comparator checks `Solution.lean` against `Challenge.lean` across all 62 compared theorems.
+- Every binder-bearing compared theorem has a kernel-checked hypothesis-satisfiability witness in `PalindromeGame/Sanity.lean`, and all 28 exposed definitions carry positive and negative sanity tests.
+- External Python and C sweeps beyond length 15 reported in the companion preprint stay outside this Lean 4 formalization.
+
+## Building Locally
+
+```bash
+lake exe cache get
+lake build PalindromeGame Challenge Solution
 ```
 
-Conjecture 6 (every odd-length losing word keeps $|d_j(w)| \le 1$ for all $0 \le j \le k$) remains open. No human mathematician has yet refereed the proof.
+## Prior Work and Literature Scope
 
-## Prior Work and Antecedents
+Logged searches across OEIS, Stack Exchange, arXiv, Zenodo, HAL, DataCite, problem catalogues, CORE, and Google Scholar did not find this single-letter palindrome deletion game or Conjecture 6 in the searches logged. Related references read in full are listed in `formalization.yaml`: Duchêne–Marsault–Parreau–Rigo (DMTCS 2020, `arXiv:1902.07011`, `doi:10.23638/DMTCS-22-4-5`), Gates–Kelvey (`arXiv:2011.08915`), Mizuno–Yoshinaka–Shinohara (`arXiv:2503.16781`), Kishore Rajesh (OEIS `A362368`, 2023 — a distinct game removing nonempty palindromic substrings), and Ravsky (JALC 2003, `arXiv:1004.1279`).
+- **Y. Inoue and H. Inazu**, *"Word Subtraction Games"* (`https://arxiv.org/abs/2611.09157`, 2026) — a neighbouring result: games in which players remove a suffix belonging to a prescribed subtraction set from a word; not single-letter deletion with a palindrome target.
 
-- **Alex Ravsky**, *"A new measure of asymmetry of binary words"* ([arXiv:1004.1279](https://arxiv.org/abs/1004.1279)) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Antagonistic letter-deletion game in Remark 3 (p. 4) ending at a palindrome or antipalindrome with move-count payoff rather than impartial win/lose play.
+## License
+
+Apache License 2.0 (see `LICENSE`).
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

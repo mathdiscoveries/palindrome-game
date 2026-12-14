@@ -1,0 +1,720 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "PalindromeGame/Defs.lean",
+      "source_sha256": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+      "source_lines": 733,
+      "reader_sha256": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+      "reader_lines": 733,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c6f2d852c31215da3998fa5b157084d86a38ec9fd4d009ffd5dd87ceb0472931",
+      "dossier_code_sha256": "258849d69774f45cac84c321c94f77f6d88ede2fde342c024f303760e36aa58e",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "mod_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          494,
+          false,
+          "mod_doc"
+        ],
+        [
+          494,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          508,
+          false,
+          "decl_doc"
+        ],
+        [
+          536,
+          false,
+          "decl_doc"
+        ],
+        [
+          550,
+          false,
+          "decl_doc"
+        ],
+        [
+          556,
+          false,
+          "mod_doc"
+        ],
+        [
+          556,
+          false,
+          "decl_doc"
+        ],
+        [
+          558,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/EvenCompanion.lean",
+      "source_sha256": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+      "source_lines": 214,
+      "reader_sha256": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+      "reader_lines": 214,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4d95da5ca17a30f8125aade202f9f005d0ae12e1bab99ae6d37ea4dbfe00316d",
+      "dossier_code_sha256": "2644927768cdbc75abd3e78ed92689d7770ab13cdc20f72317a002502566303f",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/ExamplesAndCensus.lean",
+      "source_sha256": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+      "source_lines": 565,
+      "reader_sha256": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+      "reader_lines": 565,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "babb35c6c44b16054f407f821c5aaa295d9bf2ae02fc6f2b8b7def5f707b0418",
+      "dossier_code_sha256": "06961dc9fe65ee42394c85064bb9cea49d509b0069002ecabcc90bdfa3d89d9e",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          190,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/HalfWeight.lean",
+      "source_sha256": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+      "source_lines": 897,
+      "reader_sha256": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+      "reader_lines": 897,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "194355744e009c07b8c1bc0c36cfde653def211e3a2b8d6a17ecbef002a04e9c",
+      "dossier_code_sha256": "59bce5b23a67de00c3a29d6aa7b3694cab32c4fc8bdc1f41299414d3ddd23ae3",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "mod_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "mod_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          623,
+          false,
+          "decl_doc"
+        ],
+        [
+          664,
+          false,
+          "mod_doc"
+        ],
+        [
+          680,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          740,
+          false,
+          "decl_doc"
+        ],
+        [
+          778,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/PaperDraft2.lean",
+      "source_sha256": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
+      "source_lines": 294,
+      "reader_sha256": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
+      "reader_lines": 294,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6d9ada4b2fc3fe11b6850302b65281208fda60684e04679a1e1b799a8b6111f5",
+      "dossier_code_sha256": "d2dc0e567555ecef88cd713233371bf3c5a22564948a214c081eac80affebdbc",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/StripAndShell.lean",
+      "source_sha256": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+      "source_lines": 487,
+      "reader_sha256": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+      "reader_lines": 487,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "ae68a0510a10c2c10efe49a3819e40355fa1dc4ac07ecce8ec77b69de96cbfd9",
+      "dossier_code_sha256": "fd6e1df4c141277b63ed2ec2e08a7c81f4d677d9691e2a1a3de0344752f49fa4",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/VerifyDraft2.lean",
+      "source_sha256": "74e298a08df9760b2838bf24434e0cf9b169a63c2775ee2e3680e735a674e303",
+      "source_lines": 217,
+      "reader_sha256": "74e298a08df9760b2838bf24434e0cf9b169a63c2775ee2e3680e735a674e303",
+      "reader_lines": 217,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "19a058370a013c309e1c88c5001506d17f576f8fff0de898fe8c679baf6ade65",
+      "dossier_code_sha256": "247bc2422353a1239d7a4d2c012b0071ef579ccd17006766c53cdd36894a05ed",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "PalindromeGame/fidelity.json",
+      "source_sha256": "32392d1c48bb369550fc3dc0093a12cf8f25ff6d2a140c05c2dacb4a4291c272",
+      "source_lines": 1130,
+      "reader_sha256": "60342ecc3ae7cb986e7f11613e75a380b10076ca38f1e2332c546cd95e55f5df",
+      "reader_lines": 1042,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "PalindromeGame/receipt.json",
+      "source_sha256": "3038152e83cbbb6bdf0ea333787575390cd255a6f1edeb48412bba06edf77fd0",
+      "source_lines": 3723,
+      "reader_sha256": "e191b39bbd568c5b9b2acfd7fa4a5c12d849beb3240956bbb1a3e106fbf04809",
+      "reader_lines": 3292,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "908c8dff44b45f036b404aea9a2b6a6c7f323725f8547f4238904bd52b6fb100",
+      "source_lines": 46,
+      "reader_sha256": "7f9ede1da414d1c6f03517027b29118866b5f9c2779ed892cde0628dac3ad964",
+      "reader_lines": 48,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "abff87cad452507134e8e34f7d9a7ef107498a9c1dce105a63b34cbae07462f0",
+      "source_lines": 430,
+      "reader_sha256": "d176ed27af77b43a38ee51c080233b2fbb265999e6c846db285d54cb3babcefd",
+      "reader_lines": 426,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "source_lines": 96,
+      "reader_sha256": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

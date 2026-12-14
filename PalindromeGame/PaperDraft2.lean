@@ -10,9 +10,9 @@ public import PalindromeGame
 import Mathlib.Tactic
 
 /-!
-# Draft 2 Headline Bundles for `palindrome-game` (`PalindromeGame.PaperDraft2`)
+# Headline Theorem Bundles for `palindrome-game` (`PalindromeGame.PaperDraft2`)
 
-Pure-kernel, 100% additive headline theorem wrappers aligning Draft 2 Theorems 1--3 and
+Pure-kernel, 100% additive headline theorem wrappers aligning Theorems 1--3 and
 Propositions 4--5 one-to-one with the formal library (`PalindromeGame`), together with:
 
 - `minimal_counterexample_endDiff`: explicit minimal-length counterexample formulation of
@@ -102,7 +102,7 @@ theorem w0000011_positions_one_to_five :
     ∀ i < 5, w0000011.eraseIdx i = w000011 := by
   decide
 
-/-- **Draft 2 Theorem 1 (Half-Weight Theorem and Corollaries):**
+/-- **Theorem 1 (Half-Weight Theorem and Corollaries):**
 1. (A) Every odd-length word of length `2k + 1` with `d_k(w) ≠ 0` is winning;
 2. (B) Every even-length word of length `2k` with `|d_k(w)| ≥ 2` is losing;
 3. Every losing odd-length word satisfies `d_k(w) = 0` and has an even number of mismatched
@@ -132,7 +132,7 @@ theorem paper_thm1_halfWeight :
    fun k => ⟨losingShare_odd_le k, winningShare_even_le k⟩,
    ⟨losingShare_odd_tendsto_zero, winningShare_even_tendsto_zero⟩⟩
 
-/-- **Draft 2 Theorem 2 (End-Stripping Invariance, Recurrence, and Conjecture Reduction):**
+/-- **Theorem 2 (End-Stripping Invariance, Recurrence, and Conjecture Reduction):**
 1. Wrapping `v ↦ a v a` (and iterated shell wrapping `v ↦ X v X^R`) preserves palindrome,
    winning, and losing status for every binary word `v`, letter `a`, and prefix `X`;
 2. Exact recurrence `P(L) = 2 * P(L - 2) + Q(L)` for every `L ≥ 2`, with telescoping expansion
@@ -165,7 +165,7 @@ theorem paper_thm2_strip :
    palindromeProfileConjecture_iff_endDiff,
    fun hw hl hv hm => minimal_counterexample_endDiff hw hl hv hm⟩
 
-/-- **Draft 2 Theorem 3 (Shell Lifting and Exponential Lower Bound):**
+/-- **Theorem 3 (Shell Lifting and Exponential Lower Bound):**
 1. Length 7 has exact losing set `C_7 = {0010001, 1000100, 1101110, 0111011}` (`P(7) = 4`);
 2. For every `c ∈ C_7` and every binary word `X`, the shelled word `X c X^R` is losing;
 3. `P(2k + 1) ≥ 2^(k - 1)` for every `k ≥ 3`. -/
@@ -182,7 +182,7 @@ theorem paper_thm3_shell :
    shell_core_losing,
    fun hk => losingCount_odd_lower_bound hk⟩
 
-/-- **Draft 2 Proposition 4 (Even-Length Profile Companion — Conditional in General, Unconditional
+/-- **Proposition 4 (Even-Length Profile Companion — Conditional in General, Unconditional
 through Length 16):**
 1. For every `k ≥ 1`, if `PalindromeProfileConjectureAt (k - 1)` holds, then every word of even
    length `2k` whose profile reaches `±3` or reaches both `+2` and `-2` is losing (and
@@ -208,7 +208,7 @@ theorem paper_prop4_evenCompanion :
    fun {_} hk hc {_} hw hwin => even_companion_winning hk hc hw hwin,
    fun {_} hk1 hk8 {_} hw hp => even_companion_unconditional_le_16 hk1 hk8 hw hp⟩
 
-/-- **Draft 2 Proposition 5 (Pure-Kernel Exhaustive Verification through Length 15, Exact Census,
+/-- **Proposition 5 (Pure-Kernel Exhaustive Verification through Length 15, Exact Census,
 and Worked Examples):**
 1. Conjecture 6 holds unconditionally for every odd length `2k + 1 ≤ 15` (all `43,690` odd
    binary words with `k ≤ 7`);

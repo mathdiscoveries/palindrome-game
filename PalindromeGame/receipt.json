@@ -1,0 +1,3292 @@
+{
+  "status": "PASS",
+  "verify_file": "PalindromeGame/Verify.lean",
+  "declarations_verified": 175,
+  "axioms_stdout_sha256": "a5a75b8f0678de86a07baeef894355ad3a4105d549a3d86fa686185e2ceca209",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 302,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.even_companion_losing",
+      "snippet": "(hconj : PalindromeProfileConjectureAt (k - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 310,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.even_companion_winning",
+      "snippet": "(hconj : PalindromeProfileConjectureAt (k - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 296,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.losingCount_odd_lower_bound",
+      "snippet": "2 ^ (k - 1) ≤ losingCount (2 * k + 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 271,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.losingCount_odd_telescope",
+      "snippet": "∑ j ∈ Finset.range (k + 1), 2 ^ (k - j) * endDiffLosingCount (2 * j + 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 266,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.losingCount_recurrence",
+      "snippet": "losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.losingShare_odd_le",
+      "snippet": "(losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1) ≤ 1 / Real.sqrt (2 * k + 1 : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.losingShare_odd_le",
+      "api": "Real.sqrt",
+      "snippet": "(losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1) ≤ 1 / Real.sqrt (2 * k + 1 : ℝ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 226,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.losingShare_odd_tendsto_zero",
+      "snippet": "Filter.Tendsto (fun k : ℕ => (losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.mirrorMismatches",
+      "snippet": "((Finset.range (w.length / 2)).filter fun i => w[i]? ≠ w[w.length - 1 - i]?).card",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 107,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.mirrorMismatches",
+      "snippet": "((Finset.range (w.length / 2)).filter fun i => w[i]? ≠ w[w.length - 1 - i]?).card",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 510,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.paper_prop4_evenCompanion",
+      "snippet": "(∀ {k : ℕ}, 1 ≤ k → PalindromeProfileConjectureAt (k - 1) →",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 471,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.paper_thm1_halfWeight",
+      "snippet": "(losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1) ≤ 1 / Real.sqrt (2 * k + 1 : ℝ) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 471,
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.paper_thm1_halfWeight",
+      "api": "Real.sqrt",
+      "snippet": "(losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1) ≤ 1 / Real.sqrt (2 * k + 1 : ℝ) ∧",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 488,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.paper_thm2_strip",
+      "snippet": "(∀ L : ℕ, 2 ≤ L → losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 506,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.paper_thm3_shell",
+      "snippet": "(∀ {k : ℕ}, 3 ≤ k → 2 ^ (k - 1) ≤ losingCount (2 * k + 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 103,
+      "kind": "nat_truncating_sub",
+      "declaration": "PalindromeGame.profileDiff",
+      "snippet": "(countOnes (w.take j) : ℤ) - (countOnes (w.drop (w.length - j)) : ℤ)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 222,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.winningShare_even_le",
+      "snippet": "(winningCount (2 * k) : ℝ) / (2 : ℝ) ^ (2 * k) ≤ 3 / Real.sqrt (2 * k + 1 : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 222,
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.winningShare_even_le",
+      "api": "Real.sqrt",
+      "snippet": "(winningCount (2 * k) : ℝ) / (2 : ℝ) ^ (2 * k) ≤ 3 / Real.sqrt (2 * k + 1 : ℝ)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 231,
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.winningShare_even_tendsto_zero",
+      "snippet": "Filter.Tendsto (fun k : ℕ => (winningCount (2 * k) : ℝ) / (2 : ℝ) ^ (2 * k))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 62,
+    "exact_lean_claims": 62,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 62,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PalindromeGame.isPalindrome_nil": "PalindromeGame.IsPalindrome List.nil",
+      "PalindromeGame.isPalindrome_singleton": "∀ (b : Bool), PalindromeGame.IsPalindrome (List.cons b List.nil)",
+      "PalindromeGame.countOnes_nil": "Eq (PalindromeGame.countOnes List.nil) 0",
+      "PalindromeGame.countOnes_singleton": "∀ (b : Bool), Eq (PalindromeGame.countOnes (List.cons b List.nil)).cast (PalindromeGame.bitVal b)",
+      "PalindromeGame.complement_nil": "Eq (PalindromeGame.complement List.nil) List.nil",
+      "PalindromeGame.complement_cons": "∀ (b : Bool) (w : List Bool),   Eq (PalindromeGame.complement (List.cons b w)) (List.cons b.not (PalindromeGame.complement w))",
+      "PalindromeGame.w0010001_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010001 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010001 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010001 2) (-1))       (Eq (PalindromeGame.profileDiff PalindromeGame.w0010001 3) 0)))",
+      "PalindromeGame.w0010001_four_moves": "And   (Eq (PalindromeGame.w0010001.eraseIdx 0)     (List.cons Bool.false       (List.cons Bool.true         (List.cons Bool.false (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))   (And     (Eq (PalindromeGame.w0010001.eraseIdx 1)       (List.cons Bool.false         (List.cons Bool.true           (List.cons Bool.false (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))     (And (PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx 0).eraseIdx 0))       (And         (Eq (PalindromeGame.w0010001.eraseIdx 2)           (List.cons Bool.false             (List.cons Bool.false               (List.cons Bool.false (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))         (And (PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx 2).eraseIdx 5))           (And             (Eq (PalindromeGame.w0010001.eraseIdx 3)               (List.cons Bool.false                 (List.cons Bool.false                   (List.cons Bool.true (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))             (And               (Eq (PalindromeGame.w0010001.eraseIdx 4)                 (List.cons Bool.false                   (List.cons Bool.false                     (List.cons Bool.true                       (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))               (And                 (Eq (PalindromeGame.w0010001.eraseIdx 5)                   (List.cons Bool.false                     (List.cons Bool.false                       (List.cons Bool.true                         (List.cons Bool.false (List.cons Bool.false (List.cons Bool.true List.nil)))))))                 (And (PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx 3).eraseIdx 5))                   (And                     (Eq (PalindromeGame.w0010001.eraseIdx 6)                       (List.cons Bool.false                         (List.cons Bool.false                           (List.cons Bool.true                             (List.cons Bool.false (List.cons Bool.false (List.cons Bool.false List.nil)))))))                     (PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx 6).eraseIdx 2)))))))))))",
+      "PalindromeGame.w0000011_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w0000011 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0000011 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0000011 2) (-2))       (Eq (PalindromeGame.profileDiff PalindromeGame.w0000011 3) (-2))))",
+      "PalindromeGame.w0000011_no_immediate_palindrome": "∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w0000011 u → Not (PalindromeGame.IsPalindrome u)",
+      "PalindromeGame.w001100011_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w001100011 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w001100011 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w001100011 2) (-2))       (And (Eq (PalindromeGame.profileDiff PalindromeGame.w001100011 3) (-1))         (Eq (PalindromeGame.profileDiff PalindromeGame.w001100011 4) 0))))",
+      "PalindromeGame.w0010100100001_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 2) (-1))       (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 3) 0)         (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 4) 0)           (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 5) 1)             (Eq (PalindromeGame.profileDiff PalindromeGame.w0010100100001 6) 0))))))",
+      "PalindromeGame.w0010010000011_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 2) (-2))       (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 3) (-1))         (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 4) (-1))           (And (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 5) (-1))             (Eq (PalindromeGame.profileDiff PalindromeGame.w0010010000011 6) 0))))))",
+      "PalindromeGame.w000100100000101_profile": "And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 0) 0)   (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 1) (-1))     (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 2) (-1))       (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 3) (-2))         (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 4) (-1))           (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 5) (-1))             (And (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 6) (-1))               (Eq (PalindromeGame.profileDiff PalindromeGame.w000100100000101 7) 0)))))))",
+      "PalindromeGame.isWinningBool_eq_true_iff": "∀ (w : List Bool), Iff (Eq (PalindromeGame.isWinningBool w) Bool.true) (PalindromeGame.IsWinning w)",
+      "PalindromeGame.DeletesTo.length": "∀ {w w' : List Bool}, PalindromeGame.DeletesTo w w' → Eq (instHAdd.hAdd w'.length 1) w.length",
+      "PalindromeGame.DeletesTo.length_lt": "∀ {w w' : List Bool}, PalindromeGame.DeletesTo w w' → instLTNat.lt w'.length w.length",
+      "PalindromeGame.deletesTo_iff_exists_split": "∀ {w w' : List Bool},   Iff (PalindromeGame.DeletesTo w w')     (Exists fun u =>       Exists fun b =>         Exists fun v =>           And (Eq w (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend u (List.cons b List.nil)) v))             (Eq w' (instHAppendOfAppend.hAppend u v)))",
+      "PalindromeGame.not_isWinning_of_isPalindrome": "∀ {w : List Bool}, PalindromeGame.IsPalindrome w → Not (PalindromeGame.IsWinning w)",
+      "PalindromeGame.not_isLosing_of_isPalindrome": "∀ {w : List Bool}, PalindromeGame.IsPalindrome w → Not (PalindromeGame.IsLosing w)",
+      "PalindromeGame.isPalindrome_or_isWinning_or_isLosing": "∀ (w : List Bool), Or (PalindromeGame.IsPalindrome w) (Or (PalindromeGame.IsWinning w) (PalindromeGame.IsLosing w))",
+      "PalindromeGame.isWinning_iff": "∀ {w : List Bool},   Iff (PalindromeGame.IsWinning w)     (And (Not (PalindromeGame.IsPalindrome w))       (Exists fun w' =>         And (PalindromeGame.DeletesTo w w') (Or (PalindromeGame.IsPalindrome w') (PalindromeGame.IsLosing w'))))",
+      "PalindromeGame.isWinning_of_move": "∀ {w w' : List Bool},   Not (PalindromeGame.IsPalindrome w) →     PalindromeGame.DeletesTo w w' →       Or (PalindromeGame.IsPalindrome w') (PalindromeGame.IsLosing w') → PalindromeGame.IsWinning w",
+      "PalindromeGame.isLosing_iff": "∀ {w : List Bool},   Iff (PalindromeGame.IsLosing w)     (And (Not (PalindromeGame.IsPalindrome w))       (∀ (w' : List Bool), PalindromeGame.DeletesTo w w' → PalindromeGame.IsWinning w'))",
+      "PalindromeGame.IsLosing.move_winning": "∀ {w w' : List Bool}, PalindromeGame.IsLosing w → PalindromeGame.DeletesTo w w' → PalindromeGame.IsWinning w'",
+      "PalindromeGame.isPalindrome_replicate": "∀ (n : Nat) (b : Bool), PalindromeGame.IsPalindrome (List.replicate n b)",
+      "PalindromeGame.isPalindrome_cons_append_singleton": "∀ (a : Bool) (w : List Bool),   Iff (PalindromeGame.IsPalindrome (instHAppendOfAppend.hAppend (List.cons a w) (List.cons a List.nil)))     (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.countOnes_cons": "∀ (b : Bool) (w : List Bool),   Eq (PalindromeGame.countOnes (List.cons b w)).cast     (instHAdd.hAdd (PalindromeGame.bitVal b) (PalindromeGame.countOnes w).cast)",
+      "PalindromeGame.countOnes_append": "∀ (u v : List Bool),   Eq (PalindromeGame.countOnes (instHAppendOfAppend.hAppend u v))     (instHAdd.hAdd (PalindromeGame.countOnes u) (PalindromeGame.countOnes v))",
+      "PalindromeGame.countOnes_reverse": "∀ (w : List Bool), Eq (PalindromeGame.countOnes w.reverse) (PalindromeGame.countOnes w)",
+      "PalindromeGame.countOnes_add_countZeros": "∀ (w : List Bool), Eq (instHAdd.hAdd (PalindromeGame.countOnes w) (PalindromeGame.countZeros w)) w.length",
+      "PalindromeGame.countOnes_le_length": "∀ (w : List Bool), instLENat.le (PalindromeGame.countOnes w) w.length",
+      "PalindromeGame.countOnes_eq_length_iff": "∀ (w : List Bool),   Iff (Eq (PalindromeGame.countOnes w) w.length) (∀ (b : Bool), List.instMembership.mem w b → Eq b Bool.true)",
+      "PalindromeGame.countOnes_eq_zero_iff": "∀ (w : List Bool), Iff (Eq (PalindromeGame.countOnes w) 0) (∀ (b : Bool), List.instMembership.mem w b → Eq b Bool.false)",
+      "PalindromeGame.profileDiff_zero": "∀ (w : List Bool), Eq (PalindromeGame.profileDiff w 0) 0",
+      "PalindromeGame.profileDiff_succ": "∀ {w : List Bool} {j : Nat} (hj : instLTNat.lt j w.length),   Eq (PalindromeGame.profileDiff w (instHAdd.hAdd j 1))     (instHSub.hSub       (instHAdd.hAdd (PalindromeGame.profileDiff w j)         (PalindromeGame.bitVal (List.instGetElemNatLtLength.getElem w j hj)))       (PalindromeGame.bitVal (List.instGetElemNatLtLength.getElem w (instHSub.hSub (instHSub.hSub w.length 1) j) ⋯)))",
+      "PalindromeGame.profileDiff_eq_sum": "∀ {w : List Bool} {j : Nat},   instLENat.le j w.length →     Eq (PalindromeGame.profileDiff w j)       ((Finset.range j).sum fun i =>         instHSub.hSub (PalindromeGame.bitVal (w.getD i Bool.false))           (PalindromeGame.bitVal (w.getD (instHSub.hSub (instHSub.hSub w.length 1) i) Bool.false)))",
+      "PalindromeGame.abs_profileDiff_step": "∀ {w : List Bool} {j : Nat},   instLTNat.lt j w.length →     Int.instLEInt.le       (abs (instHSub.hSub (PalindromeGame.profileDiff w (instHAdd.hAdd j 1)) (PalindromeGame.profileDiff w j))) 1",
+      "PalindromeGame.profileDiff_of_isPalindrome": "∀ {w : List Bool}, PalindromeGame.IsPalindrome w → ∀ (j : Nat), Eq (PalindromeGame.profileDiff w j) 0",
+      "PalindromeGame.not_isPalindrome_of_profileDiff_ne_zero": "∀ {w : List Bool} {j : Nat}, Ne (PalindromeGame.profileDiff w j) 0 → Not (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.isPalindrome_iff_mirrorMismatches_eq_zero": "∀ (w : List Bool), Iff (PalindromeGame.IsPalindrome w) (Eq (PalindromeGame.mirrorMismatches w) 0)",
+      "PalindromeGame.profileDiff_half_modEq_mirrorMismatches": "∀ (w : List Bool),   Int.ModEq 2 (PalindromeGame.mirrorMismatches w).cast (PalindromeGame.profileDiff w (instHDiv.hDiv w.length 2))",
+      "PalindromeGame.complement_length": "∀ (w : List Bool), Eq (PalindromeGame.complement w).length w.length",
+      "PalindromeGame.complement_append": "∀ (u v : List Bool),   Eq (PalindromeGame.complement (instHAppendOfAppend.hAppend u v))     (instHAppendOfAppend.hAppend (PalindromeGame.complement u) (PalindromeGame.complement v))",
+      "PalindromeGame.complement_reverse": "∀ (w : List Bool), Eq (PalindromeGame.complement w.reverse) (PalindromeGame.complement w).reverse",
+      "PalindromeGame.complement_complement": "∀ (w : List Bool), Eq (PalindromeGame.complement (PalindromeGame.complement w)) w",
+      "PalindromeGame.countOnes_complement": "∀ (w : List Bool),   Eq (PalindromeGame.countOnes (PalindromeGame.complement w)) (instHSub.hSub w.length (PalindromeGame.countOnes w))",
+      "PalindromeGame.isPalindrome_reverse": "∀ (w : List Bool), Iff (PalindromeGame.IsPalindrome w.reverse) (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.isPalindrome_complement": "∀ (w : List Bool), Iff (PalindromeGame.IsPalindrome (PalindromeGame.complement w)) (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.DeletesTo.reverse": "∀ {w w' : List Bool}, PalindromeGame.DeletesTo w w' → PalindromeGame.DeletesTo w.reverse w'.reverse",
+      "PalindromeGame.DeletesTo.complement": "∀ {w w' : List Bool},   PalindromeGame.DeletesTo w w' → PalindromeGame.DeletesTo (PalindromeGame.complement w) (PalindromeGame.complement w')",
+      "PalindromeGame.isWinning_reverse_aux": "∀ (n : Nat) (w : List Bool), Eq w.length n → Iff (PalindromeGame.IsWinning w.reverse) (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isWinning_reverse": "∀ (w : List Bool), Iff (PalindromeGame.IsWinning w.reverse) (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isLosing_reverse": "∀ (w : List Bool), Iff (PalindromeGame.IsLosing w.reverse) (PalindromeGame.IsLosing w)",
+      "PalindromeGame.isWinning_complement_aux": "∀ (n : Nat) (w : List Bool),   Eq w.length n → Iff (PalindromeGame.IsWinning (PalindromeGame.complement w)) (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isWinning_complement": "∀ (w : List Bool), Iff (PalindromeGame.IsWinning (PalindromeGame.complement w)) (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isLosing_complement": "∀ (w : List Bool), Iff (PalindromeGame.IsLosing (PalindromeGame.complement w)) (PalindromeGame.IsLosing w)",
+      "PalindromeGame.profileDiff_reverse": "∀ (w : List Bool) (j : Nat),   Eq (PalindromeGame.profileDiff w.reverse j) (Int.instNegInt.neg (PalindromeGame.profileDiff w j))",
+      "PalindromeGame.profileDiff_complement": "∀ (w : List Bool) (j : Nat),   Eq (PalindromeGame.profileDiff (PalindromeGame.complement w) j) (Int.instNegInt.neg (PalindromeGame.profileDiff w j))",
+      "PalindromeGame.mirrorMismatches_reverse": "∀ (w : List Bool), Eq (PalindromeGame.mirrorMismatches w.reverse) (PalindromeGame.mirrorMismatches w)",
+      "PalindromeGame.mirrorMismatches_complement": "∀ (w : List Bool),   Eq (PalindromeGame.mirrorMismatches (PalindromeGame.complement w)) (PalindromeGame.mirrorMismatches w)",
+      "PalindromeGame.DeletesTo.countOnes_le": "∀ {w w' : List Bool},   PalindromeGame.DeletesTo w w' → instLENat.le (PalindromeGame.countOnes w') (PalindromeGame.countOnes w)",
+      "PalindromeGame.DeletesTo.countZeros_le": "∀ {w w' : List Bool},   PalindromeGame.DeletesTo w w' → instLENat.le (PalindromeGame.countZeros w') (PalindromeGame.countZeros w)",
+      "PalindromeGame.DeletesTo.runCount_le": "∀ {w w' : List Bool},   PalindromeGame.DeletesTo w w' → instLENat.le (PalindromeGame.runCount w') (PalindromeGame.runCount w)",
+      "PalindromeGame.IsLosing.tail_deletes_to_pal_or_losing": "∀ {a : Bool} {t : List Bool},   PalindromeGame.IsLosing (List.cons a t) →     Exists fun u => And (PalindromeGame.DeletesTo t u) (Or (PalindromeGame.IsPalindrome u) (PalindromeGame.IsLosing u))",
+      "PalindromeGame.palindromeProfileConjectureAt_iff_winning": "∀ (k : Nat),   Iff (PalindromeGame.PalindromeProfileConjectureAt k)     (∀ (w : List Bool),       Eq w.length (instHAdd.hAdd (instHMul.hMul 2 k) 1) →         (Exists fun j => And (instLENat.le j k) (Int.instLEInt.le 2 (abs (PalindromeGame.profileDiff w j)))) →           PalindromeGame.IsWinning w)",
+      "PalindromeGame.eraseIdx_reverse": "∀ {w : List Bool} {i : Nat},   instLTNat.lt i w.length → Eq (w.eraseIdx i).reverse (w.reverse.eraseIdx (instHSub.hSub (instHSub.hSub w.length 1) i))",
+      "PalindromeGame.countOnes_eraseIdx": "∀ {w : List Bool} {i : Nat} (hi : instLTNat.lt i w.length),   Eq     (instHAdd.hAdd (PalindromeGame.countOnes (w.eraseIdx i)).cast       (PalindromeGame.bitVal (List.instGetElemNatLtLength.getElem w i hi)))     (PalindromeGame.countOnes w).cast",
+      "PalindromeGame.profileDiff_append_eq": "∀ {A B : List Bool} {k : Nat},   Eq A.length k →     Eq B.length k →       Eq (PalindromeGame.profileDiff (instHAppendOfAppend.hAppend A B) k)         (instHSub.hSub (PalindromeGame.countOnes A).cast (PalindromeGame.countOnes B).cast)",
+      "PalindromeGame.profileDiff_mid_eq": "∀ {A B : List Bool} {c : Bool} {k : Nat},   Eq A.length k →     Eq B.length k →       Eq         (PalindromeGame.profileDiff           (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend A (List.cons c List.nil)) B) k)         (instHSub.hSub (PalindromeGame.countOnes A).cast (PalindromeGame.countOnes B).cast)",
+      "PalindromeGame.abs_profileDiff_eraseIdx_even_sub_le_one": "∀ {w : List Bool} {k i : Nat},   Eq w.length (instHMul.hMul 2 k) →     instLENat.le 1 k →       instLTNat.lt i (instHMul.hMul 2 k) →         Int.instLEInt.le           (abs             (instHSub.hSub (PalindromeGame.profileDiff (w.eraseIdx i) (instHSub.hSub k 1))               (PalindromeGame.profileDiff w k)))           1",
+      "PalindromeGame.halfWeight_odd_winning": "∀ {w : List Bool} {k : Nat},   Eq w.length (instHAdd.hAdd (instHMul.hMul 2 k) 1) → Ne (PalindromeGame.profileDiff w k) 0 → PalindromeGame.IsWinning w",
+      "PalindromeGame.halfWeight_odd_losing": "∀ {w : List Bool} {k : Nat},   Eq w.length (instHAdd.hAdd (instHMul.hMul 2 k) 1) → PalindromeGame.IsLosing w → Eq (PalindromeGame.profileDiff w k) 0",
+      "PalindromeGame.halfWeight_even_losing": "∀ {w : List Bool} {k : Nat},   Eq w.length (instHMul.hMul 2 k) →     Int.instLEInt.le 2 (abs (PalindromeGame.profileDiff w k)) → PalindromeGame.IsLosing w",
+      "PalindromeGame.halfWeight_even_winning": "∀ {w : List Bool} {k : Nat},   Eq w.length (instHMul.hMul 2 k) →     PalindromeGame.IsWinning w → Int.instLEInt.le (abs (PalindromeGame.profileDiff w k)) 1",
+      "PalindromeGame.losing_odd_even_mismatches": "∀ {w : List Bool} {k : Nat},   Eq w.length (instHAdd.hAdd (instHMul.hMul 2 k) 1) →     PalindromeGame.IsLosing w → Even (PalindromeGame.mirrorMismatches w)",
+      "PalindromeGame.halfShiftSet_bijective": "∀ (k : Nat), Function.Bijective PalindromeGame.halfShiftSet",
+      "PalindromeGame.halfShiftSet_card_eq": "∀ {k : Nat} (v : Fin (instHMul.hMul 2 k) → Bool),   Eq (PalindromeGame.halfShiftSet v).card.cast (instHAdd.hAdd k.cast (PalindromeGame.profileDiff (List.ofFn v) k))",
+      "PalindromeGame.card_even_with_profileDiff": "∀ (k t : Nat),   Eq     (Finset.filter (fun v => Eq (PalindromeGame.profileDiff (List.ofFn v) k) (instHSub.hSub t.cast k.cast))         Finset.univ).card     ((instHMul.hMul 2 k).choose t)",
+      "PalindromeGame.card_balanced_odd": "∀ (k : Nat),   Eq (Finset.filter (fun v => Eq (PalindromeGame.profileDiff (List.ofFn v) k) 0) Finset.univ).card     (instHMul.hMul 2 ((instHMul.hMul 2 k).choose k))",
+      "PalindromeGame.card_palindromes_odd": "∀ (k : Nat),   Eq (Finset.filter (fun v => PalindromeGame.IsPalindrome (List.ofFn v)) Finset.univ).card     (instHPow.hPow 2 (instHAdd.hAdd k 1))",
+      "PalindromeGame.losingCount_odd_add_pal_le": "∀ (k : Nat),   instLENat.le     (instHAdd.hAdd (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1))       (instHPow.hPow 2 (instHAdd.hAdd k 1)))     (instHMul.hMul 2 ((instHMul.hMul 2 k).choose k))",
+      "PalindromeGame.losingCount_odd_le_two_choose": "∀ (k : Nat),   instLENat.le (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1))     (instHMul.hMul 2 ((instHMul.hMul 2 k).choose k))",
+      "PalindromeGame.winningCount_even_le_three_choose": "∀ (k : Nat),   instLENat.le (PalindromeGame.winningCount (instHMul.hMul 2 k)) (instHMul.hMul 3 ((instHMul.hMul 2 k).choose k))",
+      "PalindromeGame.centralBinom_sq_le": "∀ (k : Nat),   instLENat.le (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow ((instHMul.hMul 2 k).choose k) 2))     (instHPow.hPow (instHPow.hPow 4 k) 2)",
+      "PalindromeGame.centralBinom_div_pow_le": "∀ (k : Nat),   Real.instLE.le (instHDiv.hDiv ((instHMul.hMul 2 k).choose k).cast (instHPow.hPow 4 k))     (instHDiv.hDiv 1 (instHAdd.hAdd (instHMul.hMul 2 k.cast) 1).sqrt)",
+      "PalindromeGame.losingShare_odd_le": "∀ (k : Nat),   Real.instLE.le     (instHDiv.hDiv (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1)).cast       (instHPow.hPow 2 (instHAdd.hAdd (instHMul.hMul 2 k) 1)))     (instHDiv.hDiv 1 (instHAdd.hAdd (instHMul.hMul 2 k.cast) 1).sqrt)",
+      "PalindromeGame.winningShare_even_le": "∀ (k : Nat),   Real.instLE.le     (instHDiv.hDiv (PalindromeGame.winningCount (instHMul.hMul 2 k)).cast (instHPow.hPow 2 (instHMul.hMul 2 k)))     (instHDiv.hDiv 3 (instHAdd.hAdd (instHMul.hMul 2 k.cast) 1).sqrt)",
+      "PalindromeGame.losingShare_odd_tendsto_zero": "Filter.Tendsto   (fun k =>     instHDiv.hDiv (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1)).cast       (instHPow.hPow 2 (instHAdd.hAdd (instHMul.hMul 2 k) 1)))   Filter.atTop (nhds 0)",
+      "PalindromeGame.winningShare_even_tendsto_zero": "Filter.Tendsto   (fun k => instHDiv.hDiv (PalindromeGame.winningCount (instHMul.hMul 2 k)).cast (instHPow.hPow 2 (instHMul.hMul 2 k)))   Filter.atTop (nhds 0)",
+      "PalindromeGame.profileDiff_wrap": "∀ (a : Bool) (w : List Bool) (j : Nat),   Eq     (PalindromeGame.profileDiff (instHAppendOfAppend.hAppend (List.cons a w) (List.cons a List.nil))       (instHAdd.hAdd j 1))     (PalindromeGame.profileDiff w j)",
+      "PalindromeGame.isPalindrome_wrap": "∀ (a : Bool) (w : List Bool),   Iff     (PalindromeGame.IsPalindrome       (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend (List.cons a List.nil) w) (List.cons a List.nil)))     (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.isWinning_wrap": "∀ (a : Bool) (w : List Bool),   Iff     (PalindromeGame.IsWinning       (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend (List.cons a List.nil) w) (List.cons a List.nil)))     (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isLosing_wrap": "∀ (a : Bool) (w : List Bool),   Iff     (PalindromeGame.IsLosing       (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend (List.cons a List.nil) w) (List.cons a List.nil)))     (PalindromeGame.IsLosing w)",
+      "PalindromeGame.isPalindrome_shell": "∀ (X w : List Bool),   Iff (PalindromeGame.IsPalindrome (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend X w) X.reverse))     (PalindromeGame.IsPalindrome w)",
+      "PalindromeGame.isWinning_shell": "∀ (X w : List Bool),   Iff (PalindromeGame.IsWinning (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend X w) X.reverse))     (PalindromeGame.IsWinning w)",
+      "PalindromeGame.isLosing_shell": "∀ (X w : List Bool),   Iff (PalindromeGame.IsLosing (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend X w) X.reverse))     (PalindromeGame.IsLosing w)",
+      "PalindromeGame.losingCount_recurrence": "∀ (L : Nat),   instLENat.le 2 L →     Eq (PalindromeGame.losingCount L)       (instHAdd.hAdd (instHMul.hMul 2 (PalindromeGame.losingCount (instHSub.hSub L 2)))         (PalindromeGame.endDiffLosingCount L))",
+      "PalindromeGame.losingCount_odd_telescope": "∀ (k : Nat),   Eq (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1))     ((Finset.range (instHAdd.hAdd k 1)).sum fun j =>       instHMul.hMul (instHPow.hPow 2 (instHSub.hSub k j))         (PalindromeGame.endDiffLosingCount (instHAdd.hAdd (instHMul.hMul 2 j) 1)))",
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": "Iff PalindromeGame.PalindromeProfileConjecture   (∀ (k : Nat) (w : List Bool),     Eq w.length (instHAdd.hAdd (instHMul.hMul 2 k) 1) →       Ne w.head? w.getLast? →         PalindromeGame.IsLosing w →           ∀ (j : Nat), instLENat.le j k → Int.instLEInt.le (abs (PalindromeGame.profileDiff w j)) 1)",
+      "PalindromeGame.isPalindrome_of_length_le_one": "∀ {w : List Bool}, instLENat.le w.length 1 → PalindromeGame.IsPalindrome w",
+      "PalindromeGame.isWinning_of_length_two": "∀ {w : List Bool}, Eq w.length 2 → Not (PalindromeGame.IsPalindrome w) → PalindromeGame.IsWinning w",
+      "PalindromeGame.isWinning_of_length_three": "∀ {w : List Bool}, Eq w.length 3 → Not (PalindromeGame.IsPalindrome w) → PalindromeGame.IsWinning w",
+      "PalindromeGame.not_isLosing_of_length_le_three": "∀ {w : List Bool}, instLENat.le w.length 3 → Not (PalindromeGame.IsLosing w)",
+      "PalindromeGame.losingCount_eq_zero_of_le_three": "∀ {L : Nat}, instLENat.le L 3 → Eq (PalindromeGame.losingCount L) 0",
+      "PalindromeGame.profileDiff_eraseIdx_left_of_le": "∀ {w : List Bool} {k p j : Nat},   Eq w.length (instHMul.hMul 2 k) →     instLTNat.lt p k →       instLENat.le j p → Eq (PalindromeGame.profileDiff (w.eraseIdx p) j) (PalindromeGame.profileDiff w j)",
+      "PalindromeGame.profileDiff_eraseIdx_left_of_lt": "∀ {w : List Bool} {k p j : Nat} (hw : Eq w.length (instHMul.hMul 2 k)) (hp : instLTNat.lt p k)   (hjk : instLENat.le j (instHSub.hSub k 1)),   instLTNat.lt p j →     Eq (PalindromeGame.profileDiff (w.eraseIdx p) j)       (instHSub.hSub         (instHAdd.hAdd (PalindromeGame.profileDiff w j)           (PalindromeGame.bitVal (List.instGetElemNatLtLength.getElem w j ⋯)))         (PalindromeGame.bitVal (List.instGetElemNatLtLength.getElem w p ⋯)))",
+      "PalindromeGame.profileDiff_eraseIdx_left_bounds": "∀ {w : List Bool} {k p j : Nat} (hw : Eq w.length (instHMul.hMul 2 k)) (hp : instLTNat.lt p k),   instLENat.le j (instHSub.hSub k 1) →     And       (Eq (List.instGetElemNatLtLength.getElem w p ⋯) Bool.false →         And (Int.instLEInt.le (PalindromeGame.profileDiff w j) (PalindromeGame.profileDiff (w.eraseIdx p) j))           (Int.instLEInt.le (PalindromeGame.profileDiff (w.eraseIdx p) j)             (instHAdd.hAdd (PalindromeGame.profileDiff w j) 1)))       (Eq (List.instGetElemNatLtLength.getElem w p ⋯) Bool.true →         And           (Int.instLEInt.le (instHSub.hSub (PalindromeGame.profileDiff w j) 1)             (PalindromeGame.profileDiff (w.eraseIdx p) j))           (Int.instLEInt.le (PalindromeGame.profileDiff (w.eraseIdx p) j) (PalindromeGame.profileDiff w j)))",
+      "PalindromeGame.even_companion_losing": "∀ {k : Nat},   instLENat.le 1 k →     PalindromeGame.PalindromeProfileConjectureAt (instHSub.hSub k 1) →       ∀ {w : List Bool},         Eq w.length (instHMul.hMul 2 k) →           Or (Exists fun j => And (instLENat.le j k) (Int.instLEInt.le 3 (abs (PalindromeGame.profileDiff w j))))               (And (Exists fun j1 => And (instLENat.le j1 k) (Int.instLEInt.le 2 (PalindromeGame.profileDiff w j1)))                 (Exists fun j2 => And (instLENat.le j2 k) (Int.instLEInt.le (PalindromeGame.profileDiff w j2) (-2)))) →             PalindromeGame.IsLosing w",
+      "PalindromeGame.even_companion_winning": "∀ {k : Nat},   instLENat.le 1 k →     PalindromeGame.PalindromeProfileConjectureAt (instHSub.hSub k 1) →       ∀ {w : List Bool},         Eq w.length (instHMul.hMul 2 k) →           PalindromeGame.IsWinning w →             And (∀ (j : Nat), instLENat.le j k → Int.instLEInt.le (abs (PalindromeGame.profileDiff w j)) 2)               (Not                 (And (Exists fun j1 => And (instLENat.le j1 k) (Int.instLEInt.le 2 (PalindromeGame.profileDiff w j1)))                   (Exists fun j2 => And (instLENat.le j2 k) (Int.instLEInt.le (PalindromeGame.profileDiff w j2) (-2)))))",
+      "PalindromeGame.bitsToWord_length": "∀ (L x : Nat), Eq (PalindromeGame.bitsToWord L x).length L",
+      "PalindromeGame.bitsToWord_getElem": "∀ (L x i : Nat) (hi : instLTNat.lt i L),   Eq (List.instGetElemNatLtLength.getElem (PalindromeGame.bitsToWord L x) i ⋯) (x.testBit i)",
+      "PalindromeGame.wordToBits_lt": "∀ (w : List Bool), instLTNat.lt (PalindromeGame.wordToBits w) (instHPow.hPow 2 w.length)",
+      "PalindromeGame.testBit_wordToBits": "∀ (w : List Bool) (i : Nat),   Eq ((PalindromeGame.wordToBits w).testBit i)     (if h : instLTNat.lt i w.length then List.instGetElemNatLtLength.getElem w i h else Bool.false)",
+      "PalindromeGame.bitsToWord_wordToBits": "∀ (w : List Bool), Eq (PalindromeGame.bitsToWord w.length (PalindromeGame.wordToBits w)) w",
+      "PalindromeGame.wordToBits_bitsToWord": "∀ {L x : Nat}, instLTNat.lt x (instHPow.hPow 2 L) → Eq (PalindromeGame.wordToBits (PalindromeGame.bitsToWord L x)) x",
+      "PalindromeGame.testBit_delBit": "∀ (i x k : Nat),   Eq ((PalindromeGame.delBit i x).testBit k) (ite (instLTNat.lt k i) (x.testBit k) (x.testBit (instHAdd.hAdd k 1)))",
+      "PalindromeGame.delBit_lt": "∀ {L i x : Nat},   instLTNat.lt i L →     instLTNat.lt x (instHPow.hPow 2 L) → instLTNat.lt (PalindromeGame.delBit i x) (instHPow.hPow 2 (instHSub.hSub L 1))",
+      "PalindromeGame.wordToBits_eraseIdx": "∀ {w : List Bool} {i : Nat},   instLTNat.lt i w.length →     Eq (PalindromeGame.wordToBits (w.eraseIdx i)) (PalindromeGame.delBit i (PalindromeGame.wordToBits w))",
+      "PalindromeGame.onesMask_eq": "∀ (n : Nat), Eq (PalindromeGame.onesMask n) (instHSub.hSub (instHPow.hPow 2 n) 1)",
+      "PalindromeGame.onesMask_lt": "∀ (n : Nat), instLTNat.lt (PalindromeGame.onesMask n) (instHPow.hPow 2 n)",
+      "PalindromeGame.testBit_onesMask": "∀ (n x : Nat), Eq ((PalindromeGame.onesMask n).testBit x) ((x.decLt n).decide (instLTNat.lt x n))",
+      "PalindromeGame.fullMask_lt": "∀ (L : Nat), instLTNat.lt (PalindromeGame.fullMask L) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_fullMask": "∀ (L x : Nat),   Eq ((PalindromeGame.fullMask L).testBit x) ((x.decLt (instHPow.hPow 2 L)).decide (instLTNat.lt x (instHPow.hPow 2 L)))",
+      "PalindromeGame.repDoub_lt": "∀ (w m r : Nat),   instLTNat.lt m (instHPow.hPow 2 w) →     instLTNat.lt (PalindromeGame.repDoub w m r) (instHPow.hPow 2 (instHMul.hMul w (instHPow.hPow 2 r)))",
+      "PalindromeGame.testBit_repDoub": "∀ (w m r x : Nat),   instLTNat.lt 0 w →     instLTNat.lt m (instHPow.hPow 2 w) →       Eq ((PalindromeGame.repDoub w m r).testBit x)         (((x.decLt (instHMul.hMul w (instHPow.hPow 2 r))).decide               (instLTNat.lt x (instHMul.hMul w (instHPow.hPow 2 r)))).and           (m.testBit (instHMod.hMod x w)))",
+      "PalindromeGame.bitMask_lt": "∀ {L k : Nat}, instLTNat.lt k L → instLTNat.lt (PalindromeGame.bitMask L k) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_bitMask": "∀ {L k : Nat},   instLTNat.lt k L →     ∀ (x : Nat),       Eq ((PalindromeGame.bitMask L k).testBit x)         (((x.decLt (instHPow.hPow 2 L)).decide (instLTNat.lt x (instHPow.hPow 2 L))).and (x.testBit k))",
+      "PalindromeGame.eqBitMask_lt": "∀ {L a b : Nat},   instLTNat.lt a L →     instLTNat.lt b L → instLTNat.lt (PalindromeGame.eqBitMask L a b) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_eqBitMask": "∀ {L a b : Nat},   instLTNat.lt a L →     instLTNat.lt b L →       ∀ (x : Nat),         Eq ((PalindromeGame.eqBitMask L a b).testBit x)           (((x.decLt (instHPow.hPow 2 L)).decide (instLTNat.lt x (instHPow.hPow 2 L))).and             (instBEqOfDecidableEq.beq (x.testBit a) (x.testBit b)))",
+      "PalindromeGame.palMaskAux_lt": "∀ (L m : Nat), instLTNat.lt (PalindromeGame.palMaskAux L m) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_palMaskAux": "∀ (L m x : Nat),   instLENat.le m (instHDiv.hDiv L 2) →     instLTNat.lt x (instHPow.hPow 2 L) →       Eq ((PalindromeGame.palMaskAux L m).testBit x)         ((m.decidableBallLT fun i a => Eq (x.testBit i) (x.testBit (instHSub.hSub (instHSub.hSub L 1) i))).decide           (∀ (i : Nat), instLTNat.lt i m → Eq (x.testBit i) (x.testBit (instHSub.hSub (instHSub.hSub L 1) i))))",
+      "PalindromeGame.palMask_lt": "∀ (L : Nat), instLTNat.lt (PalindromeGame.palMask L) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_palMask": "∀ (L x : Nat),   instLTNat.lt x (instHPow.hPow 2 L) →     Eq ((PalindromeGame.palMask L).testBit x)       ((PalindromeGame.instDecidablePredIsPalindrome (PalindromeGame.bitsToWord L x)).decide         (PalindromeGame.IsPalindrome (PalindromeGame.bitsToWord L x)))",
+      "PalindromeGame.testBit_insertBitMask": "∀ {L i M : Nat},   instLTNat.lt i L →     instLTNat.lt M (instHPow.hPow 2 (instHPow.hPow 2 (instHSub.hSub L 1))) →       ∀ (x : Nat), Eq ((PalindromeGame.insertBitMask L i M).testBit x) (M.testBit (PalindromeGame.delBit i x))",
+      "PalindromeGame.insertBitMask_lt": "∀ {L i M : Nat},   instLTNat.lt i L →     instLTNat.lt M (instHPow.hPow 2 (instHPow.hPow 2 (instHSub.hSub L 1))) →       instLTNat.lt (PalindromeGame.insertBitMask L i M) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.gameState_zero": "Eq (PalindromeGame.gameState 0) { fst := 1, snd := { fst := 0, snd := 0 } }",
+      "PalindromeGame.gameState_succ": "∀ (L : Nat),   Eq (PalindromeGame.gameState (instHAdd.hAdd L 1)) (PalindromeGame.nextGameState L (PalindromeGame.gameState L))",
+      "PalindromeGame.winMaskFromAux_lt": "∀ {L goodPrev m : Nat},   instLENat.le m L →     instLTNat.lt goodPrev (instHPow.hPow 2 (instHPow.hPow 2 (instHSub.hSub L 1))) →       instLTNat.lt (PalindromeGame.winMaskFromAux L goodPrev m) (instHPow.hPow 2 (instHPow.hPow 2 L))",
+      "PalindromeGame.testBit_winMaskFromAux": "∀ {L goodPrev m : Nat},   instLENat.le m L →     instLTNat.lt goodPrev (instHPow.hPow 2 (instHPow.hPow 2 (instHSub.hSub L 1))) →       ∀ (x : Nat),         Eq ((PalindromeGame.winMaskFromAux L goodPrev m).testBit x)           (m.decidableExistsLT.decide             (Exists fun i => And (instLTNat.lt i m) (Eq (goodPrev.testBit (PalindromeGame.delBit i x)) Bool.true)))",
+      "PalindromeGame.gameState_spec": "∀ (L : Nat),   have st := PalindromeGame.gameState L;   And (instLTNat.lt st.fst (instHPow.hPow 2 (instHPow.hPow 2 L)))     (And (instLTNat.lt st.snd.fst (instHPow.hPow 2 (instHPow.hPow 2 L)))       (And (instLTNat.lt st.snd.snd (instHPow.hPow 2 (instHPow.hPow 2 L)))         (∀ (x : Nat),           instLTNat.lt x (instHPow.hPow 2 L) →             And               (Eq (st.fst.testBit x)                 ((PalindromeGame.instDecidablePredIsPalindrome (PalindromeGame.bitsToWord L x)).decide                   (PalindromeGame.IsPalindrome (PalindromeGame.bitsToWord L x))))               (And                 (Eq (st.snd.fst.testBit x)                   ((PalindromeGame.instDecidablePredIsWinning (PalindromeGame.bitsToWord L x)).decide                     (PalindromeGame.IsWinning (PalindromeGame.bitsToWord L x))))                 (Eq (st.snd.snd.testBit x)                   ((PalindromeGame.instDecidablePredIsLosing (PalindromeGame.bitsToWord L x)).decide                     (PalindromeGame.IsLosing (PalindromeGame.bitsToWord L x))))))))",
+      "PalindromeGame.isLosing_iff_gameState": "∀ (w : List Bool),   Iff (PalindromeGame.IsLosing w)     (Eq ((PalindromeGame.gameState w.length).snd.snd.testBit (PalindromeGame.wordToBits w)) Bool.true)",
+      "PalindromeGame.isWinning_iff_gameState": "∀ (w : List Bool),   Iff (PalindromeGame.IsWinning w)     (Eq ((PalindromeGame.gameState w.length).snd.fst.testBit (PalindromeGame.wordToBits w)) Bool.true)",
+      "PalindromeGame.profileBandLoop_spec": "∀ (L j : Nat),   instLENat.le j (instHDiv.hDiv L 2) →     ∀ (x : Nat),       instLTNat.lt x (instHPow.hPow 2 L) →         have st := PalindromeGame.profileBandLoop L j;         have w := PalindromeGame.bitsToWord L x;         let inBand := ∀ (r : Nat), instLENat.le r j → Int.instLEInt.le (abs (PalindromeGame.profileDiff w r)) 1;         And (Eq (st.fst.testBit x) (instDecidableAnd.decide (And inBand (Eq (PalindromeGame.profileDiff w j) (-1)))))           (And             (Eq (st.snd.fst.testBit x) (instDecidableAnd.decide (And inBand (Eq (PalindromeGame.profileDiff w j) 0))))             (And               (Eq (st.snd.snd.fst.testBit x)                 (instDecidableAnd.decide (And inBand (Eq (PalindromeGame.profileDiff w j) 1))))               (Eq (st.snd.snd.snd.testBit x) (instDecidableNot.decide (Not inBand)))))",
+      "PalindromeGame.conjectureAt_of_mask_disjoint": "∀ (k : Nat),   Eq       (instHAndOfAndOp.hAnd (PalindromeGame.gameState (instHAdd.hAdd (instHMul.hMul 2 k) 1)).snd.snd         (PalindromeGame.outOfBandMask (instHAdd.hAdd (instHMul.hMul 2 k) 1)))       0 →     PalindromeGame.PalindromeProfileConjectureAt k",
+      "PalindromeGame.swarPopcount_eq_card": "∀ (L M : Nat),   instLTNat.lt M (instHPow.hPow 2 (instHPow.hPow 2 L)) →     Eq (PalindromeGame.swarPopcount L M)       (Finset.filter (fun x => Eq (M.testBit x) Bool.true) (Finset.range (instHPow.hPow 2 L))).card",
+      "PalindromeGame.losingCount_eq_swarPopcount": "∀ (L : Nat), Eq (PalindromeGame.losingCount L) (PalindromeGame.swarPopcount L (PalindromeGame.gameState L).snd.snd)",
+      "PalindromeGame.uniqueWinningMove_of_check": "∀ {w target : List Bool} {L : Nat},   Eq w.length (instHAdd.hAdd L 1) →     Eq (PalindromeGame.checkUniqueWinningMove (instHAdd.hAdd L 1) w target (PalindromeGame.gameState L)) Bool.true →       ∀ (u : List Bool),         PalindromeGame.DeletesTo w u →           Iff (Or (PalindromeGame.IsPalindrome u) (PalindromeGame.IsLosing u)) (Eq u target)",
+      "PalindromeGame.conjecture_exhaustive_le_15": "∀ (k : Nat), instLENat.le k 7 → PalindromeGame.PalindromeProfileConjectureAt k",
+      "PalindromeGame.even_companion_unconditional_le_16": "∀ {k : Nat},   instLENat.le 1 k →     instLENat.le k 8 →       ∀ {w : List Bool},         Eq w.length (instHMul.hMul 2 k) →           Or (Exists fun j => And (instLENat.le j k) (Int.instLEInt.le 3 (abs (PalindromeGame.profileDiff w j))))               (And (Exists fun j1 => And (instLENat.le j1 k) (Int.instLEInt.le 2 (PalindromeGame.profileDiff w j1)))                 (Exists fun j2 => And (instLENat.le j2 k) (Int.instLEInt.le (PalindromeGame.profileDiff w j2) (-2)))) →             PalindromeGame.IsLosing w",
+      "PalindromeGame.losingCount_table_le_15": "And (Eq (PalindromeGame.losingCount 1) 0)   (And (Eq (PalindromeGame.losingCount 2) 0)     (And (Eq (PalindromeGame.losingCount 3) 0)       (And (Eq (PalindromeGame.losingCount 4) 2)         (And (Eq (PalindromeGame.losingCount 5) 0)           (And (Eq (PalindromeGame.losingCount 6) 22)             (And (Eq (PalindromeGame.losingCount 7) 4)               (And (Eq (PalindromeGame.losingCount 8) 122)                 (And (Eq (PalindromeGame.losingCount 9) 24)                   (And (Eq (PalindromeGame.losingCount 10) 606)                     (And (Eq (PalindromeGame.losingCount 11) 84)                       (And (Eq (PalindromeGame.losingCount 12) 2854)                         (And (Eq (PalindromeGame.losingCount 13) 256)                           (And (Eq (PalindromeGame.losingCount 14) 12810)                             (Eq (PalindromeGame.losingCount 15) 708))))))))))))))",
+      "PalindromeGame.losingCount_five": "Eq (PalindromeGame.losingCount 5) 0",
+      "PalindromeGame.losingCount_seven": "Eq (PalindromeGame.losingCount 7) 4",
+      "PalindromeGame.length4_losing_iff": "∀ {w : List Bool},   Eq w.length 4 → Iff (PalindromeGame.IsLosing w) (Or (Eq w PalindromeGame.w0011) (Eq w PalindromeGame.w1100))",
+      "PalindromeGame.length7_losing_iff": "∀ {w : List Bool},   Eq w.length 7 →     Iff (PalindromeGame.IsLosing w)       (Or (Eq w PalindromeGame.w0010001)         (Or (Eq w PalindromeGame.w1000100) (Or (Eq w PalindromeGame.w1101110) (Eq w PalindromeGame.w0111011))))",
+      "PalindromeGame.shell_core_losing": "∀ (X c : List Bool),   Or (Eq c PalindromeGame.w0010001)       (Or (Eq c PalindromeGame.w1000100) (Or (Eq c PalindromeGame.w1101110) (Eq c PalindromeGame.w0111011))) →     PalindromeGame.IsLosing (instHAppendOfAppend.hAppend (instHAppendOfAppend.hAppend X c) X.reverse)",
+      "PalindromeGame.losingCount_odd_lower_bound": "∀ {k : Nat},   instLENat.le 3 k →     instLENat.le (instHPow.hPow 2 (instHSub.hSub k 1))       (PalindromeGame.losingCount (instHAdd.hAdd (instHMul.hMul 2 k) 1))",
+      "PalindromeGame.w0010001_losing": "PalindromeGame.IsLosing PalindromeGame.w0010001",
+      "PalindromeGame.w0010001_mismatches": "Eq (PalindromeGame.mirrorMismatches PalindromeGame.w0010001) 2",
+      "PalindromeGame.w0010001_explicit_replies": "∀ (i : Nat),   instLTNat.lt i 7 →     Exists fun j =>       And (instLTNat.lt j 6) (PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx i).eraseIdx j))",
+      "PalindromeGame.w0000011_winning": "PalindromeGame.IsWinning PalindromeGame.w0000011",
+      "PalindromeGame.w000011_losing": "PalindromeGame.IsLosing PalindromeGame.w000011",
+      "PalindromeGame.w0000011_middle_move_losing": "And (PalindromeGame.DeletesTo PalindromeGame.w0000011 PalindromeGame.w000011)   (And (Eq (PalindromeGame.w0000011.eraseIdx 3) PalindromeGame.w000011)     (PalindromeGame.IsLosing PalindromeGame.w000011))",
+      "PalindromeGame.w000011_reply_tree": "And (∀ (i : Nat), instLTNat.lt i 4 → Eq ((PalindromeGame.w000011.eraseIdx i).eraseIdx 0) PalindromeGame.w0011)   (And (PalindromeGame.IsLosing PalindromeGame.w0011)     (∀ (i : Nat),       instLENat.le 4 i →         instLTNat.lt i 6 → PalindromeGame.IsPalindrome ((PalindromeGame.w000011.eraseIdx i).eraseIdx 4)))",
+      "PalindromeGame.w00110011_losing": "PalindromeGame.IsLosing PalindromeGame.w00110011",
+      "PalindromeGame.w001100011_winning": "PalindromeGame.IsWinning PalindromeGame.w001100011",
+      "PalindromeGame.w001100011_unique_winning_move": "And (Eq (PalindromeGame.w001100011.eraseIdx 4) PalindromeGame.w00110011)   (And (Eq (PalindromeGame.w001100011.eraseIdx 5) PalindromeGame.w00110011)     (And (Eq (PalindromeGame.w001100011.eraseIdx 6) PalindromeGame.w00110011)       (∀ (u : List Bool),         PalindromeGame.DeletesTo PalindromeGame.w001100011 u →           Iff (Or (PalindromeGame.IsPalindrome u) (PalindromeGame.IsLosing u)) (Eq u PalindromeGame.w00110011))))",
+      "PalindromeGame.w0010100100001_losing": "PalindromeGame.IsLosing PalindromeGame.w0010100100001",
+      "PalindromeGame.w0010100100001_mismatches": "Eq (PalindromeGame.mirrorMismatches PalindromeGame.w0010100100001) 4",
+      "PalindromeGame.w001010000011_losing": "PalindromeGame.IsLosing PalindromeGame.w001010000011",
+      "PalindromeGame.w0010010000011_winning": "PalindromeGame.IsWinning PalindromeGame.w0010010000011",
+      "PalindromeGame.w0010010000011_unique_winning_move": "And (Eq (PalindromeGame.w0010010000011.eraseIdx 3) PalindromeGame.w001010000011)   (And (Eq (PalindromeGame.w0010010000011.eraseIdx 4) PalindromeGame.w001010000011)     (∀ (u : List Bool),       PalindromeGame.DeletesTo PalindromeGame.w0010010000011 u →         Iff (Or (PalindromeGame.IsPalindrome u) (PalindromeGame.IsLosing u)) (Eq u PalindromeGame.w001010000011)))",
+      "PalindromeGame.w00010100000101_losing": "PalindromeGame.IsLosing PalindromeGame.w00010100000101",
+      "PalindromeGame.w000100100000101_winning": "PalindromeGame.IsWinning PalindromeGame.w000100100000101",
+      "PalindromeGame.w000100100000101_unique_winning_move": "And (Eq (PalindromeGame.w000100100000101.eraseIdx 4) PalindromeGame.w00010100000101)   (And (Eq (PalindromeGame.w000100100000101.eraseIdx 5) PalindromeGame.w00010100000101)     (∀ (u : List Bool),       PalindromeGame.DeletesTo PalindromeGame.w000100100000101 u →         Iff (Or (PalindromeGame.IsPalindrome u) (PalindromeGame.IsLosing u)) (Eq u PalindromeGame.w00010100000101)))"
+    },
+    "verify_axiom_queries_count": 175,
+    "trusted_definition_surface": [
+      "PalindromeGame.DeletesTo (PalindromeGame.Defs)",
+      "PalindromeGame.IsLosing (PalindromeGame.Defs)",
+      "PalindromeGame.IsPalindrome (PalindromeGame.Defs)",
+      "PalindromeGame.IsWinning (PalindromeGame.Defs)",
+      "PalindromeGame.IsWinning._proof_1 (PalindromeGame.Defs)",
+      "PalindromeGame.PalindromeProfileConjecture (PalindromeGame.Defs)",
+      "PalindromeGame.PalindromeProfileConjectureAt (PalindromeGame.Defs)",
+      "PalindromeGame.bitMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.bitVal (PalindromeGame.Defs)",
+      "PalindromeGame.bitsToWord (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.bitsToWord_getElem._proof_1 (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.checkUniqueWinningMove (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.complement (PalindromeGame.Defs)",
+      "PalindromeGame.countOnes (PalindromeGame.Defs)",
+      "PalindromeGame.countZeros (PalindromeGame.Defs)",
+      "PalindromeGame.delBit (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.endDiffLosingCount (PalindromeGame.Defs)",
+      "PalindromeGame.eqBitMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.fullMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.gameState (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.gameState._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.halfShiftSet (PalindromeGame.HalfWeight)",
+      "PalindromeGame.insertBitMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.instDecidablePredIsLosing (PalindromeGame.Defs)",
+      "PalindromeGame.instDecidablePredIsLosing._proof_1 (PalindromeGame.Defs)",
+      "PalindromeGame.instDecidablePredIsPalindrome (PalindromeGame.Defs)",
+      "PalindromeGame.instDecidablePredIsPalindrome._aux_1 (PalindromeGame.Defs)",
+      "PalindromeGame.instDecidablePredIsWinning (PalindromeGame.Defs)",
+      "PalindromeGame.isWinningBool (PalindromeGame.Defs)",
+      "PalindromeGame.isWinningBool._proof_1 (PalindromeGame.Defs)",
+      "PalindromeGame.losingCount (PalindromeGame.Defs)",
+      "PalindromeGame.mirrorMismatches (PalindromeGame.Defs)",
+      "PalindromeGame.nextGameState (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.onesMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.outOfBandMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.palMask (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.palMaskAux (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.palMaskAux._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.profileBandLoop (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.profileBandLoop._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.profileBandLoop.match_1 (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.profileDiff (PalindromeGame.Defs)",
+      "PalindromeGame.profileDiff_eraseIdx_left_of_lt._proof_2 (PalindromeGame.EvenCompanion)",
+      "PalindromeGame.profileDiff_eraseIdx_left_of_lt._proof_4 (PalindromeGame.EvenCompanion)",
+      "PalindromeGame.profileDiff_succ._proof_2 (PalindromeGame.Defs)",
+      "PalindromeGame.repDoub (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.repDoub._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.repDoub.match_1 (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.runCount (PalindromeGame.Defs)",
+      "PalindromeGame.runCount._f (PalindromeGame.Defs)",
+      "PalindromeGame.runCount.match_1 (PalindromeGame.Defs)",
+      "PalindromeGame.spreadLoop (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.spreadLoop._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.spreadLoop.match_1 (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.swarPopcount (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.swarPopcountAux (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.swarPopcountAux._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.swarStep (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.w0000011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w000011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w000100100000101 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w00010100000101 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w0010001 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w0010010000011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w001010000011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w0010100100001 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w0011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w001100011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w00110011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w0111011 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w1000100 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w1100 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.w1101110 (PalindromeGame.ExamplesAndCensus)",
+      "PalindromeGame.winMaskFromAux (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.winMaskFromAux._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.winningCount (PalindromeGame.Defs)",
+      "PalindromeGame.wordToBits (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.wordToBits._f (PalindromeGame.BitmaskEngine)",
+      "PalindromeGame.wordToBits.match_1 (PalindromeGame.BitmaskEngine)"
+    ],
+    "custom_definition_count": 79,
+    "spec_comparator_checked": 94,
+    "spec_comparator_theorems_checked": 62,
+    "spec_comparator_definitions_checked": 32,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PalindromeGame.isWinningBool_eq_true_iff": "∀ (w : List Bool), PalindromeGame.isWinningBool w = true ↔ PalindromeGame.IsWinning w",
+      "PalindromeGame.halfWeight_odd_winning": "∀ {w : List Bool} {k : ℕ}, w.length = 2 * k + 1 → PalindromeGame.profileDiff w k ≠ 0 → PalindromeGame.IsWinning w",
+      "PalindromeGame.halfWeight_even_losing": "∀ {w : List Bool} {k : ℕ}, w.length = 2 * k → 2 ≤ |PalindromeGame.profileDiff w k| → PalindromeGame.IsLosing w",
+      "PalindromeGame.halfWeight_odd_losing": "∀ {w : List Bool} {k : ℕ}, w.length = 2 * k + 1 → PalindromeGame.IsLosing w → PalindromeGame.profileDiff w k = 0",
+      "PalindromeGame.losing_odd_even_mismatches": "∀ {w : List Bool} {k : ℕ}, w.length = 2 * k + 1 → PalindromeGame.IsLosing w → Even (PalindromeGame.mirrorMismatches w)",
+      "PalindromeGame.losingCount_odd_add_pal_le": "∀ (k : ℕ), PalindromeGame.losingCount (2 * k + 1) + 2 ^ (k + 1) ≤ 2 * (2 * k).choose k",
+      "PalindromeGame.winningCount_even_le_three_choose": "∀ (k : ℕ), PalindromeGame.winningCount (2 * k) ≤ 3 * (2 * k).choose k",
+      "PalindromeGame.losingShare_odd_le": "∀ (k : ℕ), ↑(PalindromeGame.losingCount (2 * k + 1)) / 2 ^ (2 * k + 1) ≤ 1 / √(2 * ↑k + 1)",
+      "PalindromeGame.winningShare_even_le": "∀ (k : ℕ), ↑(PalindromeGame.winningCount (2 * k)) / 2 ^ (2 * k) ≤ 3 / √(2 * ↑k + 1)",
+      "PalindromeGame.losingShare_odd_tendsto_zero": "Filter.Tendsto (fun (k : ℕ) => ↑(PalindromeGame.losingCount (2 * k + 1)) / 2 ^ (2 * k + 1)) Filter.atTop (nhds 0)",
+      "PalindromeGame.winningShare_even_tendsto_zero": "Filter.Tendsto (fun (k : ℕ) => ↑(PalindromeGame.winningCount (2 * k)) / 2 ^ (2 * k)) Filter.atTop (nhds 0)",
+      "PalindromeGame.profileDiff_wrap": "∀ (a : Bool) (w : List Bool) (j : ℕ), PalindromeGame.profileDiff (a :: w ++ [a]) (j + 1) = PalindromeGame.profileDiff w j",
+      "PalindromeGame.isPalindrome_wrap": "∀ (a : Bool) (w : List Bool), PalindromeGame.IsPalindrome ([a] ++ w ++ [a]) ↔ PalindromeGame.IsPalindrome w",
+      "PalindromeGame.isWinning_wrap": "∀ (a : Bool) (w : List Bool), PalindromeGame.IsWinning ([a] ++ w ++ [a]) ↔ PalindromeGame.IsWinning w",
+      "PalindromeGame.isLosing_wrap": "∀ (a : Bool) (w : List Bool), PalindromeGame.IsLosing ([a] ++ w ++ [a]) ↔ PalindromeGame.IsLosing w",
+      "PalindromeGame.isPalindrome_shell": "∀ (X w : List Bool), PalindromeGame.IsPalindrome (X ++ w ++ X.reverse) ↔ PalindromeGame.IsPalindrome w",
+      "PalindromeGame.isWinning_shell": "∀ (X w : List Bool), PalindromeGame.IsWinning (X ++ w ++ X.reverse) ↔ PalindromeGame.IsWinning w",
+      "PalindromeGame.isLosing_shell": "∀ (X w : List Bool), PalindromeGame.IsLosing (X ++ w ++ X.reverse) ↔ PalindromeGame.IsLosing w",
+      "PalindromeGame.losingCount_recurrence": "∀ (L : ℕ), 2 ≤ L → PalindromeGame.losingCount L = 2 * PalindromeGame.losingCount (L - 2) + PalindromeGame.endDiffLosingCount L",
+      "PalindromeGame.losingCount_odd_telescope": "∀ (k : ℕ), PalindromeGame.losingCount (2 * k + 1) = ∑ j ∈ Finset.range (k + 1), 2 ^ (k - j) * PalindromeGame.endDiffLosingCount (2 * j + 1)",
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": "PalindromeGame.PalindromeProfileConjecture ↔ ∀ (k : ℕ) (w : List Bool), w.length = 2 * k + 1 → w.head? ≠ w.getLast? → PalindromeGame.IsLosing w → ∀ j ≤ k, |PalindromeGame.profileDiff w j| ≤ 1",
+      "PalindromeGame.length7_losing_iff": "∀ {w : List Bool}, w.length = 7 → (PalindromeGame.IsLosing w ↔ w = PalindromeGame.w0010001 ∨ w = PalindromeGame.w1000100 ∨ w = PalindromeGame.w1101110 ∨ w = PalindromeGame.w0111011)",
+      "PalindromeGame.losingCount_seven": "PalindromeGame.losingCount 7 = 4",
+      "PalindromeGame.shell_core_losing": "∀ (X c : List Bool), c = PalindromeGame.w0010001 ∨ c = PalindromeGame.w1000100 ∨ c = PalindromeGame.w1101110 ∨ c = PalindromeGame.w0111011 → PalindromeGame.IsLosing (X ++ c ++ X.reverse)",
+      "PalindromeGame.losingCount_odd_lower_bound": "∀ {k : ℕ}, 3 ≤ k → 2 ^ (k - 1) ≤ PalindromeGame.losingCount (2 * k + 1)",
+      "PalindromeGame.even_companion_losing": "∀ {k : ℕ}, 1 ≤ k → PalindromeGame.PalindromeProfileConjectureAt (k - 1) → ∀ {w : List Bool}, w.length = 2 * k → ((∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2) → PalindromeGame.IsLosing w",
+      "PalindromeGame.even_companion_winning": "∀ {k : ℕ}, 1 ≤ k → PalindromeGame.PalindromeProfileConjectureAt (k - 1) → ∀ {w : List Bool}, w.length = 2 * k → PalindromeGame.IsWinning w → (∀ j ≤ k, |PalindromeGame.profileDiff w j| ≤ 2) ∧ ¬((∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2)",
+      "PalindromeGame.even_companion_unconditional_le_16": "∀ {k : ℕ}, 1 ≤ k → k ≤ 8 → ∀ {w : List Bool}, w.length = 2 * k → ((∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2) → PalindromeGame.IsLosing w",
+      "PalindromeGame.conjecture_exhaustive_le_15": "∀ k ≤ 7, PalindromeGame.PalindromeProfileConjectureAt k",
+      "PalindromeGame.losingCount_table_le_15": "PalindromeGame.losingCount 1 = 0 ∧ PalindromeGame.losingCount 2 = 0 ∧ PalindromeGame.losingCount 3 = 0 ∧ PalindromeGame.losingCount 4 = 2 ∧ PalindromeGame.losingCount 5 = 0 ∧ PalindromeGame.losingCount 6 = 22 ∧ PalindromeGame.losingCount 7 = 4 ∧ PalindromeGame.losingCount 8 = 122 ∧ PalindromeGame.losingCount 9 = 24 ∧ PalindromeGame.losingCount 10 = 606 ∧ PalindromeGame.losingCount 11 = 84 ∧ PalindromeGame.losingCount 12 = 2854 ∧ PalindromeGame.losingCount 13 = 256 ∧ PalindromeGame.losingCount 14 = 12810 ∧ PalindromeGame.losingCount 15 = 708",
+      "PalindromeGame.length4_losing_iff": "∀ {w : List Bool}, w.length = 4 → (PalindromeGame.IsLosing w ↔ w = PalindromeGame.w0011 ∨ w = PalindromeGame.w1100)",
+      "PalindromeGame.w0010001_explicit_replies": "∀ i < 7, ∃ j < 6, PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx i).eraseIdx j)",
+      "PalindromeGame.w0000011_winning": "PalindromeGame.IsWinning PalindromeGame.w0000011",
+      "PalindromeGame.w0000011_no_immediate_palindrome": "∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w0000011 u → ¬PalindromeGame.IsPalindrome u",
+      "PalindromeGame.w0000011_middle_move_losing": "PalindromeGame.DeletesTo PalindromeGame.w0000011 PalindromeGame.w000011 ∧ PalindromeGame.w0000011.eraseIdx 3 = PalindromeGame.w000011 ∧ PalindromeGame.IsLosing PalindromeGame.w000011",
+      "PalindromeGame.w000011_reply_tree": "(∀ i < 4, (PalindromeGame.w000011.eraseIdx i).eraseIdx 0 = PalindromeGame.w0011) ∧ PalindromeGame.IsLosing PalindromeGame.w0011 ∧ ∀ (i : ℕ), 4 ≤ i → i < 6 → PalindromeGame.IsPalindrome ((PalindromeGame.w000011.eraseIdx i).eraseIdx 4)",
+      "PalindromeGame.w001100011_winning": "PalindromeGame.IsWinning PalindromeGame.w001100011",
+      "PalindromeGame.w00110011_losing": "PalindromeGame.IsLosing PalindromeGame.w00110011",
+      "PalindromeGame.w001100011_unique_winning_move": "PalindromeGame.w001100011.eraseIdx 4 = PalindromeGame.w00110011 ∧ PalindromeGame.w001100011.eraseIdx 5 = PalindromeGame.w00110011 ∧ PalindromeGame.w001100011.eraseIdx 6 = PalindromeGame.w00110011 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w001100011 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w00110011)",
+      "PalindromeGame.w0010100100001_losing": "PalindromeGame.IsLosing PalindromeGame.w0010100100001",
+      "PalindromeGame.w0010100100001_mismatches": "PalindromeGame.mirrorMismatches PalindromeGame.w0010100100001 = 4",
+      "PalindromeGame.w0010010000011_winning": "PalindromeGame.IsWinning PalindromeGame.w0010010000011",
+      "PalindromeGame.w001010000011_losing": "PalindromeGame.IsLosing PalindromeGame.w001010000011",
+      "PalindromeGame.w0010010000011_unique_winning_move": "PalindromeGame.w0010010000011.eraseIdx 3 = PalindromeGame.w001010000011 ∧ PalindromeGame.w0010010000011.eraseIdx 4 = PalindromeGame.w001010000011 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w0010010000011 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w001010000011)",
+      "PalindromeGame.w000100100000101_winning": "PalindromeGame.IsWinning PalindromeGame.w000100100000101",
+      "PalindromeGame.w00010100000101_losing": "PalindromeGame.IsLosing PalindromeGame.w00010100000101",
+      "PalindromeGame.w000100100000101_unique_winning_move": "PalindromeGame.w000100100000101.eraseIdx 4 = PalindromeGame.w00010100000101 ∧ PalindromeGame.w000100100000101.eraseIdx 5 = PalindromeGame.w00010100000101 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w000100100000101 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w00010100000101)",
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": "PalindromeGame.endDiffLosingCount 7 = 4 ∧ PalindromeGame.endDiffLosingCount 9 = 16 ∧ PalindromeGame.endDiffLosingCount 11 = 36 ∧ PalindromeGame.endDiffLosingCount 13 = 88 ∧ PalindromeGame.endDiffLosingCount 15 = 196",
+      "PalindromeGame.w0010001_losing": "PalindromeGame.IsLosing PalindromeGame.w0010001",
+      "PalindromeGame.w0010001_profile": "PalindromeGame.profileDiff PalindromeGame.w0010001 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 3 = 0",
+      "PalindromeGame.w0010001_mismatches": "PalindromeGame.mirrorMismatches PalindromeGame.w0010001 = 2",
+      "PalindromeGame.w0000011_profile": "PalindromeGame.profileDiff PalindromeGame.w0000011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 3 = -2",
+      "PalindromeGame.w0000011_positions_one_to_five": "∀ i < 5, PalindromeGame.w0000011.eraseIdx i = PalindromeGame.w000011",
+      "PalindromeGame.w001100011_profile": "PalindromeGame.profileDiff PalindromeGame.w001100011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 3 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 4 = 0",
+      "PalindromeGame.w0010100100001_profile": "PalindromeGame.profileDiff PalindromeGame.w0010100100001 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 3 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 4 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 5 = 1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 6 = 0",
+      "PalindromeGame.w0010010000011_profile": "PalindromeGame.profileDiff PalindromeGame.w0010010000011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 3 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 4 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 5 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 6 = 0",
+      "PalindromeGame.w000100100000101_profile": "PalindromeGame.profileDiff PalindromeGame.w000100100000101 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 3 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 4 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 5 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 6 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 7 = 0",
+      "PalindromeGame.paper_thm1_halfWeight": "(∀ {k : ℕ} {w : List Bool}, w.length = 2 * k + 1 → PalindromeGame.profileDiff w k ≠ 0 → PalindromeGame.IsWinning w) ∧ (∀ {k : ℕ} {w : List Bool}, w.length = 2 * k → 2 ≤ |PalindromeGame.profileDiff w k| → PalindromeGame.IsLosing w) ∧ (∀ {k : ℕ} {w : List Bool}, w.length = 2 * k + 1 → PalindromeGame.IsLosing w → PalindromeGame.profileDiff w k = 0 ∧ Even (PalindromeGame.mirrorMismatches w)) ∧ (∀ (k : ℕ), PalindromeGame.losingCount (2 * k + 1) + 2 ^ (k + 1) ≤ 2 * (2 * k).choose k ∧ PalindromeGame.winningCount (2 * k) ≤ 3 * (2 * k).choose k) ∧ (∀ (k : ℕ), ↑(PalindromeGame.losingCount (2 * k + 1)) / 2 ^ (2 * k + 1) ≤ 1 / √(2 * ↑k + 1) ∧ ↑(PalindromeGame.winningCount (2 * k)) / 2 ^ (2 * k) ≤ 3 / √(2 * ↑k + 1)) ∧ Filter.Tendsto (fun (k : ℕ) => ↑(PalindromeGame.losingCount (2 * k + 1)) / 2 ^ (2 * k + 1)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (k : ℕ) => ↑(PalindromeGame.winningCount (2 * k)) / 2 ^ (2 * k)) Filter.atTop (nhds 0)",
+      "PalindromeGame.paper_thm2_strip": "(∀ (a : Bool) (v : List Bool), (PalindromeGame.IsPalindrome ([a] ++ v ++ [a]) ↔ PalindromeGame.IsPalindrome v) ∧ (PalindromeGame.IsWinning ([a] ++ v ++ [a]) ↔ PalindromeGame.IsWinning v) ∧ (PalindromeGame.IsLosing ([a] ++ v ++ [a]) ↔ PalindromeGame.IsLosing v)) ∧ (∀ (X v : List Bool), (PalindromeGame.IsPalindrome (X ++ v ++ X.reverse) ↔ PalindromeGame.IsPalindrome v) ∧ (PalindromeGame.IsWinning (X ++ v ++ X.reverse) ↔ PalindromeGame.IsWinning v) ∧ (PalindromeGame.IsLosing (X ++ v ++ X.reverse) ↔ PalindromeGame.IsLosing v)) ∧ (∀ (L : ℕ), 2 ≤ L → PalindromeGame.losingCount L = 2 * PalindromeGame.losingCount (L - 2) + PalindromeGame.endDiffLosingCount L) ∧ (∀ (k : ℕ), PalindromeGame.losingCount (2 * k + 1) = ∑ j ∈ Finset.range (k + 1), 2 ^ (k - j) * PalindromeGame.endDiffLosingCount (2 * j + 1)) ∧ (PalindromeGame.PalindromeProfileConjecture ↔ ∀ (k : ℕ) (w : List Bool), w.length = 2 * k + 1 → w.head? ≠ w.getLast? → PalindromeGame.IsLosing w → ∀ j ≤ k, |PalindromeGame.profileDiff w j| ≤ 1) ∧ ∀ {k : ℕ} {w : List Bool}, w.length = 2 * k + 1 → PalindromeGame.IsLosing w → (∃ j ≤ k, 2 ≤ |PalindromeGame.profileDiff w j|) → (∀ m < k, PalindromeGame.PalindromeProfileConjectureAt m) → w.head? ≠ w.getLast?",
+      "PalindromeGame.paper_thm3_shell": "(∀ {w : List Bool}, w.length = 7 → (PalindromeGame.IsLosing w ↔ w = PalindromeGame.w0010001 ∨ w = PalindromeGame.w1000100 ∨ w = PalindromeGame.w1101110 ∨ w = PalindromeGame.w0111011)) ∧ PalindromeGame.losingCount 7 = 4 ∧ (∀ (X c : List Bool), c = PalindromeGame.w0010001 ∨ c = PalindromeGame.w1000100 ∨ c = PalindromeGame.w1101110 ∨ c = PalindromeGame.w0111011 → PalindromeGame.IsLosing (X ++ c ++ X.reverse)) ∧ ∀ {k : ℕ}, 3 ≤ k → 2 ^ (k - 1) ≤ PalindromeGame.losingCount (2 * k + 1)",
+      "PalindromeGame.paper_prop4_evenCompanion": "(∀ {k : ℕ}, 1 ≤ k → PalindromeGame.PalindromeProfileConjectureAt (k - 1) → ∀ {w : List Bool}, w.length = 2 * k → ((∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2) → PalindromeGame.IsLosing w) ∧ (∀ {k : ℕ}, 1 ≤ k → PalindromeGame.PalindromeProfileConjectureAt (k - 1) → ∀ {w : List Bool}, w.length = 2 * k → PalindromeGame.IsWinning w → (∀ j ≤ k, |PalindromeGame.profileDiff w j| ≤ 2) ∧ ¬((∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2)) ∧ ∀ {k : ℕ}, 1 ≤ k → k ≤ 8 → ∀ {w : List Bool}, w.length = 2 * k → ((∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2) → PalindromeGame.IsLosing w",
+      "PalindromeGame.paper_prop5_censusAndExamples": "(∀ k ≤ 7, PalindromeGame.PalindromeProfileConjectureAt k) ∧ (PalindromeGame.losingCount 1 = 0 ∧ PalindromeGame.losingCount 2 = 0 ∧ PalindromeGame.losingCount 3 = 0 ∧ PalindromeGame.losingCount 4 = 2 ∧ PalindromeGame.losingCount 5 = 0 ∧ PalindromeGame.losingCount 6 = 22 ∧ PalindromeGame.losingCount 7 = 4 ∧ PalindromeGame.losingCount 8 = 122 ∧ PalindromeGame.losingCount 9 = 24 ∧ PalindromeGame.losingCount 10 = 606 ∧ PalindromeGame.losingCount 11 = 84 ∧ PalindromeGame.losingCount 12 = 2854 ∧ PalindromeGame.losingCount 13 = 256 ∧ PalindromeGame.losingCount 14 = 12810 ∧ PalindromeGame.losingCount 15 = 708) ∧ (PalindromeGame.endDiffLosingCount 7 = 4 ∧ PalindromeGame.endDiffLosingCount 9 = 16 ∧ PalindromeGame.endDiffLosingCount 11 = 36 ∧ PalindromeGame.endDiffLosingCount 13 = 88 ∧ PalindromeGame.endDiffLosingCount 15 = 196) ∧ (∀ {w : List Bool}, w.length = 4 → (PalindromeGame.IsLosing w ↔ w = PalindromeGame.w0011 ∨ w = PalindromeGame.w1100)) ∧ (PalindromeGame.IsLosing PalindromeGame.w0010001 ∧ (PalindromeGame.profileDiff PalindromeGame.w0010001 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010001 3 = 0) ∧ PalindromeGame.mirrorMismatches PalindromeGame.w0010001 = 2 ∧ ∀ i < 7, ∃ j < 6, PalindromeGame.IsPalindrome ((PalindromeGame.w0010001.eraseIdx i).eraseIdx j)) ∧ (PalindromeGame.IsWinning PalindromeGame.w0000011 ∧ (PalindromeGame.profileDiff PalindromeGame.w0000011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w0000011 3 = -2) ∧ (∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w0000011 u → ¬PalindromeGame.IsPalindrome u) ∧ (∀ i < 5, PalindromeGame.w0000011.eraseIdx i = PalindromeGame.w000011) ∧ PalindromeGame.IsLosing PalindromeGame.w000011 ∧ (∀ i < 4, (PalindromeGame.w000011.eraseIdx i).eraseIdx 0 = PalindromeGame.w0011) ∧ PalindromeGame.IsLosing PalindromeGame.w0011 ∧ ∀ (i : ℕ), 4 ≤ i → i < 6 → PalindromeGame.IsPalindrome ((PalindromeGame.w000011.eraseIdx i).eraseIdx 4)) ∧ (PalindromeGame.IsWinning PalindromeGame.w001100011 ∧ (PalindromeGame.profileDiff PalindromeGame.w001100011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 3 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w001100011 4 = 0) ∧ PalindromeGame.IsLosing PalindromeGame.w00110011 ∧ PalindromeGame.w001100011.eraseIdx 4 = PalindromeGame.w00110011 ∧ PalindromeGame.w001100011.eraseIdx 5 = PalindromeGame.w00110011 ∧ PalindromeGame.w001100011.eraseIdx 6 = PalindromeGame.w00110011 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w001100011 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w00110011)) ∧ (PalindromeGame.IsLosing PalindromeGame.w0010100100001 ∧ (PalindromeGame.profileDiff PalindromeGame.w0010100100001 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 3 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 4 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 5 = 1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010100100001 6 = 0) ∧ PalindromeGame.mirrorMismatches PalindromeGame.w0010100100001 = 4) ∧ (PalindromeGame.IsWinning PalindromeGame.w0010010000011 ∧ (PalindromeGame.profileDiff PalindromeGame.w0010010000011 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 2 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 3 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 4 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 5 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w0010010000011 6 = 0) ∧ PalindromeGame.IsLosing PalindromeGame.w001010000011 ∧ PalindromeGame.w0010010000011.eraseIdx 3 = PalindromeGame.w001010000011 ∧ PalindromeGame.w0010010000011.eraseIdx 4 = PalindromeGame.w001010000011 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w0010010000011 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w001010000011)) ∧ PalindromeGame.IsWinning PalindromeGame.w000100100000101 ∧ (PalindromeGame.profileDiff PalindromeGame.w000100100000101 0 = 0 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 1 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 2 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 3 = -2 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 4 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 5 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 6 = -1 ∧ PalindromeGame.profileDiff PalindromeGame.w000100100000101 7 = 0) ∧ PalindromeGame.IsLosing PalindromeGame.w00010100000101 ∧ PalindromeGame.w000100100000101.eraseIdx 4 = PalindromeGame.w00010100000101 ∧ PalindromeGame.w000100100000101.eraseIdx 5 = PalindromeGame.w00010100000101 ∧ ∀ (u : List Bool), PalindromeGame.DeletesTo PalindromeGame.w000100100000101 u → (PalindromeGame.IsPalindrome u ∨ PalindromeGame.IsLosing u ↔ u = PalindromeGame.w00010100000101)"
+    },
+    "statement_sha256": {
+      "PalindromeGame.isWinningBool_eq_true_iff": "ece956329a584dc71dca23013d2e50ed5a768425501070bd75a04eaad999d6a8",
+      "PalindromeGame.halfWeight_odd_winning": "4b0b7419515267ce24ce6334b3d232258d6465b9ed1bcc360a80efaf224142bc",
+      "PalindromeGame.halfWeight_even_losing": "c2e45d115877051fe433496741f1455a84e2f328457ca18bd4a071d7c26dd23c",
+      "PalindromeGame.halfWeight_odd_losing": "ed7b20125c2752e4ed609f2938db99f55fe8d20b6727983dc0f962f6874a6954",
+      "PalindromeGame.losing_odd_even_mismatches": "a7b97beb7018d1914d467504ee44c3624513c16258336f04b51edc0089013801",
+      "PalindromeGame.losingCount_odd_add_pal_le": "c7130ebd259e28b3beea8ddf7a104a649c093a358c7206ee5ecc24ae16b8ef56",
+      "PalindromeGame.winningCount_even_le_three_choose": "5bb783641e2a003514762e08d14c082d831cdb332b2bbc2bcab78898020272d0",
+      "PalindromeGame.losingShare_odd_le": "d16dad1f23f1c19a3f2533800dbd3ca972d0d84155c77c8eff1998a288e68628",
+      "PalindromeGame.winningShare_even_le": "1edcaa15ea88feeaced76dfc33e8abdd2bdf250c99dcb1ff4b405bdde3108578",
+      "PalindromeGame.losingShare_odd_tendsto_zero": "4235d2c25e0564efb685d1b069ece2dd43bd9daf693e3d51adcc5e1c14b0cc36",
+      "PalindromeGame.winningShare_even_tendsto_zero": "d0f02dfd5ec577dc87a5ece2e4f1349c812416d1d74493e02b0b4d6ef215509f",
+      "PalindromeGame.profileDiff_wrap": "4ef359618b5f9229e7eee722450b793c5ffbbaba615c7b47b8dabc2ffa38684e",
+      "PalindromeGame.isPalindrome_wrap": "f68faad518a8e1b9485f929e530c8bc1874e1cafd6ea7cc663d7e5a9257e1bd9",
+      "PalindromeGame.isWinning_wrap": "068c440bcc0f161a57825d0a298263a16319d11980465549c3d8df08f2c1f239",
+      "PalindromeGame.isLosing_wrap": "55899e9867cc05a55641e2b69b60616f81c88eb7f90c3c81793eba953963f4bf",
+      "PalindromeGame.isPalindrome_shell": "0b13f888dc817554274f005503e93866185afa34dd67d003adbbd689bc15c873",
+      "PalindromeGame.isWinning_shell": "5e8b9ec3e6cd4607ac8dd10c666ddbeeafc09796220668ebd3694fb1c2271d55",
+      "PalindromeGame.isLosing_shell": "6b925cc2092fc0f108a31d0e32d4404ce830d284ca2d1bad1ad6a5c7d86ae083",
+      "PalindromeGame.losingCount_recurrence": "d20f9c6c158d42aac81dae51b99c60b76368f8b73986e034ffcd447606c8b3b5",
+      "PalindromeGame.losingCount_odd_telescope": "536f14dbf93ce7dc6fa296f2670c2aa511b5ab3d7c2abfafe9a48ac56df0d127",
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": "805721c07461e39d2943be9106d743ab6b9a009d735f111d6a6f66057da08dc1",
+      "PalindromeGame.length7_losing_iff": "1f82be86237505e65c789b7e0d855c7613bd3850d464f95466582161abfaa272",
+      "PalindromeGame.losingCount_seven": "8500b4700f88cb281206ceb1ba390887b936ecf1f94ec1d2aa4f27c9b9d916ad",
+      "PalindromeGame.shell_core_losing": "848525fa049ae63148e74d7b9ef8725936b053c6c09cb6f26c768efed258454b",
+      "PalindromeGame.losingCount_odd_lower_bound": "ded1dd742f1210ba32cbc6020f8de8a9a145305a4e3be27891a832eb41d325b2",
+      "PalindromeGame.even_companion_losing": "f3d6c717355303653c69700355af4080071449da36d868b55a18fc06a4c24680",
+      "PalindromeGame.even_companion_winning": "508cbe9928eaf024a36dd60961ace81de8530d88cff3588eec18b05f5c557738",
+      "PalindromeGame.even_companion_unconditional_le_16": "f63069b250ac282c04bcdeb395980050c2508655178ef70cea486009f2b10cde",
+      "PalindromeGame.conjecture_exhaustive_le_15": "2fd944eddc569a4f3321bfc608071fae02eb7352b4d2406ae7f16f3a0b7f971d",
+      "PalindromeGame.losingCount_table_le_15": "66c640b7bfe2e26477c0b650d24d7449259c57c211f023659937884da76b0ba8",
+      "PalindromeGame.length4_losing_iff": "8843c913253cff79109fb1da5044b0b36e3f199a58e8ce909369eb645da722b5",
+      "PalindromeGame.w0010001_explicit_replies": "e0e1b89804bdd6de0e004073fbed517b49acd0106bfe4b7eff0d0d96d501c594",
+      "PalindromeGame.w0000011_winning": "b62e6f855598f76b3c4fc38d8f1b440c294362d87f5bed320ca2d697efda3b9f",
+      "PalindromeGame.w0000011_no_immediate_palindrome": "444e4a93d19e26e2a1387c9a14b2d2f28f1b0140345d3951a3a8e12dbc12e682",
+      "PalindromeGame.w0000011_middle_move_losing": "54b8fdc98c89becf2790ad758a9f5b8e6065ebd2d465db4f6fc892396418ce7e",
+      "PalindromeGame.w000011_reply_tree": "e4091418f54d977de054da1bb4bd744f58601db40647c01d28709786a8fd8be1",
+      "PalindromeGame.w001100011_winning": "47cb45118177b9b75fc26366e9a1936e64a3044db8f70be15a36e3022aae5933",
+      "PalindromeGame.w00110011_losing": "47141a567a39e1c7bb80577e3a013d6f6f809e2b992762ac8ddada6be2b7dd45",
+      "PalindromeGame.w001100011_unique_winning_move": "09f459248f87e3d286326deeeba889955ae32302b0b4707e9243a28149f1e58a",
+      "PalindromeGame.w0010100100001_losing": "32f5b0fd85edcb7933ed3d46536ba9b514e483a029a8f92ad63ae586aad0bd8e",
+      "PalindromeGame.w0010100100001_mismatches": "e5b7577b9f065708778bb7be94c349bb2ab3a841aa311bc6583eb0699adc561c",
+      "PalindromeGame.w0010010000011_winning": "a10b4857501c6f5fd21def501b59247144f7f5c6b7a630c371fdb364074ec99c",
+      "PalindromeGame.w001010000011_losing": "eae6f8611d9ae03417d0f5d4c04c301425c1fdc55c87f336d0e6874366046476",
+      "PalindromeGame.w0010010000011_unique_winning_move": "bfeb64f38e142005dfa350114a0598aade393e19aa4d19ece927421d3f4683df",
+      "PalindromeGame.w000100100000101_winning": "172dcf88141987cd680ccc4c2e74b98d92315820b21e6fcf78e0128c0e04ce0f",
+      "PalindromeGame.w00010100000101_losing": "e47e15adf8e7dc1e4219c63bcbb4105ffb17f5b5501e25aaa8084c9746702e84",
+      "PalindromeGame.w000100100000101_unique_winning_move": "aff7a211433f583a376477093780b45758da18eb8a4ebd975559529d8ef39b7a",
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": "0a79ca64fd4685a490bcb6d7306c2507bdc1f08f19d53f147f7d7e2465e2c663",
+      "PalindromeGame.w0010001_losing": "8e29c521da329a4bbef68567480c5e61286c2b17a7c9ea2275645ddf15acae0a",
+      "PalindromeGame.w0010001_profile": "5af6a598ff699a232e77184499870fca3d6e59c1b60e7f7d37cdc7cba5f5336f",
+      "PalindromeGame.w0010001_mismatches": "fdc5b1193b9e5b5643e8c2c5152d65257aac77282ab323f7705f62b9d87c5fb2",
+      "PalindromeGame.w0000011_profile": "e51964dd6f3d6eeaf095441a9e7a1e61b1eea1f1b08732a7172dbac942f015b2",
+      "PalindromeGame.w0000011_positions_one_to_five": "0fd78196f246a0bbd5cbbfc0224282079883c5754fad7650c56a6cd2d0aebd14",
+      "PalindromeGame.w001100011_profile": "b6619d589b8a8e16c5a7e2a497083330f45fcdf0e8a465985d6aad799ec91846",
+      "PalindromeGame.w0010100100001_profile": "d7baf9320807e7b0e4b51f5f72def04672a622e48ed9fa85f79719d053bad747",
+      "PalindromeGame.w0010010000011_profile": "38b981668b7e065105d6442d9acebb3150fd7d6c7e8a104c7ba2f6963e126746",
+      "PalindromeGame.w000100100000101_profile": "80d80ae2b756367e867877984ebdc5373c99342e7cb70e3ea9669a63edaa995b",
+      "PalindromeGame.paper_thm1_halfWeight": "8de46d15d6d166563c0003035eff393c4cef24ba8f460c1ad29f2cd2b71f2ba2",
+      "PalindromeGame.paper_thm2_strip": "acf99d4a68580da6486e3840e7fe919258667d55b082abe58c092a6ae22a9704",
+      "PalindromeGame.paper_thm3_shell": "17af1d44a3223448534d8fcbdb171223c46cab19bc7523206f164f4566f140c1",
+      "PalindromeGame.paper_prop4_evenCompanion": "124102bf9e9de6914392d5853ec1fd66dcb7096d4a9bb361a4280ee762df4f96",
+      "PalindromeGame.paper_prop5_censusAndExamples": "f5870e1e3fc5cff3ea4fb0c260d138227916abfaa4eb24f7f5eb21704f6b3d6b"
+    },
+    "binders": {
+      "PalindromeGame.isWinningBool_eq_true_iff": 1,
+      "PalindromeGame.halfWeight_odd_winning": 4,
+      "PalindromeGame.halfWeight_even_losing": 4,
+      "PalindromeGame.halfWeight_odd_losing": 4,
+      "PalindromeGame.losing_odd_even_mismatches": 4,
+      "PalindromeGame.losingCount_odd_add_pal_le": 1,
+      "PalindromeGame.winningCount_even_le_three_choose": 1,
+      "PalindromeGame.losingShare_odd_le": 1,
+      "PalindromeGame.winningShare_even_le": 1,
+      "PalindromeGame.losingShare_odd_tendsto_zero": 0,
+      "PalindromeGame.winningShare_even_tendsto_zero": 0,
+      "PalindromeGame.profileDiff_wrap": 3,
+      "PalindromeGame.isPalindrome_wrap": 2,
+      "PalindromeGame.isWinning_wrap": 2,
+      "PalindromeGame.isLosing_wrap": 2,
+      "PalindromeGame.isPalindrome_shell": 2,
+      "PalindromeGame.isWinning_shell": 2,
+      "PalindromeGame.isLosing_shell": 2,
+      "PalindromeGame.losingCount_recurrence": 2,
+      "PalindromeGame.losingCount_odd_telescope": 1,
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": 0,
+      "PalindromeGame.length7_losing_iff": 2,
+      "PalindromeGame.losingCount_seven": 0,
+      "PalindromeGame.shell_core_losing": 3,
+      "PalindromeGame.losingCount_odd_lower_bound": 2,
+      "PalindromeGame.even_companion_losing": 6,
+      "PalindromeGame.even_companion_winning": 6,
+      "PalindromeGame.even_companion_unconditional_le_16": 6,
+      "PalindromeGame.conjecture_exhaustive_le_15": 7,
+      "PalindromeGame.losingCount_table_le_15": 0,
+      "PalindromeGame.length4_losing_iff": 2,
+      "PalindromeGame.w0010001_explicit_replies": 2,
+      "PalindromeGame.w0000011_winning": 0,
+      "PalindromeGame.w0000011_no_immediate_palindrome": 2,
+      "PalindromeGame.w0000011_middle_move_losing": 0,
+      "PalindromeGame.w000011_reply_tree": 0,
+      "PalindromeGame.w001100011_winning": 0,
+      "PalindromeGame.w00110011_losing": 0,
+      "PalindromeGame.w001100011_unique_winning_move": 0,
+      "PalindromeGame.w0010100100001_losing": 0,
+      "PalindromeGame.w0010100100001_mismatches": 0,
+      "PalindromeGame.w0010010000011_winning": 0,
+      "PalindromeGame.w001010000011_losing": 0,
+      "PalindromeGame.w0010010000011_unique_winning_move": 0,
+      "PalindromeGame.w000100100000101_winning": 0,
+      "PalindromeGame.w00010100000101_losing": 0,
+      "PalindromeGame.w000100100000101_unique_winning_move": 0,
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": 0,
+      "PalindromeGame.w0010001_losing": 0,
+      "PalindromeGame.w0010001_profile": 0,
+      "PalindromeGame.w0010001_mismatches": 0,
+      "PalindromeGame.w0000011_profile": 0,
+      "PalindromeGame.w0000011_positions_one_to_five": 2,
+      "PalindromeGame.w001100011_profile": 0,
+      "PalindromeGame.w0010100100001_profile": 0,
+      "PalindromeGame.w0010010000011_profile": 0,
+      "PalindromeGame.w000100100000101_profile": 0,
+      "PalindromeGame.paper_thm1_halfWeight": 0,
+      "PalindromeGame.paper_thm2_strip": 0,
+      "PalindromeGame.paper_thm3_shell": 0,
+      "PalindromeGame.paper_prop4_evenCompanion": 0,
+      "PalindromeGame.paper_prop5_censusAndExamples": 0
+    },
+    "witness_coverage": {
+      "PalindromeGame.isWinningBool_eq_true_iff": "inapplicable",
+      "PalindromeGame.halfWeight_odd_winning": "required",
+      "PalindromeGame.halfWeight_even_losing": "required",
+      "PalindromeGame.halfWeight_odd_losing": "required",
+      "PalindromeGame.losing_odd_even_mismatches": "required",
+      "PalindromeGame.losingCount_odd_add_pal_le": "inapplicable",
+      "PalindromeGame.winningCount_even_le_three_choose": "inapplicable",
+      "PalindromeGame.losingShare_odd_le": "inapplicable",
+      "PalindromeGame.winningShare_even_le": "inapplicable",
+      "PalindromeGame.losingShare_odd_tendsto_zero": "inapplicable",
+      "PalindromeGame.winningShare_even_tendsto_zero": "inapplicable",
+      "PalindromeGame.profileDiff_wrap": "inapplicable",
+      "PalindromeGame.isPalindrome_wrap": "inapplicable",
+      "PalindromeGame.isWinning_wrap": "inapplicable",
+      "PalindromeGame.isLosing_wrap": "inapplicable",
+      "PalindromeGame.isPalindrome_shell": "inapplicable",
+      "PalindromeGame.isWinning_shell": "inapplicable",
+      "PalindromeGame.isLosing_shell": "inapplicable",
+      "PalindromeGame.losingCount_recurrence": "required",
+      "PalindromeGame.losingCount_odd_telescope": "inapplicable",
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": "inapplicable",
+      "PalindromeGame.length7_losing_iff": "required",
+      "PalindromeGame.losingCount_seven": "inapplicable",
+      "PalindromeGame.shell_core_losing": "required",
+      "PalindromeGame.losingCount_odd_lower_bound": "required",
+      "PalindromeGame.even_companion_losing": "required",
+      "PalindromeGame.even_companion_winning": "required",
+      "PalindromeGame.even_companion_unconditional_le_16": "required",
+      "PalindromeGame.conjecture_exhaustive_le_15": "required",
+      "PalindromeGame.losingCount_table_le_15": "inapplicable",
+      "PalindromeGame.length4_losing_iff": "required",
+      "PalindromeGame.w0010001_explicit_replies": "required",
+      "PalindromeGame.w0000011_winning": "inapplicable",
+      "PalindromeGame.w0000011_no_immediate_palindrome": "required",
+      "PalindromeGame.w0000011_middle_move_losing": "inapplicable",
+      "PalindromeGame.w000011_reply_tree": "inapplicable",
+      "PalindromeGame.w001100011_winning": "inapplicable",
+      "PalindromeGame.w00110011_losing": "inapplicable",
+      "PalindromeGame.w001100011_unique_winning_move": "inapplicable",
+      "PalindromeGame.w0010100100001_losing": "inapplicable",
+      "PalindromeGame.w0010100100001_mismatches": "inapplicable",
+      "PalindromeGame.w0010010000011_winning": "inapplicable",
+      "PalindromeGame.w001010000011_losing": "inapplicable",
+      "PalindromeGame.w0010010000011_unique_winning_move": "inapplicable",
+      "PalindromeGame.w000100100000101_winning": "inapplicable",
+      "PalindromeGame.w00010100000101_losing": "inapplicable",
+      "PalindromeGame.w000100100000101_unique_winning_move": "inapplicable",
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": "inapplicable",
+      "PalindromeGame.w0010001_losing": "inapplicable",
+      "PalindromeGame.w0010001_profile": "inapplicable",
+      "PalindromeGame.w0010001_mismatches": "inapplicable",
+      "PalindromeGame.w0000011_profile": "inapplicable",
+      "PalindromeGame.w0000011_positions_one_to_five": "required",
+      "PalindromeGame.w001100011_profile": "inapplicable",
+      "PalindromeGame.w0010100100001_profile": "inapplicable",
+      "PalindromeGame.w0010010000011_profile": "inapplicable",
+      "PalindromeGame.w000100100000101_profile": "inapplicable",
+      "PalindromeGame.paper_thm1_halfWeight": "inapplicable",
+      "PalindromeGame.paper_thm2_strip": "inapplicable",
+      "PalindromeGame.paper_thm3_shell": "inapplicable",
+      "PalindromeGame.paper_prop4_evenCompanion": "inapplicable",
+      "PalindromeGame.paper_prop5_censusAndExamples": "inapplicable"
+    },
+    "nonvacuity": {
+      "PalindromeGame.isWinningBool_eq_true_iff": "∃ (w : List Bool), True",
+      "PalindromeGame.halfWeight_odd_winning": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.profileDiff w k ≠ 0), True",
+      "PalindromeGame.halfWeight_even_losing": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k) (_ : 2 ≤ |PalindromeGame.profileDiff w k|), True",
+      "PalindromeGame.halfWeight_odd_losing": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w), True",
+      "PalindromeGame.losing_odd_even_mismatches": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w), True",
+      "PalindromeGame.losingCount_odd_add_pal_le": "∃ (k : ℕ), True",
+      "PalindromeGame.winningCount_even_le_three_choose": "∃ (k : ℕ), True",
+      "PalindromeGame.losingShare_odd_le": "∃ (k : ℕ), True",
+      "PalindromeGame.winningShare_even_le": "∃ (k : ℕ), True",
+      "PalindromeGame.losingShare_odd_tendsto_zero": "True",
+      "PalindromeGame.winningShare_even_tendsto_zero": "True",
+      "PalindromeGame.profileDiff_wrap": "∃ (a : Bool) (w : List Bool) (j : ℕ), True",
+      "PalindromeGame.isPalindrome_wrap": "∃ (a : Bool) (w : List Bool), True",
+      "PalindromeGame.isWinning_wrap": "∃ (a : Bool) (w : List Bool), True",
+      "PalindromeGame.isLosing_wrap": "∃ (a : Bool) (w : List Bool), True",
+      "PalindromeGame.isPalindrome_shell": "∃ (X : List Bool) (w : List Bool), True",
+      "PalindromeGame.isWinning_shell": "∃ (X : List Bool) (w : List Bool), True",
+      "PalindromeGame.isLosing_shell": "∃ (X : List Bool) (w : List Bool), True",
+      "PalindromeGame.losingCount_recurrence": "∃ (L : ℕ) (_ : 2 ≤ L), True",
+      "PalindromeGame.losingCount_odd_telescope": "∃ (k : ℕ), True",
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": "True",
+      "PalindromeGame.length7_losing_iff": "∃ (w : List Bool) (_ : w.length = 7), True",
+      "PalindromeGame.losingCount_seven": "True",
+      "PalindromeGame.shell_core_losing": "∃ (X : List Bool) (c : List Bool) (_ : c = PalindromeGame.w0010001 ∨ c = PalindromeGame.w1000100 ∨ c = PalindromeGame.w1101110 ∨ c = PalindromeGame.w0111011), True",
+      "PalindromeGame.losingCount_odd_lower_bound": "∃ (k : ℕ) (_ : 3 ≤ k), True",
+      "PalindromeGame.even_companion_losing": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : PalindromeGame.PalindromeProfileConjectureAt (k - 1)) (w : List Bool) (_ : w.length = 2 * k) (_ : (∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2), True",
+      "PalindromeGame.even_companion_winning": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : PalindromeGame.PalindromeProfileConjectureAt (k - 1)) (w : List Bool) (_ : w.length = 2 * k) (_ : PalindromeGame.IsWinning w), True",
+      "PalindromeGame.even_companion_unconditional_le_16": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : k ≤ 8) (w : List Bool) (_ : w.length = 2 * k) (_ : (∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2), True",
+      "PalindromeGame.conjecture_exhaustive_le_15": "∃ (k : ℕ) (_ : k ≤ 7) (w : List Bool) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w) (j : ℕ) (_ : j ≤ k), True",
+      "PalindromeGame.losingCount_table_le_15": "True",
+      "PalindromeGame.length4_losing_iff": "∃ (w : List Bool) (_ : w.length = 4), True",
+      "PalindromeGame.w0010001_explicit_replies": "∃ (i : ℕ) (_ : i < 7), True",
+      "PalindromeGame.w0000011_winning": "True",
+      "PalindromeGame.w0000011_no_immediate_palindrome": "∃ (u : List Bool) (_ : PalindromeGame.DeletesTo PalindromeGame.w0000011 u), True",
+      "PalindromeGame.w0000011_middle_move_losing": "True",
+      "PalindromeGame.w000011_reply_tree": "True",
+      "PalindromeGame.w001100011_winning": "True",
+      "PalindromeGame.w00110011_losing": "True",
+      "PalindromeGame.w001100011_unique_winning_move": "True",
+      "PalindromeGame.w0010100100001_losing": "True",
+      "PalindromeGame.w0010100100001_mismatches": "True",
+      "PalindromeGame.w0010010000011_winning": "True",
+      "PalindromeGame.w001010000011_losing": "True",
+      "PalindromeGame.w0010010000011_unique_winning_move": "True",
+      "PalindromeGame.w000100100000101_winning": "True",
+      "PalindromeGame.w00010100000101_losing": "True",
+      "PalindromeGame.w000100100000101_unique_winning_move": "True",
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": "True",
+      "PalindromeGame.w0010001_losing": "True",
+      "PalindromeGame.w0010001_profile": "True",
+      "PalindromeGame.w0010001_mismatches": "True",
+      "PalindromeGame.w0000011_profile": "True",
+      "PalindromeGame.w0000011_positions_one_to_five": "∃ (i : ℕ) (_ : i < 5), True",
+      "PalindromeGame.w001100011_profile": "True",
+      "PalindromeGame.w0010100100001_profile": "True",
+      "PalindromeGame.w0010010000011_profile": "True",
+      "PalindromeGame.w000100100000101_profile": "True",
+      "PalindromeGame.paper_thm1_halfWeight": "True",
+      "PalindromeGame.paper_thm2_strip": "True",
+      "PalindromeGame.paper_thm3_shell": "True",
+      "PalindromeGame.paper_prop4_evenCompanion": "True",
+      "PalindromeGame.paper_prop5_censusAndExamples": "True"
+    },
+    "witnesses": {
+      "PalindromeGame.conjecture_exhaustive_le_15": [
+        "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous"
+      ],
+      "PalindromeGame.endDiffLosingCount_table_odd_le_15": [],
+      "PalindromeGame.even_companion_losing": [
+        "PalindromeGame.even_companion_losing_nonvacuous"
+      ],
+      "PalindromeGame.even_companion_unconditional_le_16": [
+        "PalindromeGame.even_companion_unconditional_le_16_nonvacuous"
+      ],
+      "PalindromeGame.even_companion_winning": [
+        "PalindromeGame.even_companion_winning_nonvacuous"
+      ],
+      "PalindromeGame.halfWeight_even_losing": [
+        "PalindromeGame.halfWeight_even_losing_nonvacuous"
+      ],
+      "PalindromeGame.halfWeight_odd_losing": [
+        "PalindromeGame.halfWeight_odd_losing_nonvacuous",
+        "PalindromeGame.losing_odd_even_mismatches_nonvacuous"
+      ],
+      "PalindromeGame.halfWeight_odd_winning": [
+        "PalindromeGame.halfWeight_odd_winning_nonvacuous"
+      ],
+      "PalindromeGame.isLosing_shell": [],
+      "PalindromeGame.isLosing_wrap": [],
+      "PalindromeGame.isPalindrome_shell": [],
+      "PalindromeGame.isPalindrome_wrap": [],
+      "PalindromeGame.isWinningBool_eq_true_iff": [],
+      "PalindromeGame.isWinning_shell": [],
+      "PalindromeGame.isWinning_wrap": [],
+      "PalindromeGame.length4_losing_iff": [
+        "PalindromeGame.length4_losing_iff_nonvacuous"
+      ],
+      "PalindromeGame.length7_losing_iff": [
+        "PalindromeGame.length7_losing_iff_nonvacuous"
+      ],
+      "PalindromeGame.losingCount_odd_add_pal_le": [],
+      "PalindromeGame.losingCount_odd_lower_bound": [
+        "PalindromeGame.losingCount_odd_lower_bound_nonvacuous"
+      ],
+      "PalindromeGame.losingCount_odd_telescope": [],
+      "PalindromeGame.losingCount_recurrence": [
+        "PalindromeGame.losingCount_recurrence_nonvacuous"
+      ],
+      "PalindromeGame.losingCount_seven": [],
+      "PalindromeGame.losingCount_table_le_15": [],
+      "PalindromeGame.losingShare_odd_le": [],
+      "PalindromeGame.losingShare_odd_tendsto_zero": [],
+      "PalindromeGame.losing_odd_even_mismatches": [
+        "PalindromeGame.halfWeight_odd_losing_nonvacuous",
+        "PalindromeGame.losing_odd_even_mismatches_nonvacuous"
+      ],
+      "PalindromeGame.palindromeProfileConjecture_iff_endDiff": [],
+      "PalindromeGame.paper_prop4_evenCompanion": [],
+      "PalindromeGame.paper_prop5_censusAndExamples": [],
+      "PalindromeGame.paper_thm1_halfWeight": [],
+      "PalindromeGame.paper_thm2_strip": [],
+      "PalindromeGame.paper_thm3_shell": [],
+      "PalindromeGame.profileDiff_wrap": [],
+      "PalindromeGame.shell_core_losing": [
+        "PalindromeGame.shell_core_losing_nonvacuous"
+      ],
+      "PalindromeGame.w0000011_middle_move_losing": [],
+      "PalindromeGame.w0000011_no_immediate_palindrome": [
+        "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous"
+      ],
+      "PalindromeGame.w0000011_positions_one_to_five": [
+        "PalindromeGame.w0000011_positions_one_to_five_nonvacuous"
+      ],
+      "PalindromeGame.w0000011_profile": [],
+      "PalindromeGame.w0000011_winning": [],
+      "PalindromeGame.w000011_reply_tree": [],
+      "PalindromeGame.w000100100000101_profile": [],
+      "PalindromeGame.w000100100000101_unique_winning_move": [],
+      "PalindromeGame.w000100100000101_winning": [],
+      "PalindromeGame.w00010100000101_losing": [],
+      "PalindromeGame.w0010001_explicit_replies": [
+        "PalindromeGame.w0010001_explicit_replies_nonvacuous"
+      ],
+      "PalindromeGame.w0010001_losing": [],
+      "PalindromeGame.w0010001_mismatches": [],
+      "PalindromeGame.w0010001_profile": [],
+      "PalindromeGame.w0010010000011_profile": [],
+      "PalindromeGame.w0010010000011_unique_winning_move": [],
+      "PalindromeGame.w0010010000011_winning": [],
+      "PalindromeGame.w001010000011_losing": [],
+      "PalindromeGame.w0010100100001_losing": [],
+      "PalindromeGame.w0010100100001_mismatches": [],
+      "PalindromeGame.w0010100100001_profile": [],
+      "PalindromeGame.w001100011_profile": [],
+      "PalindromeGame.w001100011_unique_winning_move": [],
+      "PalindromeGame.w001100011_winning": [],
+      "PalindromeGame.w00110011_losing": [],
+      "PalindromeGame.winningCount_even_le_three_choose": [],
+      "PalindromeGame.winningShare_even_le": [],
+      "PalindromeGame.winningShare_even_tendsto_zero": []
+    },
+    "surface": [
+      "PalindromeGame.IsWinning",
+      "PalindromeGame.IsPalindrome",
+      "PalindromeGame.isWinningBool",
+      "PalindromeGame.instDecidablePredIsPalindrome",
+      "PalindromeGame.profileDiff",
+      "PalindromeGame.countOnes",
+      "PalindromeGame.IsLosing",
+      "PalindromeGame.mirrorMismatches",
+      "PalindromeGame.losingCount",
+      "PalindromeGame.instDecidablePredIsLosing",
+      "PalindromeGame.instDecidablePredIsWinning",
+      "PalindromeGame.winningCount",
+      "PalindromeGame.endDiffLosingCount",
+      "PalindromeGame.PalindromeProfileConjecture",
+      "PalindromeGame.PalindromeProfileConjectureAt",
+      "PalindromeGame.w0111011",
+      "PalindromeGame.w1101110",
+      "PalindromeGame.w1000100",
+      "PalindromeGame.w0010001",
+      "PalindromeGame.w1100",
+      "PalindromeGame.w0011",
+      "PalindromeGame.w0000011",
+      "PalindromeGame.DeletesTo",
+      "PalindromeGame.w000011",
+      "PalindromeGame.w001100011",
+      "PalindromeGame.w00110011",
+      "PalindromeGame.w0010100100001",
+      "PalindromeGame.w0010010000011",
+      "PalindromeGame.w001010000011",
+      "PalindromeGame.w000100100000101",
+      "PalindromeGame.w00010100000101"
+    ],
+    "domain_model_surface": [
+      "PalindromeGame.IsWinning",
+      "PalindromeGame.IsPalindrome",
+      "PalindromeGame.isWinningBool",
+      "PalindromeGame.profileDiff",
+      "PalindromeGame.countOnes",
+      "PalindromeGame.IsLosing",
+      "PalindromeGame.mirrorMismatches",
+      "PalindromeGame.losingCount",
+      "PalindromeGame.winningCount",
+      "PalindromeGame.endDiffLosingCount",
+      "PalindromeGame.PalindromeProfileConjecture",
+      "PalindromeGame.PalindromeProfileConjectureAt",
+      "PalindromeGame.w0111011",
+      "PalindromeGame.w1101110",
+      "PalindromeGame.w1000100",
+      "PalindromeGame.w0010001",
+      "PalindromeGame.w1100",
+      "PalindromeGame.w0011",
+      "PalindromeGame.w0000011",
+      "PalindromeGame.DeletesTo",
+      "PalindromeGame.w000011",
+      "PalindromeGame.w001100011",
+      "PalindromeGame.w00110011",
+      "PalindromeGame.w0010100100001",
+      "PalindromeGame.w0010010000011",
+      "PalindromeGame.w001010000011",
+      "PalindromeGame.w000100100000101",
+      "PalindromeGame.w00010100000101"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.even_companion_losing",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.even_companion_winning",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.losingCount_odd_lower_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.losingCount_odd_telescope",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.losingCount_recurrence",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.losingShare_odd_le",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PalindromeGame.losingShare_odd_le",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.losingShare_odd_tendsto_zero",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.mirrorMismatches",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.mirrorMismatches",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.paper_prop4_evenCompanion",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.paper_thm1_halfWeight",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PalindromeGame.paper_thm1_halfWeight",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.paper_thm2_strip",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.paper_thm3_shell",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PalindromeGame.profileDiff",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.winningShare_even_le",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PalindromeGame.winningShare_even_le",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "PalindromeGame.winningShare_even_tendsto_zero",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.losingCount_odd_add_pal_le_nonvacuous",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w1101110",
+          "PalindromeGame.w0111011"
+        ],
+        "name": "PalindromeGame.sanity_w1101110_neg",
+        "statement": "PalindromeGame.w1101110 ≠ PalindromeGame.w0111011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w000100100000101"
+        ],
+        "name": "PalindromeGame.sanity_w000100100000101_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w000100100000101"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.winningCount"
+        ],
+        "name": "PalindromeGame.sanity_winningCount_neg",
+        "statement": "PalindromeGame.winningCount 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsLosing"
+        ],
+        "name": "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : k ≤ 7) (w : List Bool) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w) (j : ℕ) (_ : j ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.mirrorMismatches",
+          "PalindromeGame.w0010001"
+        ],
+        "name": "PalindromeGame.sanity_mirrorMismatches_pos",
+        "statement": "PalindromeGame.mirrorMismatches PalindromeGame.w0010001 = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w00110011"
+        ],
+        "name": "PalindromeGame.sanity_w00110011_pos",
+        "statement": "PalindromeGame.w00110011.length = 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.losingCount"
+        ],
+        "name": "PalindromeGame.sanity_losingCount_neg",
+        "statement": "PalindromeGame.losingCount 5 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.profileDiff",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_profileDiff_neg",
+        "statement": "PalindromeGame.profileDiff PalindromeGame.w0011 2 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0010001"
+        ],
+        "name": "PalindromeGame.sanity_w0010001_pos",
+        "statement": "PalindromeGame.w0010001.length = 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.length4_losing_iff_nonvacuous",
+        "statement": "∃ (w : List Bool) (_ : w.length = 4), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome"
+        ],
+        "name": "PalindromeGame.sanity_isPalindrome_neg",
+        "statement": "¬PalindromeGame.IsPalindrome [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w1100"
+        ],
+        "name": "PalindromeGame.sanity_w1100_pos",
+        "statement": "PalindromeGame.w1100.length = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0111011"
+        ],
+        "name": "PalindromeGame.sanity_w0111011_pos",
+        "statement": "PalindromeGame.w0111011.length = 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.profileDiff"
+        ],
+        "name": "PalindromeGame.halfWeight_odd_winning_nonvacuous",
+        "statement": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.profileDiff w k ≠ 0), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w0010001",
+          "PalindromeGame.w1000100"
+        ],
+        "name": "PalindromeGame.sanity_w0010001_neg",
+        "statement": "PalindromeGame.w0010001 ≠ PalindromeGame.w1000100"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w0010010000011"
+        ],
+        "name": "PalindromeGame.sanity_w0010010000011_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w0010010000011"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.DeletesTo",
+          "PalindromeGame.w0000011"
+        ],
+        "name": "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous",
+        "statement": "∃ (u : List Bool) (_ : PalindromeGame.DeletesTo PalindromeGame.w0000011 u), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.endDiffLosingCount"
+        ],
+        "name": "PalindromeGame.sanity_endDiffLosingCount_pos",
+        "statement": "PalindromeGame.endDiffLosingCount 7 = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w00010100000101"
+        ],
+        "name": "PalindromeGame.sanity_w00010100000101_pos",
+        "statement": "PalindromeGame.w00010100000101.length = 14"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.losingCount"
+        ],
+        "name": "PalindromeGame.sanity_losingCount_pos",
+        "statement": "PalindromeGame.losingCount 4 = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w1100"
+        ],
+        "name": "PalindromeGame.sanity_w1100_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w1100"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsPalindrome"
+        ],
+        "name": "PalindromeGame.sanity_isPalindrome_pos",
+        "statement": "PalindromeGame.IsPalindrome [false, true, false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.profileDiff_wrap_nonvacuous",
+        "statement": "∃ (_a : Bool) (_w : List Bool) (_j : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isLosing_wrap_nonvacuous",
+        "statement": "∃ (_a : Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsLosing"
+        ],
+        "name": "PalindromeGame.halfWeight_odd_losing_nonvacuous",
+        "statement": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isWinningBool_eq_true_iff_nonvacuous",
+        "statement": "∃ (_w : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.profileDiff"
+        ],
+        "name": "PalindromeGame.even_companion_unconditional_le_16_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : k ≤ 8) (w : List Bool) (_ : w.length = 2 * k) (_ : (∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.w0000011_positions_one_to_five_nonvacuous",
+        "statement": "∃ (i : ℕ) (_ : i < 5), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.PalindromeProfileConjectureAt",
+          "PalindromeGame.IsWinning"
+        ],
+        "name": "PalindromeGame.even_companion_winning_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : PalindromeGame.PalindromeProfileConjectureAt (k - 1)) (w : List Bool) (_ : w.length = 2 * k) (_ : PalindromeGame.IsWinning w), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.isWinningBool"
+        ],
+        "name": "PalindromeGame.sanity_isWinningBool_pos",
+        "statement": "PalindromeGame.isWinningBool [false, true] = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0000011"
+        ],
+        "name": "PalindromeGame.sanity_w0000011_pos",
+        "statement": "PalindromeGame.w0000011.length = 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w000011"
+        ],
+        "name": "PalindromeGame.sanity_w000011_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w000011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w001100011"
+        ],
+        "name": "PalindromeGame.sanity_w001100011_pos",
+        "statement": "PalindromeGame.w001100011.length = 9"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w000100100000101"
+        ],
+        "name": "PalindromeGame.sanity_w000100100000101_pos",
+        "statement": "PalindromeGame.w000100100000101.length = 15"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.isWinningBool",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_isWinningBool_neg",
+        "statement": "PalindromeGame.isWinningBool PalindromeGame.w0011 ≠ true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.countOnes",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_countOnes_pos",
+        "statement": "PalindromeGame.countOnes PalindromeGame.w0011 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsLosing"
+        ],
+        "name": "PalindromeGame.losing_odd_even_mismatches_nonvacuous",
+        "statement": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k + 1) (_ : PalindromeGame.IsLosing w), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isLosing_shell_nonvacuous",
+        "statement": "∃ (_X : List Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.DeletesTo"
+        ],
+        "name": "PalindromeGame.sanity_deletesTo_neg",
+        "statement": "¬PalindromeGame.DeletesTo [false, true] [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w0010100100001",
+          "PalindromeGame.w0010010000011"
+        ],
+        "name": "PalindromeGame.sanity_w0010100100001_neg",
+        "statement": "PalindromeGame.w0010100100001 ≠ PalindromeGame.w0010010000011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0010100100001"
+        ],
+        "name": "PalindromeGame.sanity_w0010100100001_pos",
+        "statement": "PalindromeGame.w0010100100001.length = 13"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.countOnes"
+        ],
+        "name": "PalindromeGame.sanity_countOnes_neg",
+        "statement": "PalindromeGame.countOnes [false, false, false] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.w0010001_explicit_replies_nonvacuous",
+        "statement": "∃ (i : ℕ) (_ : i < 7), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsWinning",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_isWinning_neg",
+        "statement": "¬PalindromeGame.IsWinning PalindromeGame.w0011"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsLosing",
+          "PalindromeGame.profileDiff"
+        ],
+        "name": "PalindromeGame.sanity_conjecture_neg",
+        "statement": "PalindromeGame.PalindromeProfileConjecture → ¬∃ (k : ℕ) (w : List Bool), w.length = 2 * k + 1 ∧ PalindromeGame.IsLosing w ∧ ∃ j ≤ k, 2 ≤ |PalindromeGame.profileDiff w j|"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.winningCount"
+        ],
+        "name": "PalindromeGame.sanity_winningCount_pos",
+        "statement": "PalindromeGame.winningCount 2 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsWinning"
+        ],
+        "name": "PalindromeGame.sanity_isWinning_pos",
+        "statement": "PalindromeGame.IsWinning [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w0011",
+          "PalindromeGame.w1100"
+        ],
+        "name": "PalindromeGame.sanity_w0011_neg",
+        "statement": "PalindromeGame.w0011 ≠ PalindromeGame.w1100"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.IsLosing",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_isLosing_pos",
+        "statement": "PalindromeGame.IsLosing PalindromeGame.w0011"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsLosing"
+        ],
+        "name": "PalindromeGame.sanity_isLosing_neg",
+        "statement": "¬PalindromeGame.IsLosing [false, true]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.PalindromeProfileConjectureAt"
+        ],
+        "name": "PalindromeGame.sanity_conjectureAt_neg",
+        "statement": "¬∀ (k : ℕ), PalindromeGame.PalindromeProfileConjectureAt k → k = 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w1101110"
+        ],
+        "name": "PalindromeGame.sanity_w1101110_pos",
+        "statement": "PalindromeGame.w1101110.length = 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0010001",
+          "PalindromeGame.w1000100",
+          "PalindromeGame.w1101110",
+          "PalindromeGame.w0111011"
+        ],
+        "name": "PalindromeGame.shell_core_losing_nonvacuous",
+        "statement": "∃ (_X : List Bool) (c : List Bool) (_ : c = PalindromeGame.w0010001 ∨ c = PalindromeGame.w1000100 ∨ c = PalindromeGame.w1101110 ∨ c = PalindromeGame.w0111011), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.DeletesTo"
+        ],
+        "name": "PalindromeGame.sanity_deletesTo_pos",
+        "statement": "PalindromeGame.DeletesTo [false, true, false] [false, false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isPalindrome_wrap_nonvacuous",
+        "statement": "∃ (_a : Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.PalindromeProfileConjectureAt",
+          "PalindromeGame.profileDiff"
+        ],
+        "name": "PalindromeGame.even_companion_losing_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 1 ≤ k) (_ : PalindromeGame.PalindromeProfileConjectureAt (k - 1)) (w : List Bool) (_ : w.length = 2 * k) (_ : (∃ j ≤ k, 3 ≤ |PalindromeGame.profileDiff w j|) ∨ (∃ j1 ≤ k, 2 ≤ PalindromeGame.profileDiff w j1) ∧ ∃ j2 ≤ k, PalindromeGame.profileDiff w j2 ≤ -2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.losingCount_recurrence_nonvacuous",
+        "statement": "∃ (L : ℕ) (_ : 2 ≤ L), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isWinning_shell_nonvacuous",
+        "statement": "∃ (_X : List Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w00010100000101"
+        ],
+        "name": "PalindromeGame.sanity_w00010100000101_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w00010100000101"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.mirrorMismatches"
+        ],
+        "name": "PalindromeGame.sanity_mirrorMismatches_neg",
+        "statement": "PalindromeGame.mirrorMismatches [false, true, false] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.profileDiff"
+        ],
+        "name": "PalindromeGame.halfWeight_even_losing_nonvacuous",
+        "statement": "∃ (w : List Bool) (k : ℕ) (_ : w.length = 2 * k) (_ : 2 ≤ |PalindromeGame.profileDiff w k|), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.winningShare_even_le_nonvacuous",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.PalindromeProfileConjectureAt"
+        ],
+        "name": "PalindromeGame.sanity_conjecture_pos",
+        "statement": "PalindromeGame.PalindromeProfileConjecture → PalindromeGame.PalindromeProfileConjectureAt 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_w0011_pos",
+        "statement": "PalindromeGame.w0011.length = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.losingShare_odd_le_nonvacuous",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isPalindrome_shell_nonvacuous",
+        "statement": "∃ (_X : List Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w001010000011"
+        ],
+        "name": "PalindromeGame.sanity_w001010000011_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w001010000011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.length7_losing_iff_nonvacuous",
+        "statement": "∃ (w : List Bool) (_ : w.length = 7), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w001010000011"
+        ],
+        "name": "PalindromeGame.sanity_w001010000011_pos",
+        "statement": "PalindromeGame.w001010000011.length = 12"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w0000011",
+          "PalindromeGame.w0010001"
+        ],
+        "name": "PalindromeGame.sanity_w0000011_neg",
+        "statement": "PalindromeGame.w0000011 ≠ PalindromeGame.w0010001"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w00110011"
+        ],
+        "name": "PalindromeGame.sanity_w00110011_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w00110011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w1000100"
+        ],
+        "name": "PalindromeGame.sanity_w1000100_pos",
+        "statement": "PalindromeGame.w1000100.length = 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.winningCount_even_le_three_choose_nonvacuous",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.losingCount_odd_lower_bound_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 3 ≤ k), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w000011"
+        ],
+        "name": "PalindromeGame.sanity_w000011_pos",
+        "statement": "PalindromeGame.w000011.length = 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.w0010010000011"
+        ],
+        "name": "PalindromeGame.sanity_w0010010000011_pos",
+        "statement": "PalindromeGame.w0010010000011.length = 13"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.IsPalindrome",
+          "PalindromeGame.w001100011"
+        ],
+        "name": "PalindromeGame.sanity_w001100011_neg",
+        "statement": "¬PalindromeGame.IsPalindrome PalindromeGame.w001100011"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.isWinning_wrap_nonvacuous",
+        "statement": "∃ (_a : Bool) (_w : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.PalindromeProfileConjectureAt"
+        ],
+        "name": "PalindromeGame.sanity_conjectureAt_pos",
+        "statement": "PalindromeGame.PalindromeProfileConjectureAt 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PalindromeGame.losingCount_odd_telescope_nonvacuous",
+        "statement": "∃ (_k : ℕ), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w0111011",
+          "PalindromeGame.w0010001"
+        ],
+        "name": "PalindromeGame.sanity_w0111011_neg",
+        "statement": "PalindromeGame.w0111011 ≠ PalindromeGame.w0010001"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PalindromeGame.profileDiff",
+          "PalindromeGame.w0011"
+        ],
+        "name": "PalindromeGame.sanity_profileDiff_pos",
+        "statement": "PalindromeGame.profileDiff PalindromeGame.w0011 2 = -2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.endDiffLosingCount"
+        ],
+        "name": "PalindromeGame.sanity_endDiffLosingCount_neg",
+        "statement": "PalindromeGame.endDiffLosingCount 7 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PalindromeGame.w1000100",
+          "PalindromeGame.w1101110"
+        ],
+        "name": "PalindromeGame.sanity_w1000100_neg",
+        "statement": "PalindromeGame.w1000100 ≠ PalindromeGame.w1101110"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PalindromeGame.sanity_conjectureAt_pos",
+        "PalindromeGame.sanity_conjecture_pos",
+        "PalindromeGame.sanity_countOnes_pos",
+        "PalindromeGame.sanity_deletesTo_pos",
+        "PalindromeGame.sanity_endDiffLosingCount_pos",
+        "PalindromeGame.sanity_isLosing_pos",
+        "PalindromeGame.sanity_isPalindrome_pos",
+        "PalindromeGame.sanity_isWinningBool_pos",
+        "PalindromeGame.sanity_isWinning_pos",
+        "PalindromeGame.sanity_losingCount_pos",
+        "PalindromeGame.sanity_mirrorMismatches_pos",
+        "PalindromeGame.sanity_profileDiff_pos",
+        "PalindromeGame.sanity_w0000011_pos",
+        "PalindromeGame.sanity_w000011_pos",
+        "PalindromeGame.sanity_w000100100000101_pos",
+        "PalindromeGame.sanity_w00010100000101_pos",
+        "PalindromeGame.sanity_w0010001_pos",
+        "PalindromeGame.sanity_w0010010000011_pos",
+        "PalindromeGame.sanity_w001010000011_pos",
+        "PalindromeGame.sanity_w0010100100001_pos",
+        "PalindromeGame.sanity_w001100011_pos",
+        "PalindromeGame.sanity_w00110011_pos",
+        "PalindromeGame.sanity_w0011_pos",
+        "PalindromeGame.sanity_w0111011_pos",
+        "PalindromeGame.sanity_w1000100_pos",
+        "PalindromeGame.sanity_w1100_pos",
+        "PalindromeGame.sanity_w1101110_pos",
+        "PalindromeGame.sanity_winningCount_pos"
+      ],
+      "negative": [
+        "PalindromeGame.sanity_conjectureAt_neg",
+        "PalindromeGame.sanity_conjecture_neg",
+        "PalindromeGame.sanity_countOnes_neg",
+        "PalindromeGame.sanity_deletesTo_neg",
+        "PalindromeGame.sanity_endDiffLosingCount_neg",
+        "PalindromeGame.sanity_isLosing_neg",
+        "PalindromeGame.sanity_isPalindrome_neg",
+        "PalindromeGame.sanity_isWinningBool_neg",
+        "PalindromeGame.sanity_isWinning_neg",
+        "PalindromeGame.sanity_losingCount_neg",
+        "PalindromeGame.sanity_mirrorMismatches_neg",
+        "PalindromeGame.sanity_profileDiff_neg",
+        "PalindromeGame.sanity_w0000011_neg",
+        "PalindromeGame.sanity_w000011_neg",
+        "PalindromeGame.sanity_w000100100000101_neg",
+        "PalindromeGame.sanity_w00010100000101_neg",
+        "PalindromeGame.sanity_w0010001_neg",
+        "PalindromeGame.sanity_w0010010000011_neg",
+        "PalindromeGame.sanity_w001010000011_neg",
+        "PalindromeGame.sanity_w0010100100001_neg",
+        "PalindromeGame.sanity_w001100011_neg",
+        "PalindromeGame.sanity_w00110011_neg",
+        "PalindromeGame.sanity_w0011_neg",
+        "PalindromeGame.sanity_w0111011_neg",
+        "PalindromeGame.sanity_w1000100_neg",
+        "PalindromeGame.sanity_w1100_neg",
+        "PalindromeGame.sanity_w1101110_neg",
+        "PalindromeGame.sanity_winningCount_neg"
+      ]
+    }
+  },
+  "target": "PalindromeGame",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PalindromeGame/Sanity.lean",
+  "source_files": 12,
+  "sources_sha256": "199991994ef4c779c3b51ba30eabd2033f95a01a651cfcd1e8c04c56cf7c6de7",
+  "per_file_sha256": {
+    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
+    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
+    "PalindromeGame/Bundles.lean": "73412cb06003aea56d9da3f9d920d16cdee23b2abd9149207806a3e33f1e3c5f",
+    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+    "PalindromeGame/PaperDraft2.lean": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
+    "PalindromeGame/Sanity.lean": "91db03da434a73d53ab8a8be8dc6d406015407cb0416cd70e0b6ef828df02bdd",
+    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
+    "PalindromeGame/VerifyDraft2.lean": "74e298a08df9760b2838bf24434e0cf9b169a63c2775ee2e3680e735a674e303"
+  },
+  "inputs_sha256": {
+    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
+    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
+    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
+    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc"
+  },
+  "per_file_code_signatures": {
+    "PalindromeGame.lean": {
+      "code_sha256": "e09df5ec3070927c8d72b539e70919950002af4e608e4bf4d38b438cb1138be1",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/BitmaskEngine.lean": {
+      "code_sha256": "e052d184d18ad711db4dea42339dca75451f9b6b585eb2de67e651004bdd1cae",
+      "code_lines": 1178,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "mod_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          355,
+          false,
+          "mod_doc"
+        ],
+        [
+          355,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "mod_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          674,
+          false,
+          "decl_doc"
+        ],
+        [
+          681,
+          false,
+          "decl_doc"
+        ],
+        [
+          715,
+          false,
+          "decl_doc"
+        ],
+        [
+          816,
+          false,
+          "mod_doc"
+        ],
+        [
+          816,
+          false,
+          "decl_doc"
+        ],
+        [
+          833,
+          false,
+          "decl_doc"
+        ],
+        [
+          888,
+          false,
+          "decl_doc"
+        ],
+        [
+          912,
+          false,
+          "mod_doc"
+        ],
+        [
+          912,
+          false,
+          "decl_doc"
+        ],
+        [
+          916,
+          false,
+          "decl_doc"
+        ],
+        [
+          919,
+          false,
+          "decl_doc"
+        ],
+        [
+          1145,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Bundles.lean": {
+      "code_sha256": "309220ca990ff57c2794cde7425dea37e98c6f1b40fc773d81dc2497ce20adab",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Defs.lean": {
+      "code_sha256": "258849d69774f45cac84c321c94f77f6d88ede2fde342c024f303760e36aa58e",
+      "code_lines": 584,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "mod_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          494,
+          false,
+          "mod_doc"
+        ],
+        [
+          494,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          508,
+          false,
+          "decl_doc"
+        ],
+        [
+          536,
+          false,
+          "decl_doc"
+        ],
+        [
+          550,
+          false,
+          "decl_doc"
+        ],
+        [
+          556,
+          false,
+          "mod_doc"
+        ],
+        [
+          556,
+          false,
+          "decl_doc"
+        ],
+        [
+          558,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/EvenCompanion.lean": {
+      "code_sha256": "2644927768cdbc75abd3e78ed92689d7770ab13cdc20f72317a002502566303f",
+      "code_lines": 173,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/ExamplesAndCensus.lean": {
+      "code_sha256": "06961dc9fe65ee42394c85064bb9cea49d509b0069002ecabcc90bdfa3d89d9e",
+      "code_lines": 393,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          190,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/HalfWeight.lean": {
+      "code_sha256": "59bce5b23a67de00c3a29d6aa7b3694cab32c4fc8bdc1f41299414d3ddd23ae3",
+      "code_lines": 793,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "mod_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "mod_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          623,
+          false,
+          "decl_doc"
+        ],
+        [
+          664,
+          false,
+          "mod_doc"
+        ],
+        [
+          680,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          740,
+          false,
+          "decl_doc"
+        ],
+        [
+          778,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/PaperDraft2.lean": {
+      "code_sha256": "d2dc0e567555ecef88cd713233371bf3c5a22564948a214c081eac80affebdbc",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Sanity.lean": {
+      "code_sha256": "d1ff04f801b1c544100281822a93de4e71d22e2629ea2db76d27057f8639545e",
+      "code_lines": 223,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/StripAndShell.lean": {
+      "code_sha256": "fd6e1df4c141277b63ed2ec2e08a7c81f4d677d9691e2a1a3de0344752f49fa4",
+      "code_lines": 418,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Verify.lean": {
+      "code_sha256": "1bf7348a2fa32c1778e71ee526c3a9a3cd1b12c5c8926fed86de43ea11ec23f2",
+      "code_lines": 177,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/VerifyDraft2.lean": {
+      "code_sha256": "247bc2422353a1239d7a4d2c012b0071ef579ccd17006766c53cdd36894a05ed",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc",
+    "lakefile.toml": "e8b659ac3ce2b68c578bd1411436483f626599f31396ce19ce1b95e8f322b4f9"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PalindromeGame.losingCount_odd_add_pal_le_nonvacuous",
+      "PalindromeGame.sanity_w1101110_neg",
+      "PalindromeGame.sanity_w000100100000101_neg",
+      "PalindromeGame.sanity_winningCount_neg",
+      "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous",
+      "PalindromeGame.sanity_mirrorMismatches_pos",
+      "PalindromeGame.sanity_w00110011_pos",
+      "PalindromeGame.sanity_losingCount_neg",
+      "PalindromeGame.sanity_profileDiff_neg",
+      "PalindromeGame.sanity_w0010001_pos",
+      "PalindromeGame.length4_losing_iff_nonvacuous",
+      "PalindromeGame.sanity_isPalindrome_neg",
+      "PalindromeGame.sanity_w1100_pos",
+      "PalindromeGame.sanity_w0111011_pos",
+      "PalindromeGame.halfWeight_odd_winning_nonvacuous",
+      "PalindromeGame.sanity_w0010001_neg",
+      "PalindromeGame.sanity_w0010010000011_neg",
+      "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous",
+      "PalindromeGame.sanity_endDiffLosingCount_pos",
+      "PalindromeGame.sanity_w00010100000101_pos",
+      "PalindromeGame.sanity_losingCount_pos",
+      "PalindromeGame.sanity_w1100_neg",
+      "PalindromeGame.sanity_isPalindrome_pos",
+      "PalindromeGame.profileDiff_wrap_nonvacuous",
+      "PalindromeGame.isLosing_wrap_nonvacuous",
+      "PalindromeGame.halfWeight_odd_losing_nonvacuous",
+      "PalindromeGame.isWinningBool_eq_true_iff_nonvacuous",
+      "PalindromeGame.even_companion_unconditional_le_16_nonvacuous",
+      "PalindromeGame.w0000011_positions_one_to_five_nonvacuous",
+      "PalindromeGame.even_companion_winning_nonvacuous",
+      "PalindromeGame.sanity_isWinningBool_pos",
+      "PalindromeGame.sanity_w0000011_pos",
+      "PalindromeGame.sanity_w000011_neg",
+      "PalindromeGame.sanity_w001100011_pos",
+      "PalindromeGame.sanity_w000100100000101_pos",
+      "PalindromeGame.sanity_isWinningBool_neg",
+      "PalindromeGame.sanity_countOnes_pos",
+      "PalindromeGame.losing_odd_even_mismatches_nonvacuous",
+      "PalindromeGame.isLosing_shell_nonvacuous",
+      "PalindromeGame.sanity_deletesTo_neg",
+      "PalindromeGame.sanity_w0010100100001_neg",
+      "PalindromeGame.sanity_w0010100100001_pos",
+      "PalindromeGame.sanity_countOnes_neg",
+      "PalindromeGame.w0010001_explicit_replies_nonvacuous",
+      "PalindromeGame.sanity_isWinning_neg",
+      "PalindromeGame.sanity_conjecture_neg",
+      "PalindromeGame.sanity_winningCount_pos",
+      "PalindromeGame.sanity_isWinning_pos",
+      "PalindromeGame.sanity_w0011_neg",
+      "PalindromeGame.sanity_isLosing_pos",
+      "PalindromeGame.sanity_isLosing_neg",
+      "PalindromeGame.sanity_conjectureAt_neg",
+      "PalindromeGame.sanity_w1101110_pos",
+      "PalindromeGame.shell_core_losing_nonvacuous",
+      "PalindromeGame.sanity_deletesTo_pos",
+      "PalindromeGame.isPalindrome_wrap_nonvacuous",
+      "PalindromeGame.even_companion_losing_nonvacuous",
+      "PalindromeGame.losingCount_recurrence_nonvacuous",
+      "PalindromeGame.isWinning_shell_nonvacuous",
+      "PalindromeGame.sanity_w00010100000101_neg",
+      "PalindromeGame.sanity_mirrorMismatches_neg",
+      "PalindromeGame.halfWeight_even_losing_nonvacuous",
+      "PalindromeGame.winningShare_even_le_nonvacuous",
+      "PalindromeGame.sanity_conjecture_pos",
+      "PalindromeGame.sanity_w0011_pos",
+      "PalindromeGame.losingShare_odd_le_nonvacuous",
+      "PalindromeGame.isPalindrome_shell_nonvacuous",
+      "PalindromeGame.sanity_w001010000011_neg",
+      "PalindromeGame.length7_losing_iff_nonvacuous",
+      "PalindromeGame.sanity_w001010000011_pos",
+      "PalindromeGame.sanity_w0000011_neg",
+      "PalindromeGame.sanity_w00110011_neg",
+      "PalindromeGame.sanity_w1000100_pos",
+      "PalindromeGame.winningCount_even_le_three_choose_nonvacuous",
+      "PalindromeGame.losingCount_odd_lower_bound_nonvacuous",
+      "PalindromeGame.sanity_w000011_pos",
+      "PalindromeGame.sanity_w0010010000011_pos",
+      "PalindromeGame.sanity_w001100011_neg",
+      "PalindromeGame.isWinning_wrap_nonvacuous",
+      "PalindromeGame.sanity_conjectureAt_pos",
+      "PalindromeGame.losingCount_odd_telescope_nonvacuous",
+      "PalindromeGame.sanity_w0111011_neg",
+      "PalindromeGame.sanity_profileDiff_pos",
+      "PalindromeGame.sanity_endDiffLosingCount_neg",
+      "PalindromeGame.sanity_w1000100_neg"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 28,
+    "negative_tests": 28,
+    "errors": []
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

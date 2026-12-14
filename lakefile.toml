@@ -1,6 +1,6 @@
 name = "palindrome_game"
 version = "0.1.0"
-defaultTargets = ["PalindromeGame", "PalindromeGame.PaperDraft2", "Challenge", "Solution"]
+defaultTargets = ["PalindromeGame", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -16,8 +16,6 @@ name = "PalindromeGame"
 
 [[lean_lib]]
 name = "Challenge"
-roots = ["Challenge"]
 
 [[lean_lib]]
 name = "Solution"
-roots = ["Solution"]

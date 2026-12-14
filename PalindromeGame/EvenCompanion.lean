@@ -10,9 +10,9 @@ public import PalindromeGame.HalfWeight
 import Mathlib.Tactic
 
 /-!
-# The Conditional Even-Length Companion Theorem (S4)
+# The Conditional Even-Length Companion Theorem
 
-Unconditional pure-kernel Lean 4 proof of the conditional implication (S4):
+Unconditional pure-kernel Lean 4 proof of the conditional implication:
 
 If `PalindromeProfileConjectureAt (k - 1)` holds (for `k ≥ 1`), then every binary word `w`
 of even length `2k` whose profile `d_0, ..., d_k` reaches `+3` or `-3`, or reaches both `+2`
@@ -111,9 +111,9 @@ theorem profileDiff_eraseIdx_left_bounds {w : List Bool} {k p j : ℕ}
       rw [h1]
       cases w[j]'(by omega) <;> simp [bitVal]
 
-/-! ### Conditional Even-Length Companion Theorem (S4) -/
+/-! ### Conditional Even-Length Companion Theorem -/
 
-/-- **Conditional Even-Length Companion (S4):** If `PalindromeProfileConjectureAt (k - 1)` holds
+/-- **Conditional Even-Length Companion:** If `PalindromeProfileConjectureAt (k - 1)` holds
 (`k ≥ 1`), then every binary word of even length `2k` whose profile reaches `±3` or reaches
 both `+2` and `-2` is losing (`IsLosing w`). -/
 theorem even_companion_losing {k : ℕ} (hk : 1 ≤ k)
@@ -194,7 +194,7 @@ theorem even_companion_losing {k : ℕ} (hk : 1 ≤ k)
       rw [heq, isWinning_reverse] at hwin_rev
       exact hwin_rev
 
-/-- **Conditional Even-Length Companion, Winning Form (S4):** Under
+/-- **Conditional Even-Length Companion, Winning Form:** Under
 `PalindromeProfileConjectureAt (k - 1)` (`k ≥ 1`), every winning word of even length `2k`
 keeps `|profileDiff w j| ≤ 2` for all `j ≤ k` and never attains both `+2` and `-2`. -/
 theorem even_companion_winning {k : ℕ} (hk : 1 ≤ k)

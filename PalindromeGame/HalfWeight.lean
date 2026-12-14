@@ -13,22 +13,22 @@ public import Mathlib.Topology.Order.Basic
 import Mathlib.Tactic
 
 /-!
-# The Half-Weight Theorem (S2) and Its Corollaries (S3)
+# The Half-Weight Theorem and Its Corollaries
 
 Unconditional pure-kernel Lean 4 proofs of:
 
-- **Half-Weight Theorem, Odd Case (S2A):** Every binary word `w` of odd length `2k + 1` with
+- **Half-Weight Theorem, Odd Case:** Every binary word `w` of odd length `2k + 1` with
   `profileDiff w k ≠ 0` is winning; equivalently, every losing odd word has balanced halves
   (`profileDiff w k = 0`).
-- **Half-Weight Theorem, Even Case (S2B):** Every binary word `w` of even length `2k` with
+- **Half-Weight Theorem, Even Case:** Every binary word `w` of even length `2k` with
   `2 ≤ |profileDiff w k|` is losing; equivalently, every winning even word has
   `|profileDiff w k| ≤ 1`.
-- **Scout's Parity Rule (S3a):** Every losing odd word has an even number of mismatched mirror
+- **Mirror-Mismatch Parity Rule:** Every losing odd word has an even number of mismatched mirror
   pairs.
-- **Exact Balanced-Word Counts & Binomial Upper Bounds (S3b):**
+- **Exact Balanced-Word Counts & Binomial Upper Bounds:**
   - `losingCount (2k + 1) + 2 ^ (k + 1) ≤ 2 * Nat.choose (2k) k`
   - `winningCount (2k) ≤ 3 * Nat.choose (2k) k`
-- **Asymptotic Density Vanishing (S3c):** Both the losing share at odd lengths and the winning
+- **Asymptotic Density Vanishing:** Both the losing share at odd lengths and the winning
   share at even lengths decay as `O(1 / √k)` and tend to `0` as `k → ∞`.
 -/
 
@@ -154,7 +154,7 @@ theorem abs_profileDiff_eraseIdx_even_sub_le_one {w : List Bool} {k i : ℕ}
   rw [hdiff]
   cases B[0] <;> cases A[j] <;> simp [bitVal]
 
-/-! ### Simultaneous strong induction for the Half-Weight Theorem (S2) -/
+/-! ### Simultaneous strong induction for the Half-Weight Theorem -/
 
 private theorem halfWeight_odd_step_one_mid_true {k : ℕ}
     (ihEven : ∀ u : List Bool, u.length = 2 * k → 2 ≤ |profileDiff u k| → IsLosing u)
@@ -337,14 +337,14 @@ private theorem halfWeight_both (n : ℕ) :
         rw [List.length_eraseIdx_of_lt hi]; omega
       exact (ih (2 * (k - 1) + 1) (by omega)).1 (w.eraseIdx i) hlen' (k - 1) rfl hne
 
-/-- **Half-Weight Theorem, Odd Case (S2A):** Every binary word of odd length `2k + 1` whose two
+/-- **Half-Weight Theorem, Odd Case:** Every binary word of odd length `2k + 1` whose two
 halves have different numbers of `1`s (`profileDiff w k ≠ 0`) is winning. -/
 theorem halfWeight_odd_winning {w : List Bool} {k : ℕ}
     (hw : w.length = 2 * k + 1) (hd : profileDiff w k ≠ 0) :
     IsWinning w :=
   (halfWeight_both (2 * k + 1)).1 w hw k rfl hd
 
-/-- **Half-Weight Theorem, Odd Losing Form (S2A):** Every losing word of odd length `2k + 1`
+/-- **Half-Weight Theorem, Odd Losing Form:** Every losing word of odd length `2k + 1`
 has balanced halves (`profileDiff w k = 0`). -/
 theorem halfWeight_odd_losing {w : List Bool} {k : ℕ}
     (hw : w.length = 2 * k + 1) (hl : IsLosing w) :
@@ -352,14 +352,14 @@ theorem halfWeight_odd_losing {w : List Bool} {k : ℕ}
   by_contra hne
   exact hl.2 (halfWeight_odd_winning hw hne)
 
-/-- **Half-Weight Theorem, Even Case (S2B):** Every binary word of even length `2k` whose two
+/-- **Half-Weight Theorem, Even Case:** Every binary word of even length `2k` whose two
 halves differ in `1`-count by `2` or more (`2 ≤ |profileDiff w k|`) is losing. -/
 theorem halfWeight_even_losing {w : List Bool} {k : ℕ}
     (hw : w.length = 2 * k) (hd : 2 ≤ |profileDiff w k|) :
     IsLosing w :=
   (halfWeight_both (2 * k)).2 w hw k rfl hd
 
-/-- **Half-Weight Theorem, Even Winning Form (S2B):** Every winning word of even length `2k`
+/-- **Half-Weight Theorem, Even Winning Form:** Every winning word of even length `2k`
 has `|profileDiff w k| ≤ 1`. -/
 theorem halfWeight_even_winning {w : List Bool} {k : ℕ}
     (hw : w.length = 2 * k) (hwin : IsWinning w) :
@@ -367,9 +367,9 @@ theorem halfWeight_even_winning {w : List Bool} {k : ℕ}
   by_contra hgt
   exact (halfWeight_even_losing hw (by omega)).2 hwin
 
-/-! ### Corollaries of the Half-Weight Theorem (S3) -/
+/-! ### Corollaries of the Half-Weight Theorem -/
 
-/-- **Scout's Parity Rule (S3a):** Every losing binary word of odd length has an even number of
+/-- **Mirror-Mismatch Parity Rule:** Every losing binary word of odd length has an even number of
 mismatched mirror pairs. -/
 theorem losing_odd_even_mismatches {w : List Bool} {k : ℕ}
     (hw : w.length = 2 * k + 1) (hl : IsLosing w) :
@@ -385,7 +385,7 @@ theorem losing_odd_even_mismatches {w : List Bool} {k : ℕ}
   rcases h2nat with ⟨m, hm⟩
   exact ⟨m, by omega⟩
 
-/-! ### Exact balanced-word counts and binomial upper bounds (S3b) -/
+/-! ### Exact balanced-word counts and binomial upper bounds -/
 
 /-- Map an even-length word `v : Fin (2k) → Bool` to the subset of positions where the left half
 is `1` (`true`) or the right half is `0` (`false`). Its cardinality is `k + profileDiff v k`. -/
@@ -747,7 +747,7 @@ theorem winningCount_even_le_three_choose (k : ℕ) :
     _ ≤ S0.card + Sp.card + Sm.card := by have := Finset.card_union_le S0 Sp; omega
     _ ≤ 3 * Nat.choose (2 * k) k := by omega
 
-/-! ### Central binomial bound and asymptotic share tending to 0 (S3c) -/
+/-! ### Central binomial bound and asymptotic share tending to 0 -/
 
 private theorem centralBinom_succ_mul (k : ℕ) :
     (k + 1) * Nat.choose (2 * (k + 1)) (k + 1) = 2 * (2 * k + 1) * Nat.choose (2 * k) k := by
@@ -874,14 +874,14 @@ private theorem tendsto_inv_sqrt_two_mul_add_one :
   ext k
   simp [one_div]
 
-/-- **Asymptotic P-Share Vanishing (S3c):** The fraction of losing binary words of odd length
+/-- **Asymptotic P-Share Vanishing:** The fraction of losing binary words of odd length
 `2k + 1` tends to `0` as `k → ∞`. -/
 theorem losingShare_odd_tendsto_zero :
     Filter.Tendsto (fun k : ℕ => (losingCount (2 * k + 1) : ℝ) / (2 : ℝ) ^ (2 * k + 1))
       Filter.atTop (nhds 0) :=
   squeeze_zero (fun _ => by positivity) losingShare_odd_le tendsto_inv_sqrt_two_mul_add_one
 
-/-- **Asymptotic N-Share Vanishing (S3c):** The fraction of winning binary words of even length
+/-- **Asymptotic N-Share Vanishing:** The fraction of winning binary words of even length
 `2k` tends to `0` as `k → ∞`. -/
 theorem winningShare_even_tendsto_zero :
     Filter.Tendsto (fun k : ℕ => (winningCount (2 * k) : ℝ) / (2 : ℝ) ^ (2 * k))

@@ -24,7 +24,7 @@ Faithful Lean 4 formalization of the palindrome deletion game on binary words `L
 - `profileDiff w j` is the prefix-vs-suffix excess of `1`s among the leading and trailing `j`
   letters, equivalently the walk `∑_{i < j} (w_i - w_{L - 1 - i})`.
 - Reversal and bit-complement symmetries preserve winning/losing status and negate `profileDiff`.
-- `PalindromeProfileConjecture` (YE02, open) states that every losing word of odd length `2k + 1`
+- `PalindromeProfileConjecture` (open) states that every losing word of odd length `2k + 1`
   keeps `|profileDiff w j| ≤ 1` for all `0 ≤ j ≤ k`.
 -/
 
@@ -686,7 +686,7 @@ theorem IsLosing.tail_deletes_to_pal_or_losing {a : Bool} {t : List Bool}
   have hwt : IsWinning t := hl.move_winning hm
   exact (isWinning_iff.mp hwt).2
 
-/-! ### Exact word counts and the open Profile-Band Conjecture (YE02) -/
+/-! ### Exact word counts and the open Profile-Band Conjecture -/
 
 /-- Number of losing binary words of length `L`. -/
 def losingCount (L : ℕ) : ℕ :=
@@ -707,7 +707,7 @@ def PalindromeProfileConjectureAt (k : ℕ) : Prop :=
   ∀ w : List Bool, w.length = 2 * k + 1 → IsLosing w →
     ∀ j ≤ k, |profileDiff w j| ≤ 1
 
-/-- **The Palindrome Game Profile Conjecture (YE02, open):**
+/-- **The Palindrome Game Profile Conjecture (open):**
 every losing binary word of odd length `2k + 1` keeps `|profileDiff w j| ≤ 1` for all `j ≤ k`. -/
 def PalindromeProfileConjecture : Prop :=
   ∀ k : ℕ, PalindromeProfileConjectureAt k

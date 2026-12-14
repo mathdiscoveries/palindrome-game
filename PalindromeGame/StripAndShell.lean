@@ -367,7 +367,7 @@ theorem losingCount_odd_telescope (k : ℕ) :
     rw [hexp, pow_succ]
     ring
 
-/-- **Reduction of YE02 to End-Differing Words:** The profile-band conjecture holds for every
+/-- **Reduction of the Profile Conjecture to End-Differing Words:** The profile-band conjecture holds for every
 odd-length losing word if and only if it holds for every odd-length losing word whose first
 and last letters differ. -/
 theorem palindromeProfileConjecture_iff_endDiff :
