@@ -2,1041 +2,1362 @@
   "schema_version": 2,
   "target": "PalindromeGame",
   "spec_module": "Challenge",
-  "discipline": "econ-finance",
-  "sources_sha256": "199991994ef4c779c3b51ba30eabd2033f95a01a651cfcd1e8c04c56cf7c6de7",
+  "sources_sha256": "652961a822f1d66192b168ea144e2361a953ebc8190bb0e9c8d453714a67ebf3",
+  "external_hypotheses": [],
+  "open_problems": [],
   "verdict": "PASS",
   "blocking_reds": 0,
+  "discipline": "econ-finance",
+  "scope": {
+    "summary": "62 of 62 claims exact, including 61 of 61 marked Main (C2–C62), 1 of 1 supporting bridge and 5 of 5 headline bundles within the Main set. Checked 31 of 31 packet definitions including 15 of 15 literals, 28 of 28 domain declarations, 19 of 19 flagged operations and 16 of 16 required hypothesis witnesses.",
+    "disclosures": [
+      "Checked comparator.json in order, Solution.lean, the imported signatures and definitions, Bundles.lean, Sanity.lean, Verify.lean, the corresponding minimality clause in PaperDraft2.lean, README.md and relevant formalization.yaml entries including project.description. Kernel status and axiom results come solely from receipt.json. No Lean, external comparator or network access was used.",
+      "The receipt lists 79 definitions across the wider library audit. Its compared surface contains 31, consisting of 28 domain definitions and three decision instances. The requested econ-finance tag is metadata for this binary game.",
+      "C58 groups both real limits as part 6. C62 collects the properties specified per example in C29–C57, including all 35 profile values at indices 0 through the respective midpoints. The three uniqueness equivalences distinguish legal result words, allowing distinct indices for a common result.",
+      "C21 and C59 reduce the conjecture. C26, C27 and the first two parts of C61 assume only the relevant previous odd case. The global band is left open. The empty open_problems and external_hypotheses arrays follow the brief for the compared claims.",
+      "A separate Python replay covered all 131071 binary words at lengths 0 through 16. It checks finite cases only. The companion preprint, larger sweeps and any publication state are outside this comparison."
+    ]
+  },
   "claims": [
     {
       "claim_id": "C1",
-      "informal_statement": "For every binary word `w : List Bool`, `isWinningBool w = true` holds if and only if `IsWinning w`.",
+      "is_main": false,
       "lean_theorem": "PalindromeGame.isWinningBool_eq_true_iff",
+      "informal_statement": "For every binary word `w : List Bool`, `isWinningBool w = true` holds if and only if `IsWinning w`.",
       "lean_statement_sha256": "ece956329a584dc71dca23013d2e50ed5a768425501070bd75a04eaad999d6a8",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isWinningBool_eq_true_iff matches the informal claim ledger C1. For any word, the Boolean win test returns true iff the winning predicate holds. Both implications apply also to terminal inputs."
+      "justification": "Both directions quantify over every List Bool. On [] and any other palindrome the test returns false and IsWinning fails. The bridge has no non-palindrome premise."
     },
     {
       "claim_id": "C2",
-      "informal_statement": "For every natural number `k` and every binary word `w` of odd length `2k + 1`, if `profileDiff w k ≠ 0`, then `w` is winning (`IsWinning w`).",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.halfWeight_odd_winning",
+      "informal_statement": "For every natural number `k` and every binary word `w` of odd length `2k + 1`, if `profileDiff w k ≠ 0`, then `w` is winning (`IsWinning w`).",
       "lean_statement_sha256": "4b0b7419515267ce24ce6334b3d232258d6465b9ed1bcc360a80efaf224142bc",
+      "nonvacuous_witness": "PalindromeGame.halfWeight_odd_winning_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean halfWeight_odd_winning matches the informal claim ledger C2. Every length 2k+1 word with nonzero signed d(k) wins. The implicit k and word are universal and either sign qualifies. Sanity.lean supplies w=100 and k=1 with the odd length equality and the nonzero profile proof.",
-      "nonvacuous_witness": "PalindromeGame.halfWeight_odd_winning_nonvacuous"
+      "justification": "The two universal binders commute. Length 2k+1 and nonzero signed D(w,k) suffice for winning. At k=0 both counts vanish, so the premise fails."
     },
     {
       "claim_id": "C3",
-      "informal_statement": "For every natural number `k` and every binary word `w` of even length `2k`, if `|profileDiff w k| ≥ 2`, then `w` is losing (`IsLosing w`).",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.halfWeight_even_losing",
+      "informal_statement": "For every natural number `k` and every binary word `w` of even length `2k`, if `|profileDiff w k| ≥ 2`, then `w` is losing (`IsLosing w`).",
       "lean_statement_sha256": "c2e45d115877051fe433496741f1455a84e2f328457ca18bd4a071d7c26dd23c",
+      "nonvacuous_witness": "PalindromeGame.halfWeight_even_losing_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean halfWeight_even_losing matches the informal claim ledger C3. Every length 2k word with |d(k)| at least two loses. Equality is included and the conclusion excludes terminals. Sanity.lean supplies w0011 and k=2 with the even length equality and inclusive magnitude threshold.",
-      "nonvacuous_witness": "PalindromeGame.halfWeight_even_losing_nonvacuous"
+      "justification": "All even lengths 2k are included. The inclusive bound 2 ≤ |D(w,k)| implies IsLosing, including equality. The empty word cannot meet the bound."
     },
     {
       "claim_id": "C4",
-      "informal_statement": "For every natural number `k` and every losing binary word `w` of odd length `2k + 1`, the half-weight profile satisfies `profileDiff w k = 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.halfWeight_odd_losing",
+      "informal_statement": "For every natural number `k` and every losing binary word `w` of odd length `2k + 1`, the half-weight profile satisfies `profileDiff w k = 0`.",
       "lean_statement_sha256": "ed7b20125c2752e4ed609f2938db99f55fe8d20b6727983dc0f962f6874a6954",
+      "nonvacuous_witness": "PalindromeGame.halfWeight_odd_losing_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean halfWeight_odd_losing matches the informal claim ledger C4. Every loss of length 2k+1 has d(k)=0. This is a necessary condition only. Sanity.lean supplies w0010001 and k=3 using w0010001_losing for the loss premise.",
-      "nonvacuous_witness": "PalindromeGame.halfWeight_odd_losing_nonvacuous"
+      "justification": "All losing words of length 2k+1 are quantified. The conclusion is integer equality to zero at k, with no differing-end condition. No singleton is losing."
     },
     {
       "claim_id": "C5",
-      "informal_statement": "For every natural number `k` and every losing binary word `w` of odd length `2k + 1`, the number of mismatched mirror pairs `mirrorMismatches w` is even.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losing_odd_even_mismatches",
+      "informal_statement": "For every natural number `k` and every losing binary word `w` of odd length `2k + 1`, the number of mismatched mirror pairs `mirrorMismatches w` is even.",
       "lean_statement_sha256": "a7b97beb7018d1914d467504ee44c3624513c16258336f04b51edc0089013801",
+      "nonvacuous_witness": "PalindromeGame.halfWeight_odd_losing_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losing_odd_even_mismatches matches the informal claim ledger C5. Every loss of length 2k+1 has an even number of unequal mirror pairs. Even applies to the count itself. Sanity.lean supplies w0010001 and k=3 with the same length and loss proofs required for C4.",
-      "nonvacuous_witness": "PalindromeGame.losing_odd_even_mismatches_nonvacuous"
+      "justification": "The same odd-length and losing hypotheses imply Even of the natural pair count. The middle bit is excluded, and the k=0 case has no losing witness."
     },
     {
       "claim_id": "C6",
-      "informal_statement": "For every natural number `k`, `losingCount (2k + 1) + 2^(k + 1) ≤ 2 * C(2k, k)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_odd_add_pal_le",
+      "informal_statement": "For every natural number `k`, `losingCount (2k + 1) + 2^(k + 1) ≤ 2 * C(2k, k)`.",
       "lean_statement_sha256": "c7130ebd259e28b3beea8ddf7a104a649c093a358c7206ee5ecc24ae16b8ef56",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_odd_add_pal_le matches the informal claim ledger C6. For all k, P(2k+1)+2^(k+1) ≤ 2 C(2k,k). The extra term stays on the left and k=0 is included."
+      "justification": "At every natural k the left side includes the full 2^(k+1) summand. The right side uses twice Nat.choose (2k) k. At k=0 this is 2 ≤ 2."
     },
     {
       "claim_id": "C7",
-      "informal_statement": "For every natural number `k`, `winningCount (2k) ≤ 3 * C(2k, k)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.winningCount_even_le_three_choose",
+      "informal_statement": "For every natural number `k`, `winningCount (2k) ≤ 3 * C(2k, k)`.",
       "lean_statement_sha256": "5bb783641e2a003514762e08d14c082d831cdb332b2bbc2bcab78898020272d0",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean winningCount_even_le_three_choose matches the informal claim ledger C7. For all k, N(2k) ≤ 3 C(2k,k). The even winning count has no palindrome correction."
+      "justification": "The winning count at 2k is bounded above by three times the central binomial coefficient for every natural k. At k=0 this gives 0 ≤ 3."
     },
     {
       "claim_id": "C8",
-      "informal_statement": "For every natural number `k`, the real odd-length losing share satisfies `losingCount (2k + 1) / 2^(2k + 1) ≤ 1 / √(2k + 1)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingShare_odd_le",
+      "informal_statement": "For every natural number `k`, the real odd-length losing share satisfies `losingCount (2k + 1) / 2^(2k + 1) ≤ 1 / √(2k + 1)`.",
       "lean_statement_sha256": "d16dad1f23f1c19a3f2533800dbd3ca972d0d84155c77c8eff1998a288e68628",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingShare_odd_le matches the informal claim ledger C8. For every k, the real share P(2k+1)/2^(2k+1) is at most 1/√(2k+1). The denominator counts every odd word of that length."
+      "justification": "The numerator is the odd losing count cast to ℝ. The denominator is 2^(2k+1), with coefficient 1 over √(2k+1) on the right. Both denominators are positive even at k=0."
     },
     {
       "claim_id": "C9",
-      "informal_statement": "For every natural number `k`, the real even-length winning share satisfies `winningCount (2k) / 2^(2k) ≤ 3 / √(2k + 1)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.winningShare_even_le",
+      "informal_statement": "For every natural number `k`, the real even-length winning share satisfies `winningCount (2k) / 2^(2k) ≤ 3 / √(2k + 1)`.",
       "lean_statement_sha256": "1edcaa15ea88feeaced76dfc33e8abdd2bdf250c99dcb1ff4b405bdde3108578",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean winningShare_even_le matches the informal claim ledger C9. For every k, the real share N(2k)/2^(2k) is at most 3/√(2k+1). The root still uses the odd argument."
+      "justification": "The numerator is the even winning count cast to ℝ. The power uses 2k, the root uses 2k+1, and the upper numerator is 3. The empty length contributes 0/1."
     },
     {
       "claim_id": "C10",
-      "informal_statement": "As `k → ∞`, the odd-length losing share `losingCount (2k + 1) / 2^(2k + 1)` tends to `0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingShare_odd_tendsto_zero",
+      "informal_statement": "As `k → ∞`, the odd-length losing share `losingCount (2k + 1) / 2^(2k + 1)` tends to `0`.",
       "lean_statement_sha256": "4235d2c25e0564efb685d1b069ece2dd43bd9daf693e3d51adcc5e1c14b0cc36",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingShare_odd_tendsto_zero matches the informal claim ledger C10. The odd losing share of C8 converges to real zero along all naturals atTop. The target is a limit, stronger than a subsequence statement."
+      "justification": "The rendered ε condition is convergence along atTop on ℕ to nhds (0 : ℝ) of the odd losing fraction. It covers all sufficiently large k, without selecting a subsequence."
     },
     {
       "claim_id": "C11",
-      "informal_statement": "As `k → ∞`, the even-length winning share `winningCount (2k) / 2^(2k)` tends to `0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.winningShare_even_tendsto_zero",
+      "informal_statement": "As `k → ∞`, the even-length winning share `winningCount (2k) / 2^(2k)` tends to `0`.",
       "lean_statement_sha256": "d0f02dfd5ec577dc87a5ece2e4f1349c812416d1d74493e02b0b4d6ef215509f",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean winningShare_even_tendsto_zero matches the informal claim ledger C11. The even winning share of C9 tends to real zero as natural k grows without bound. The numerator and exponent both use even length."
+      "justification": "The sequence at natural k uses the even winning count divided in ℝ by 2^(2k). The ε condition and Tendsto atTop (nhds 0) both specify the zero limit."
     },
     {
       "claim_id": "C12",
-      "informal_statement": "For every bit `a`, every binary word `w`, and every `j : ℕ`, `profileDiff (a :: w ++ [a]) (j + 1) = profileDiff w j`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.profileDiff_wrap",
+      "informal_statement": "For every bit `a`, every binary word `w`, and every `j : ℕ`, `profileDiff (a :: w ++ [a]) (j + 1) = profileDiff w j`.",
       "lean_statement_sha256": "4ef359618b5f9229e7eee722450b793c5ffbbaba615c7b47b8dabc2ffa38684e",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean profileDiff_wrap matches the informal claim ledger C12. For every bit a, word w and natural j, the profile at j+1 in awa equals d(j) in w. There is no hidden upper bound on j."
+      "justification": "The same bit surrounds any w and the wrapped index is j+1 for every natural j. At j=length w both differences vanish by cancellation. For larger j both words saturate."
     },
     {
       "claim_id": "C13",
-      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is a palindrome if and only if `w` is a palindrome.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isPalindrome_wrap",
+      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is a palindrome if and only if `w` is a palindrome.",
       "lean_statement_sha256": "f68faad518a8e1b9485f929e530c8bc1874e1cafd6ea7cc663d7e5a9257e1bd9",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isPalindrome_wrap matches the informal claim ledger C13. For any a and w, awa is palindromic iff w is. The two added bits coincide."
+      "justification": "Both bit choices and all interior words are allowed. Reversal equality is equivalent in both directions, including the empty interior giving [a,a]."
     },
     {
       "claim_id": "C14",
-      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is winning if and only if `w` is winning.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isWinning_wrap",
+      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is winning if and only if `w` is winning.",
       "lean_statement_sha256": "068c440bcc0f161a57825d0a298263a16319d11980465549c3d8df08f2c1f239",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isWinning_wrap matches the informal claim ledger C14. For any a and w, awa wins iff w wins. The equivalence also covers a terminal interior."
+      "justification": "Identical single bits surround any word. Winning is equivalent in both directions, with both sides false for an empty or palindromic interior."
     },
     {
       "claim_id": "C15",
-      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is losing if and only if `w` is losing.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isLosing_wrap",
+      "informal_statement": "For every bit `a` and binary word `w`, `[a] ++ w ++ [a]` is losing if and only if `w` is losing.",
       "lean_statement_sha256": "55899e9867cc05a55641e2b69b60616f81c88eb7f90c3c81793eba953963f4bf",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isLosing_wrap matches the informal claim ledger C15. For any a and w, awa loses iff w loses. Both directions use the full losing predicate."
+      "justification": "Identical single bits surround any word. The iff concerns IsLosing, which excludes palindromes on both sides, including the empty interior."
     },
     {
       "claim_id": "C16",
-      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is a palindrome if and only if `w` is a palindrome.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isPalindrome_shell",
+      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is a palindrome if and only if `w` is a palindrome.",
       "lean_statement_sha256": "0b13f888dc817554274f005503e93866185afa34dd67d003adbbd689bc15c873",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isPalindrome_shell matches the informal claim ledger C16. For arbitrary X and w, XwXᴿ is palindromic iff w is. The right shell is reversed."
+      "justification": "Both lists are arbitrary and the right shell is exactly reverse X. Palindromicity is equivalent. Empty X is the identity and empty w gives a palindrome."
     },
     {
       "claim_id": "C17",
-      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is winning if and only if `w` is winning.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isWinning_shell",
+      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is winning if and only if `w` is winning.",
       "lean_statement_sha256": "5e8b9ec3e6cd4607ac8dd10c666ddbeeafc09796220668ebd3694fb1c2271d55",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isWinning_shell matches the informal claim ledger C17. For arbitrary X and w, XwXᴿ wins iff w wins, including the empty shell."
+      "justification": "For independent lists X and w the iff preserves winning across X ++ w ++ X.reverse. Either may be empty and there is no end constraint."
     },
     {
       "claim_id": "C18",
-      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is losing if and only if `w` is losing.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.isLosing_shell",
+      "informal_statement": "For all binary words `X` and `w`, `X ++ w ++ X.reverse` is losing if and only if `w` is losing.",
       "lean_statement_sha256": "6b925cc2092fc0f108a31d0e32d4404ce830d284ca2d1bad1ad6a5c7d86ae083",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean isLosing_shell matches the informal claim ledger C18. For arbitrary X and w, XwXᴿ loses iff w loses, without constraints on parity or ends."
+      "justification": "The losing iff uses precisely the reversed outer list on the right. Empty X changes nothing, and an empty interior gives two false losing predicates."
     },
     {
       "claim_id": "C19",
-      "informal_statement": "For every natural number `L ≥ 2`, `losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_recurrence",
+      "informal_statement": "For every natural number `L ≥ 2`, `losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L`.",
       "lean_statement_sha256": "d20f9c6c158d42aac81dae51b99c60b76368f8b73986e034ffcd447606c8b3b5",
+      "nonvacuous_witness": "PalindromeGame.losingCount_recurrence_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_recurrence matches the informal claim ledger C19. At every L≥2, P(L)=2P(L−2)+Q(L). The lower endpoint permits an empty interior. Sanity.lean supplies L=4 with the proof of 2≤L.",
-      "nonvacuous_witness": "PalindromeGame.losingCount_recurrence_nonvacuous"
+      "justification": "The equality has coefficient 2 at L−2 and adds differing-end losses at L. Its premise L≥2 includes the boundary L=2, which uses the empty-word count."
     },
     {
       "claim_id": "C20",
-      "informal_statement": "For every natural number `k`, `losingCount (2k + 1) = ∑_{j=0}^{k} 2^(k - j) * endDiffLosingCount (2j + 1)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_odd_telescope",
+      "informal_statement": "For every natural number `k`, `losingCount (2k + 1) = ∑_{j=0}^{k} 2^(k - j) * endDiffLosingCount (2j + 1)`.",
       "lean_statement_sha256": "536f14dbf93ce7dc6fa296f2670c2aa511b5ab3d7c2abfafe9a48ac56df0d127",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_odd_telescope matches the informal claim ledger C20. For every k, P(2k+1) is the sum of 2^(k−j) Q(2j+1) over j from zero through k. The range has exclusive bound k+1."
+      "justification": "Finset.range (k+1) gives exactly j=0 through k. The weight is 2^(k−j) on the differing-end count at 2j+1. At k=0 the sole term is Q(1)."
     },
     {
       "claim_id": "C21",
-      "informal_statement": "`PalindromeProfileConjecture` holds if and only if for every `k : ℕ` and every losing word `w` of odd length `2k + 1` with `w.head? ≠ w.getLast?`, `|profileDiff w j| ≤ 1` for all `j ≤ k`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.palindromeProfileConjecture_iff_endDiff",
+      "informal_statement": "`PalindromeProfileConjecture` holds if and only if for every `k : ℕ` and every losing word `w` of odd length `2k + 1` with `w.head? ≠ w.getLast?`, `|profileDiff w j| ≤ 1` for all `j ≤ k`.",
       "lean_statement_sha256": "805721c07461e39d2943be9106d743ab6b9a009d735f111d6a6f66057da08dc1",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean palindromeProfileConjecture_iff_endDiff matches the informal claim ledger C21. The global band is equivalent to requiring |d(j)|≤1 for every j≤k of every length 2k+1 loss with unequal ends, over all k. Neither side is asserted separately."
+      "justification": "An iff relates the global band proposition to its restriction at every odd length, for losing words with distinct ends and all 0≤j≤k. Length one fails the end premise. Neither side is asserted separately."
     },
     {
       "claim_id": "C22",
-      "informal_statement": "For every binary word `w` of length `7`, `w` is losing if and only if `w` is one of `w0010001`, `w1000100`, `w1101110`, or `w0111011`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.length7_losing_iff",
+      "informal_statement": "For every binary word `w` of length `7`, `w` is losing if and only if `w` is one of `w0010001`, `w1000100`, `w1101110`, or `w0111011`.",
       "lean_statement_sha256": "1f82be86237505e65c789b7e0d855c7613bd3850d464f95466582161abfaa272",
+      "nonvacuous_witness": "PalindromeGame.length7_losing_iff_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean length7_losing_iff matches the informal claim ledger C22. Among length-seven words, losing is equivalent to being 0010001, 1000100, 1101110 or 0111011. The disjunction gives exactly the stated set. Sanity.lean supplies w0010001 with its length-seven equality. The equivalence is the conclusion.",
-      "nonvacuous_witness": "PalindromeGame.length7_losing_iff_nonvacuous"
+      "justification": "Under exactly length 7 the iff lists all four distinct literals by equality, with no additional hypothesis or missing orientation."
     },
     {
       "claim_id": "C23",
-      "informal_statement": "`losingCount 7 = 4`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_seven",
+      "informal_statement": "`losingCount 7 = 4`.",
       "lean_statement_sha256": "8500b4700f88cb281206ceb1ba390887b936ecf1f94ec1d2aa4f27c9b9d916ad",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_seven matches the informal claim ledger C23. P(7) equals four, an equality of counts separate from the classification."
+      "justification": "The closed equality counts four losing length-seven words among all 128 binary words. It has no free index or conditional premise."
     },
     {
       "claim_id": "C24",
-      "informal_statement": "For every binary word `X` and every `c ∈ {w0010001, w1000100, w1101110, w0111011}`, the shelled word `X ++ c ++ X.reverse` is losing.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.shell_core_losing",
+      "informal_statement": "For every binary word `X` and every `c ∈ {w0010001, w1000100, w1101110, w0111011}`, the shelled word `X ++ c ++ X.reverse` is losing.",
       "lean_statement_sha256": "848525fa049ae63148e74d7b9ef8725936b053c6c09cb6f26c768efed258454b",
+      "nonvacuous_witness": "PalindromeGame.shell_core_losing_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean shell_core_losing matches the informal claim ledger C24. Any word X around any of the four C22 cores c gives a loss XcXᴿ. Only c is restricted. Sanity.lean supplies X=[false] and c=w0010001 via the first disjunct of the core condition.",
-      "nonvacuous_witness": "PalindromeGame.shell_core_losing_nonvacuous"
+      "justification": "The four-way equality disjunction is finite membership. Any shell X, including [], around any such c gives a loss. No converse is required."
     },
     {
       "claim_id": "C25",
-      "informal_statement": "For every natural number `k ≥ 3`, `2^(k - 1) ≤ losingCount (2k + 1)`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_odd_lower_bound",
+      "informal_statement": "For every natural number `k ≥ 3`, `2^(k - 1) ≤ losingCount (2k + 1)`.",
       "lean_statement_sha256": "ded1dd742f1210ba32cbc6020f8de8a9a145305a4e3be27891a832eb41d325b2",
+      "nonvacuous_witness": "PalindromeGame.losingCount_odd_lower_bound_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_odd_lower_bound matches the informal claim ledger C25. For every k≥3, P(2k+1) is at least 2^(k−1). The exponent and inclusive lower endpoint agree. Sanity.lean uses k=3 and reflexivity at the inclusive boundary.",
-      "nonvacuous_witness": "PalindromeGame.losingCount_odd_lower_bound_nonvacuous"
+      "justification": "The lower bound uses 2^(k−1) at length 2k+1 for every k≥3. The first instance gives 4 at length 7."
     },
     {
       "claim_id": "C26",
-      "informal_statement": "For every `k ≥ 1`, if `PalindromeProfileConjectureAt (k - 1)` holds, then every binary word `w` of even length `2k` such that either `|profileDiff w j| ≥ 3` for some `j ≤ k`, or both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for some `j1, j2 ≤ k`, is losing.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.even_companion_losing",
+      "informal_statement": "For every `k ≥ 1`, if `PalindromeProfileConjectureAt (k - 1)` holds, then every binary word `w` of even length `2k` such that either `|profileDiff w j| ≥ 3` for some `j ≤ k`, or both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for some `j1, j2 ≤ k`, is losing.",
       "lean_statement_sha256": "f3d6c717355303653c69700355af4080071449da36d868b55a18fc06a4c24680",
+      "nonvacuous_witness": "PalindromeGame.even_companion_losing_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean even_companion_losing matches the informal claim ledger C26. Given k≥1 and the band at k−1, every length 2k word loses if some j≤k has |d(j)|≥3 or there are indices ≤k attaining d≥2 and d≤−2 respectively. No order is imposed on the two indices. Sanity.lean uses k=3, the C29 band at 2, and 000111 of length 2k with j=3 for the first trigger.",
-      "nonvacuous_witness": "PalindromeGame.even_companion_losing_nonvacuous"
+      "justification": "At k≥1 the only band assumption is at k−1. For length 2k, either a magnitude ≥3 or separate witnesses ≥2 and ≤−2 implies loss. All three indices range from 0 through k, with no order constraint. At k=1 the band premise is at 0."
     },
     {
       "claim_id": "C27",
-      "informal_statement": "For every `k ≥ 1`, if `PalindromeProfileConjectureAt (k - 1)` holds, then every winning binary word `w` of even length `2k` satisfies `|profileDiff w j| ≤ 2` for all `j ≤ k` and does not attain both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for any `j1, j2 ≤ k`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.even_companion_winning",
+      "informal_statement": "For every `k ≥ 1`, if `PalindromeProfileConjectureAt (k - 1)` holds, then every winning binary word `w` of even length `2k` satisfies `|profileDiff w j| ≤ 2` for all `j ≤ k` and does not attain both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for any `j1, j2 ≤ k`.",
       "lean_statement_sha256": "508cbe9928eaf024a36dd60961ace81de8530d88cff3588eec18b05f5c557738",
+      "nonvacuous_witness": "PalindromeGame.even_companion_winning_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean even_companion_winning matches the informal claim ledger C27. Given k≥1 and the band at k−1, every length 2k win has |d(j)|≤2 throughout j≤k and cannot meet both signed thresholds of C26. The negation covers their conjunction. Sanity.lean uses k=1, the C29 band at 0, and 01 with the required length and isWinning_of_length_two.",
-      "nonvacuous_witness": "PalindromeGame.even_companion_winning_nonvacuous"
+      "justification": "Under k≥1 and the band at k−1, winning at length 2k gives both the bound |D|≤2 everywhere through k and the negation of joint attainment of ≥2 and ≤−2. Either extreme alone is allowed."
     },
     {
       "claim_id": "C28",
-      "informal_statement": "For every `1 ≤ k ≤ 8` (every even length `2k ≤ 16`), every binary word `w` of length `2k` such that either `|profileDiff w j| ≥ 3` for some `j ≤ k`, or both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for some `j1, j2 ≤ k`, is unconditionally losing.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.even_companion_unconditional_le_16",
+      "informal_statement": "For every `1 ≤ k ≤ 8` (every even length `2k ≤ 16`), every binary word `w` of length `2k` such that either `|profileDiff w j| ≥ 3` for some `j ≤ k`, or both `profileDiff w j1 ≥ 2` and `profileDiff w j2 ≤ -2` for some `j1, j2 ≤ k`, is unconditionally losing.",
       "lean_statement_sha256": "f63069b250ac282c04bcdeb395980050c2508655178ef70cea486009f2b10cde",
+      "nonvacuous_witness": "PalindromeGame.even_companion_unconditional_le_16_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean even_companion_unconditional_le_16 matches the informal claim ledger C28. For 1≤k≤8 every length 2k word meeting either C26 trigger loses. The local band premise is absent and length 16 is included. Sanity.lean supplies both bounds at k=3 and 000111 of length 2k with j=3 for the first trigger.",
-      "nonvacuous_witness": "PalindromeGame.even_companion_unconditional_le_16_nonvacuous"
+      "justification": "The same alternative profile tests imply loss at 1≤k≤8 without a band premise. The explicit lower bound starts at length 2, where neither alternative can occur. Length 16 is included."
     },
     {
       "claim_id": "C29",
-      "informal_statement": "For every natural number `k ≤ 7`, `PalindromeProfileConjectureAt k` holds (covering all odd binary lengths `1, 3, 5, 7, 9, 11, 13, 15`).",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.conjecture_exhaustive_le_15",
+      "informal_statement": "For every natural number `k ≤ 7`, `PalindromeProfileConjectureAt k` holds (covering all odd binary lengths `1, 3, 5, 7, 9, 11, 13, 15`).",
       "lean_statement_sha256": "2fd944eddc569a4f3321bfc608071fae02eb7352b4d2406ae7f16f3a0b7f971d",
+      "nonvacuous_witness": "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean conjecture_exhaustive_le_15 matches the informal claim ledger C29. Every natural k≤7 satisfies the entire local band proposition. Unfolding includes all losing words and j≤k at each odd length through 15. Sanity.lean supplies k=3, w0010001, w0010001_losing and j=0 with both bounds and the length equality, reaching inside the local band.",
-      "nonvacuous_witness": "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous"
+      "justification": "Unfolding the local band gives every losing word at odd lengths 1 through 15 and every j from 0 to k. The singleton case is vacuous. There is no assertion at k=8."
     },
     {
       "claim_id": "C30",
-      "informal_statement": "Exact losing counts `losingCount 1` through `losingCount 15` equal `0, 0, 0, 2, 0, 22, 4, 122, 24, 606, 84, 2854, 256, 12810, 708`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.losingCount_table_le_15",
+      "informal_statement": "Exact losing counts `losingCount 1` through `losingCount 15` equal `0, 0, 0, 2, 0, 22, 4, 122, 24, 606, 84, 2854, 256, 12810, 708`.",
       "lean_statement_sha256": "66c640b7bfe2e26477c0b650d24d7449259c57c211f023659937884da76b0ba8",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean losingCount_table_le_15 matches the informal claim ledger C30. P at lengths 1 through 15 is respectively (0,0,0,2,0,22,4,122,24,606,84,2854,256,12810,708). Each equality occupies the stated length."
+      "justification": "All 15 equalities are simultaneous, indexed from length 1 through 15. The rendered and replayed counts in order agree, including zeros at 1, 2, 3, 5 and the final 708."
     },
     {
       "claim_id": "C31",
-      "informal_statement": "For every binary word `w` of length `4`, `IsLosing w` holds if and only if `w = w0011` or `w = w1100`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.length4_losing_iff",
+      "informal_statement": "For every binary word `w` of length `4`, `IsLosing w` holds if and only if `w = w0011` or `w = w1100`.",
       "lean_statement_sha256": "8843c913253cff79109fb1da5044b0b36e3f199a58e8ce909369eb645da722b5",
+      "nonvacuous_witness": "PalindromeGame.length4_losing_iff_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean length4_losing_iff matches the informal claim ledger C31. Among length-four words, loss is equivalent to equality with 0011 or 1100. There are no other allowed alternatives. Sanity.lean uses the length equality of w0011, which is the only premise.",
-      "nonvacuous_witness": "PalindromeGame.length4_losing_iff_nonvacuous"
+      "justification": "Exactly length four is required. The losing iff lists both 0011 and 1100. The independent classification over all 16 words found just these two."
     },
     {
       "claim_id": "C32",
-      "informal_statement": "For every index `i < 7`, there exists an index `j < 6` such that `(w0010001.eraseIdx i).eraseIdx j` is a palindrome.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010001_explicit_replies",
+      "informal_statement": "For every index `i < 7`, there exists an index `j < 6` such that `(w0010001.eraseIdx i).eraseIdx j` is a palindrome.",
       "lean_statement_sha256": "e0e1b89804bdd6de0e004073fbed517b49acd0106bfe4b7eff0d0d96d501c594",
+      "nonvacuous_witness": "PalindromeGame.w0010001_explicit_replies_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010001_explicit_replies matches the informal claim ledger C32. For each i<7 erased from 0010001 there exists a reply j<6 erasing to a palindrome. The reply can depend on i and indexes the shorter word. Sanity.lean uses i=0 below seven. The reply existential belongs to the conclusion.",
-      "nonvacuous_witness": "PalindromeGame.w0010001_explicit_replies_nonvacuous"
+      "justification": "Every i in 0..6 has a reply j in 0..5 on the shortened word. In order one valid list of j values is 0,0,5,5,5,5,2. The existential depends on i."
     },
     {
       "claim_id": "C33",
-      "informal_statement": "`IsWinning w0000011` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0000011_winning",
+      "informal_statement": "`IsWinning w0000011` holds.",
       "lean_statement_sha256": "b62e6f855598f76b3c4fc38d8f1b440c294362d87f5bed320ca2d697efda3b9f",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0000011_winning matches the informal claim ledger C33. 0000011 is winning. This clause does not specify how soon the game ends."
+      "justification": "Unconditional winning of the exact seven-bit word 0000011 is asserted. A legal deletion to the losing 000011 suffices."
     },
     {
       "claim_id": "C34",
-      "informal_statement": "For every word `u`, if `DeletesTo w0000011 u`, then `u` is not a palindrome.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0000011_no_immediate_palindrome",
+      "informal_statement": "For every word `u`, if `DeletesTo w0000011 u`, then `u` is not a palindrome.",
       "lean_statement_sha256": "444e4a93d19e26e2a1387c9a14b2d2f28f1b0140345d3951a3a8e12dbc12e682",
+      "nonvacuous_witness": "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0000011_no_immediate_palindrome matches the informal claim ledger C34. Every one-letter successor of 0000011 is non-palindromic. DeletesTo quantifies over all in-range deletions through the resulting word. Sanity.lean uses w000011 and the DeletesTo proof from w0000011_middle_move_losing.1.",
-      "nonvacuous_witness": "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous"
+      "justification": "The universal conclusion excludes a palindrome for every legal one-step result. The only results are 000011 and 000001, both non-palindromic."
     },
     {
       "claim_id": "C35",
-      "informal_statement": "`DeletesTo w0000011 w000011`, `w0000011.eraseIdx 3 = w000011`, and `IsLosing w000011`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0000011_middle_move_losing",
+      "informal_statement": "`DeletesTo w0000011 w000011`, `w0000011.eraseIdx 3 = w000011`, and `IsLosing w000011`.",
       "lean_statement_sha256": "54b8fdc98c89becf2790ad758a9f5b8e6065ebd2d465db4f6fc892396418ce7e",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0000011_middle_move_losing matches the informal claim ledger C35. 0000011 deletes to 000011, index 3 gives that word, and it loses. All three assertions are conjoined."
+      "justification": "All three conjuncts appear. Legal reachability, the zero-based deletion at 3, and loss of 000011 are each asserted. No uniqueness is implied."
     },
     {
       "claim_id": "C36",
-      "informal_statement": "For every `i < 4`, `(w000011.eraseIdx i).eraseIdx 0 = w0011`; `IsLosing w0011` holds; and for every `4 ≤ i < 6`, `(w000011.eraseIdx i).eraseIdx 4` is a palindrome.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w000011_reply_tree",
+      "informal_statement": "For every `i < 4`, `(w000011.eraseIdx i).eraseIdx 0 = w0011`; `IsLosing w0011` holds; and for every `4 ≤ i < 6`, `(w000011.eraseIdx i).eraseIdx 4` is a palindrome.",
       "lean_statement_sha256": "e4091418f54d977de054da1bb4bd744f58601db40647c01d28709786a8fd8be1",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w000011_reply_tree matches the informal claim ledger C36. From 000011 each i<4 followed by index 0 gives 0011, which loses. Each 4≤i<6 followed by index 4 gives a palindrome. The two ranges cover the first deletions."
+      "justification": "The two first-index ranges partition 0..5. From 00011 the response at 0 yields 0011, explicitly losing. From 00001 the response at 4 yields 0000, a palindrome. Both response indices are legal."
     },
     {
       "claim_id": "C37",
-      "informal_statement": "`IsWinning w001100011` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w001100011_winning",
+      "informal_statement": "`IsWinning w001100011` holds.",
       "lean_statement_sha256": "47cb45118177b9b75fc26366e9a1936e64a3044db8f70be15a36e3022aae5933",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w001100011_winning matches the informal claim ledger C37. 001100011 wins. This names the nine-bit source."
+      "justification": "Winning is asserted for 001100011 itself without a profile premise. Deleting the middle zero leaves the losing eight-bit word."
     },
     {
       "claim_id": "C38",
-      "informal_statement": "`IsLosing w00110011` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w00110011_losing",
+      "informal_statement": "`IsLosing w00110011` holds.",
       "lean_statement_sha256": "47141a567a39e1c7bb80577e3a013d6f6f809e2b992762ac8ddada6be2b7dd45",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w00110011_losing matches the informal claim ledger C38. 00110011 loses. This names the shorter successor."
+      "justification": "The closed proposition asserts loss of 00110011, ruling out both a palindrome and a winning position."
     },
     {
       "claim_id": "C39",
-      "informal_statement": "`w001100011.eraseIdx 4 = w00110011`, `w001100011.eraseIdx 5 = w00110011`, `w001100011.eraseIdx 6 = w00110011`, and for every word `u` with `DeletesTo w001100011 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w00110011`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w001100011_unique_winning_move",
+      "informal_statement": "`w001100011.eraseIdx 4 = w00110011`, `w001100011.eraseIdx 5 = w00110011`, `w001100011.eraseIdx 6 = w00110011`, and for every word `u` with `DeletesTo w001100011 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w00110011`.",
       "lean_statement_sha256": "09f459248f87e3d286326deeeba889955ae32302b0b4707e9243a28149f1e58a",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w001100011_unique_winning_move matches the informal claim ledger C39. Deleting 4, 5 or 6 from 001100011 gives 00110011. Among all deletions the result is palindromic or losing iff it equals that word. Uniqueness concerns the successor."
+      "justification": "All three equalities at 4, 5 and 6 are present. For each legal successor the entire disjunction of palindrome or loss is equivalent to equality with 00110011. The result is unique even with three indices."
     },
     {
       "claim_id": "C40",
-      "informal_statement": "`IsLosing w0010100100001` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010100100001_losing",
+      "informal_statement": "`IsLosing w0010100100001` holds.",
       "lean_statement_sha256": "32f5b0fd85edcb7933ed3d46536ba9b514e483a029a8f92ad63ae586aad0bd8e",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010100100001_losing matches the informal claim ledger C40. 0010100100001 loses. The literal is the first thirteen-bit example."
+      "justification": "Loss is asserted unconditionally for the exact thirteen-bit literal 0010100100001, without an extra hypothesis on its profile."
     },
     {
       "claim_id": "C41",
-      "informal_statement": "`mirrorMismatches w0010100100001 = 4`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010100100001_mismatches",
+      "informal_statement": "`mirrorMismatches w0010100100001 = 4`.",
       "lean_statement_sha256": "e5b7577b9f065708778bb7be94c349bb2ab3a841aa311bc6583eb0699adc561c",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010100100001_mismatches matches the informal claim ledger C41. 0010100100001 has exactly four mismatched mirror pairs. The count uses one index per pair."
+      "justification": "Exactly four pairs differ. Their zero-based left indices are 0, 2, 4, 5 among 0..5, excluding the middle index 6."
     },
     {
       "claim_id": "C42",
-      "informal_statement": "`IsWinning w0010010000011` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010010000011_winning",
+      "informal_statement": "`IsWinning w0010010000011` holds.",
       "lean_statement_sha256": "a10b4857501c6f5fd21def501b59247144f7f5c6b7a630c371fdb364074ec99c",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010010000011_winning matches the informal claim ledger C42. 0010010000011 wins. This is the other thirteen-bit example."
+      "justification": "The fixed thirteen-bit 0010010000011 is winning. The type requires no nonzero half weight, and deleting index 3 reaches a losing word."
     },
     {
       "claim_id": "C43",
-      "informal_statement": "`IsLosing w001010000011` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w001010000011_losing",
+      "informal_statement": "`IsLosing w001010000011` holds.",
       "lean_statement_sha256": "eae6f8611d9ae03417d0f5d4c04c301425c1fdc55c87f336d0e6874366046476",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w001010000011_losing matches the informal claim ledger C43. 001010000011 loses. The proposition concerns the twelve-bit destination."
+      "justification": "IsLosing applies to precisely the twelve-bit target 001010000011 without any condition."
     },
     {
       "claim_id": "C44",
-      "informal_statement": "`w0010010000011.eraseIdx 3 = w001010000011`, `w0010010000011.eraseIdx 4 = w001010000011`, and for every word `u` with `DeletesTo w0010010000011 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w001010000011`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010010000011_unique_winning_move",
+      "informal_statement": "`w0010010000011.eraseIdx 3 = w001010000011`, `w0010010000011.eraseIdx 4 = w001010000011`, and for every word `u` with `DeletesTo w0010010000011 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w001010000011`.",
       "lean_statement_sha256": "bfeb64f38e142005dfa350114a0598aade393e19aa4d19ece927421d3f4683df",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010010000011_unique_winning_move matches the informal claim ledger C44. Deleting 3 or 4 from 0010010000011 gives 001010000011. A deletion has a palindromic or losing result iff it reaches that target, with no uniqueness of index."
+      "justification": "Both indices 3 and 4 yield 001010000011. The iff ranges over all legal successor words and tests the full palindrome-or-loss disjunction. It asserts uniqueness of the result."
     },
     {
       "claim_id": "C45",
-      "informal_statement": "`IsWinning w000100100000101` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w000100100000101_winning",
+      "informal_statement": "`IsWinning w000100100000101` holds.",
       "lean_statement_sha256": "172dcf88141987cd680ccc4c2e74b98d92315820b21e6fcf78e0128c0e04ce0f",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w000100100000101_winning matches the informal claim ledger C45. 000100100000101 wins. The subject is the fifteen-bit source."
+      "justification": "The unconditional winning proposition uses 000100100000101 of length 15. Deleting index 4 reaches a losing word."
     },
     {
       "claim_id": "C46",
-      "informal_statement": "`IsLosing w00010100000101` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w00010100000101_losing",
+      "informal_statement": "`IsLosing w00010100000101` holds.",
       "lean_statement_sha256": "e47e15adf8e7dc1e4219c63bcbb4105ffb17f5b5501e25aaa8084c9746702e84",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w00010100000101_losing matches the informal claim ledger C46. 00010100000101 loses. The subject is the fourteen-bit destination."
+      "justification": "IsLosing applies to precisely the fourteen-bit 00010100000101. No assumption about the parent word appears."
     },
     {
       "claim_id": "C47",
-      "informal_statement": "`w000100100000101.eraseIdx 4 = w00010100000101`, `w000100100000101.eraseIdx 5 = w00010100000101`, and for every word `u` with `DeletesTo w000100100000101 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w00010100000101`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w000100100000101_unique_winning_move",
+      "informal_statement": "`w000100100000101.eraseIdx 4 = w00010100000101`, `w000100100000101.eraseIdx 5 = w00010100000101`, and for every word `u` with `DeletesTo w000100100000101 u`, `IsPalindrome u ∨ IsLosing u` holds if and only if `u = w00010100000101`.",
       "lean_statement_sha256": "aff7a211433f583a376477093780b45758da18eb8a4ebd975559529d8ef39b7a",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w000100100000101_unique_winning_move matches the informal claim ledger C47. Deleting 4 or 5 from 000100100000101 gives 00010100000101. Over all successors, being a palindrome or a loss is equivalent to being that target."
+      "justification": "Both indices 4 and 5 yield 00010100000101. Every legal successor satisfies the palindrome-or-loss test iff equal to that word. The distinct indices witness one winning result."
     },
     {
       "claim_id": "C48",
-      "informal_statement": "Exact differing-end losing counts at odd lengths `7, 9, 11, 13, 15`: `endDiffLosingCount 7 = 4`, `endDiffLosingCount 9 = 16`, `endDiffLosingCount 11 = 36`, `endDiffLosingCount 13 = 88`, and `endDiffLosingCount 15 = 196`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.endDiffLosingCount_table_odd_le_15",
+      "informal_statement": "Exact differing-end losing counts at odd lengths `7, 9, 11, 13, 15`: `endDiffLosingCount 7 = 4`, `endDiffLosingCount 9 = 16`, `endDiffLosingCount 11 = 36`, `endDiffLosingCount 13 = 88`, and `endDiffLosingCount 15 = 196`.",
       "lean_statement_sha256": "0a79ca64fd4685a490bcb6d7306c2507bdc1f08f19d53f147f7d7e2465e2c663",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean endDiffLosingCount_table_odd_le_15 matches the informal claim ledger C48. Q at lengths 7,9,11,13,15 is respectively (4,16,36,88,196). The conjunction starts at seven and counts only losses with differing ends."
+      "justification": "The five differing-end counts are simultaneous equalities at exactly 7, 9, 11, 13, 15. Their values 4, 16, 36, 88, 196 also follow by subtracting twice the preceding odd count in C30."
     },
     {
       "claim_id": "C49",
-      "informal_statement": "`IsLosing w0010001` holds.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010001_losing",
+      "informal_statement": "`IsLosing w0010001` holds.",
       "lean_statement_sha256": "8e29c521da329a4bbef68567480c5e61286c2b17a7c9ea2275645ddf15acae0a",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010001_losing matches the informal claim ledger C49. 0010001 loses. This is a direct status assertion in addition to the reply property."
+      "justification": "The unconditional IsLosing assertion uses the core 0010001. It is one of the four losses in the independent length-seven classification."
     },
     {
       "claim_id": "C50",
-      "informal_statement": "`profileDiff w0010001` at `j = 0, 1, 2, 3` equals `0, -1, -1, 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010001_profile",
+      "informal_statement": "`profileDiff w0010001` at `j = 0, 1, 2, 3` equals `0, -1, -1, 0`.",
       "lean_statement_sha256": "5af6a598ff699a232e77184499870fca3d6e59c1b60e7f7d37cdc7cba5f5336f",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010001_profile matches the informal claim ledger C50. For 0010001 the signed profile at j=0 through 3 is (0,−1,−1,0). The conjunction includes both endpoints."
+      "justification": "All four signed values for 0010001 at j=0..3 are 0, −1, −1, 0. The tuple includes the origin and half-length endpoint."
     },
     {
       "claim_id": "C51",
-      "informal_statement": "`mirrorMismatches w0010001 = 2`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010001_mismatches",
+      "informal_statement": "`mirrorMismatches w0010001 = 2`.",
       "lean_statement_sha256": "fdc5b1193b9e5b5643e8c2c5152d65257aac77282ab323f7705f62b9d87c5fb2",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010001_mismatches matches the informal claim ledger C51. 0010001 has exactly two mismatched pairs. This specifies more than parity."
+      "justification": "Left indices 0 and 2 differ from their reflections for 0010001, with index 1 matching. The asserted cardinality is exactly 2."
     },
     {
       "claim_id": "C52",
-      "informal_statement": "`profileDiff w0000011` at `j = 0, 1, 2, 3` equals `0, -1, -2, -2`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0000011_profile",
+      "informal_statement": "`profileDiff w0000011` at `j = 0, 1, 2, 3` equals `0, -1, -2, -2`.",
       "lean_statement_sha256": "e51964dd6f3d6eeaf095441a9e7a1e61b1eea1f1b08732a7172dbac942f015b2",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0000011_profile matches the informal claim ledger C52. For 0000011 the signed profile at j=0 through 3 is (0,−1,−2,−2), including both negative twos."
+      "justification": "All four signed values for 0000011 at j=0..3 are 0, −1, −2, −2. The last two are negative integer differences."
     },
     {
       "claim_id": "C53",
-      "informal_statement": "For every 0-based index `i < 5`, deleting index `i` from `w0000011` yields `w000011` (`w0000011.eraseIdx i = w000011`).",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0000011_positions_one_to_five",
+      "informal_statement": "For every 0-based index `i < 5`, deleting index `i` from `w0000011` yields `w000011` (`w0000011.eraseIdx i = w000011`).",
       "lean_statement_sha256": "0fd78196f246a0bbd5cbbfc0224282079883c5754fad7650c56a6cd2d0aebd14",
+      "nonvacuous_witness": "PalindromeGame.w0000011_positions_one_to_five_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0000011_positions_one_to_five matches the informal claim ledger C53. Every natural i<5 erased from 0000011 yields 000011. These are paper positions one through five. Sanity.lean uses i=0 below five. The output equality is the conclusion.",
-      "nonvacuous_witness": "PalindromeGame.w0000011_positions_one_to_five_nonvacuous"
+      "justification": "The bound i<5 on natural indices gives 0..4, the five leading zeros. All five deletions yield 000011. Indices 5 and 6 are excluded."
     },
     {
       "claim_id": "C54",
-      "informal_statement": "`profileDiff w001100011` at `j = 0, 1, 2, 3, 4` equals `0, -1, -2, -1, 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w001100011_profile",
+      "informal_statement": "`profileDiff w001100011` at `j = 0, 1, 2, 3, 4` equals `0, -1, -2, -1, 0`.",
       "lean_statement_sha256": "b6619d589b8a8e16c5a7e2a497083330f45fcdf0e8a465985d6aad799ec91846",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w001100011_profile matches the informal claim ledger C54. For 001100011 the signed profile at j=0 through 4 is (0,−1,−2,−1,0). All five coordinates are specified."
+      "justification": "For 001100011 the five equalities give 0, −1, −2, −1, 0 in order at j=0..4. Both endpoints are included."
     },
     {
       "claim_id": "C55",
-      "informal_statement": "`profileDiff w0010100100001` at `j = 0, 1, 2, 3, 4, 5, 6` equals `0, -1, -1, 0, 0, 1, 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010100100001_profile",
+      "informal_statement": "`profileDiff w0010100100001` at `j = 0, 1, 2, 3, 4, 5, 6` equals `0, -1, -1, 0, 0, 1, 0`.",
       "lean_statement_sha256": "d7baf9320807e7b0e4b51f5f72def04672a622e48ed9fa85f79719d053bad747",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010100100001_profile matches the informal claim ledger C55. For 0010100100001 the signed profile at j=0 through 6 is (0,−1,−1,0,0,1,0), including positive one at j=5."
+      "justification": "For 0010100100001 the seven equalities give 0, −1, −1, 0, 0, 1, 0 at j=0..6, including positive 1 at j=5."
     },
     {
       "claim_id": "C56",
-      "informal_statement": "`profileDiff w0010010000011` at `j = 0, 1, 2, 3, 4, 5, 6` equals `0, -1, -2, -1, -1, -1, 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w0010010000011_profile",
+      "informal_statement": "`profileDiff w0010010000011` at `j = 0, 1, 2, 3, 4, 5, 6` equals `0, -1, -2, -1, -1, -1, 0`.",
       "lean_statement_sha256": "38b981668b7e065105d6442d9acebb3150fd7d6c7e8a104c7ba2f6963e126746",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w0010010000011_profile matches the informal claim ledger C56. For 0010010000011 the signed profile at j=0 through 6 is (0,−1,−2,−1,−1,−1,0). The dip is at j=2."
+      "justification": "For 0010010000011 the seven equalities give 0, −1, −2, −1, −1, −1, 0 at j=0..6. The excursion to −2 occurs at j=2."
     },
     {
       "claim_id": "C57",
-      "informal_statement": "`profileDiff w000100100000101` at `j = 0, 1, 2, 3, 4, 5, 6, 7` equals `0, -1, -1, -2, -1, -1, -1, 0`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.w000100100000101_profile",
+      "informal_statement": "`profileDiff w000100100000101` at `j = 0, 1, 2, 3, 4, 5, 6, 7` equals `0, -1, -1, -2, -1, -1, -1, 0`.",
       "lean_statement_sha256": "80d80ae2b756367e867877984ebdc5373c99342e7cb70e3ea9669a63edaa995b",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean w000100100000101_profile matches the informal claim ledger C57. For 000100100000101 the signed profile at j=0 through 7 is (0,−1,−1,−2,−1,−1,−1,0). The dip is at j=3."
+      "justification": "For 000100100000101 the eight equalities give 0, −1, −1, −2, −1, −1, −1, 0 at j=0..7. The excursion to −2 occurs at j=3."
     },
     {
       "claim_id": "C58",
-      "informal_statement": "Six-part conjunction collecting Theorem 1: (1) odd length `2k + 1` with `profileDiff w k ≠ 0` is winning; (2) even length `2k` with `2 ≤ |profileDiff w k|` is losing; (3) odd losing words satisfy `profileDiff w k = 0` and `Even (mirrorMismatches w)`; (4) exact binomial bounds `losingCount (2k + 1) + 2^(k + 1) ≤ 2 * C(2k, k)` and `winningCount (2k) ≤ 3 * C(2k, k)`; (5) explicit real density bounds `losingCount (2k + 1) / 2^(2k + 1) ≤ 1 / √(2k + 1)` and `winningCount (2k) / 2^(2k) ≤ 3 / √(2k + 1)`; and (6) both shares tend to `0` as `k → ∞`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.paper_thm1_halfWeight",
+      "informal_statement": "Six-part conjunction collecting Theorem 1: (1) odd length `2k + 1` with `profileDiff w k ≠ 0` is winning; (2) even length `2k` with `2 ≤ |profileDiff w k|` is losing; (3) odd losing words satisfy `profileDiff w k = 0` and `Even (mirrorMismatches w)`; (4) exact binomial bounds `losingCount (2k + 1) + 2^(k + 1) ≤ 2 * C(2k, k)` and `winningCount (2k) ≤ 3 * C(2k, k)`; (5) explicit real density bounds `losingCount (2k + 1) / 2^(2k + 1) ≤ 1 / √(2k + 1)` and `winningCount (2k) / 2^(2k) ≤ 3 / √(2k + 1)`; and (6) both shares tend to `0` as `k → ∞`.",
       "lean_statement_sha256": "8de46d15d6d166563c0003035eff393c4cef24ba8f460c1ad29f2cd2b71f2ba2",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean paper_thm1_halfWeight matches the informal claim ledger C58. Six groups give C2, C3, both C4 and C5 for each odd loss, both C6 and C7 for every k, both C8 and C9 for every k, and the two limits C10 and C11. All guards are local to the claimed implications."
+      "justification": "The rendering numbers the two limits separately as 6 and 7. Their conjunction is exactly ledger part 6, with the same two real sequences and separate natural atTop limits. Parts 1–5 preserve all lengths, thresholds, balance and parity, both binomial bounds and both share bounds of C2–C9, including k=0."
     },
     {
       "claim_id": "C59",
-      "informal_statement": "Six-part conjunction collecting Theorem 2: (1) single-letter wrapping `[a] ++ v ++ [a]` preserves `IsPalindrome`, `IsWinning`, and `IsLosing`; (2) shell wrapping `X ++ v ++ X.reverse` preserves `IsPalindrome`, `IsWinning`, and `IsLosing`; (3) exact recurrence `losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L` for `L ≥ 2`; (4) odd telescoping expansion `losingCount (2k + 1) = ∑_{j=0}^{k} 2^(k - j) * endDiffLosingCount (2j + 1)`; (5) equivalence of `PalindromeProfileConjecture` with its restriction to differing-end words (`w.head? ≠ w.getLast?`); and (6) minimal-counterexample reduction: any losing word `w` of odd length `2k + 1` with `∃ j ≤ k, 2 ≤ |profileDiff w j|` at minimal `k` (where `PalindromeProfileConjectureAt m` holds for all `m < k`) satisfies `w.head? ≠ w.getLast?`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.paper_thm2_strip",
+      "informal_statement": "Six-part conjunction collecting Theorem 2: (1) single-letter wrapping `[a] ++ v ++ [a]` preserves `IsPalindrome`, `IsWinning`, and `IsLosing`; (2) shell wrapping `X ++ v ++ X.reverse` preserves `IsPalindrome`, `IsWinning`, and `IsLosing`; (3) exact recurrence `losingCount L = 2 * losingCount (L - 2) + endDiffLosingCount L` for `L ≥ 2`; (4) odd telescoping expansion `losingCount (2k + 1) = ∑_{j=0}^{k} 2^(k - j) * endDiffLosingCount (2j + 1)`; (5) equivalence of `PalindromeProfileConjecture` with its restriction to differing-end words (`w.head? ≠ w.getLast?`); and (6) minimal-counterexample reduction: any losing word `w` of odd length `2k + 1` with `∃ j ≤ k, 2 ≤ |profileDiff w j|` at minimal `k` (where `PalindromeProfileConjectureAt m` holds for all `m < k`) satisfies `w.head? ≠ w.getLast?`.",
       "lean_statement_sha256": "acf99d4a68580da6486e3840e7fe919258667d55b082abe58c092a6ae22a9704",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean paper_thm2_strip matches the informal claim ledger C59. Six groups give the three wrap and three shell equivalences of C13–18, C19, C20, C21 and the following reduction. Any length 2k+1 loss with some j≤k and |d(j)|≥2, assuming the band for every m<k, has unequal ends. This requires no existence claim per the final note in the informal claim ledger. C12 is separate."
+      "justification": "All six groups agree. Each wrapping operation preserves three iff statements. The recurrence starts at 2 and the sum spans 0..k. The global reduction is an iff. The last implication retains odd length, loss, a violation ≥2 at some j≤k, and the band at every m<k. It asserts unequal ends under those premises and makes no existence claim."
     },
     {
       "claim_id": "C60",
-      "informal_statement": "Four-part conjunction collecting Theorem 3: (1) exact length-7 losing classification `IsLosing w ↔ w ∈ {w0010001, w1000100, w1101110, w0111011}`; (2) `losingCount 7 = 4`; (3) shell lifting `IsLosing (X ++ c ++ X.reverse)` for every binary word `X` and `c ∈ {w0010001, w1000100, w1101110, w0111011}`; and (4) exponential lower bound `2^(k - 1) ≤ losingCount (2k + 1)` for all `k ≥ 3`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.paper_thm3_shell",
+      "informal_statement": "Four-part conjunction collecting Theorem 3: (1) exact length-7 losing classification `IsLosing w ↔ w ∈ {w0010001, w1000100, w1101110, w0111011}`; (2) `losingCount 7 = 4`; (3) shell lifting `IsLosing (X ++ c ++ X.reverse)` for every binary word `X` and `c ∈ {w0010001, w1000100, w1101110, w0111011}`; and (4) exponential lower bound `2^(k - 1) ≤ losingCount (2k + 1)` for all `k ≥ 3`.",
       "lean_statement_sha256": "17af1d44a3223448534d8fcbdb171223c46cab19bc7523206f164f4566f140c1",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean paper_thm3_shell matches the informal claim ledger C60. Four groups give the C22 equivalence on length seven, the C23 count, the C24 lift for every shell and exactly those cores, and the C25 lower bound with k≥3."
+      "justification": "The four conjuncts reproduce C22–C25. Length 7 scopes the classification, the count is 4, every shell around each listed core loses, and the lower bound starts at k=3."
     },
     {
       "claim_id": "C61",
-      "informal_statement": "Three-part conjunction collecting Proposition 4: (1) conditional even-length losing form under `1 ≤ k` and `PalindromeProfileConjectureAt (k - 1)`; (2) conditional even-length winning form under `1 ≤ k` and `PalindromeProfileConjectureAt (k - 1)`; and (3) unconditional even-length losing form for every `1 ≤ k ≤ 8` (`2k ≤ 16`).",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.paper_prop4_evenCompanion",
+      "informal_statement": "Three-part conjunction collecting Proposition 4: (1) conditional even-length losing form under `1 ≤ k` and `PalindromeProfileConjectureAt (k - 1)`; (2) conditional even-length winning form under `1 ≤ k` and `PalindromeProfileConjectureAt (k - 1)`; and (3) unconditional even-length losing form for every `1 ≤ k ≤ 8` (`2k ≤ 16`).",
       "lean_statement_sha256": "124102bf9e9de6914392d5853ec1fd66dcb7096d4a9bb361a4280ee762df4f96",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean paper_prop4_evenCompanion matches the informal claim ledger C61. Three groups retain C26 and C27 with their local band premise at k−1 and both signed thresholds, then C28 without that premise for 1≤k≤8. The unconditional part asserts the losing test only."
+      "justification": "The three forms refer to C26–C28. Both conditional forms retain k≥1 and the band at k−1. The third uses only 1≤k≤8 and the length and profile tests. The magnitude and two signed thresholds, quantifiers through k and negated joint attainment all agree."
     },
     {
       "claim_id": "C62",
-      "informal_statement": "Ten-part conjunction collecting Proposition 5: (1) `∀ k ≤ 7, PalindromeProfileConjectureAt k`; (2) exact losing counts `losingCount 1` through `losingCount 15`; (3) exact odd differing-end counts `endDiffLosingCount 7, 9, 11, 13, 15 = 4, 16, 36, 88, 196`; (4) exact length-4 losing set `{w0011, w1100}`; and (5)--(10) the full worked-position properties (win/loss status, full profiles, mismatch counts, deletion maps, reply trees, and unique winning moves) for all six worked positions `w0010001`, `w0000011`/`w000011`, `w001100011`/`w00110011`, `w0010100100001`, `w0010010000011`/`w001010000011`, and `w000100100000101`/`w00010100000101`.",
+      "is_main": true,
       "lean_theorem": "PalindromeGame.paper_prop5_censusAndExamples",
+      "informal_statement": "Ten-part conjunction collecting Proposition 5: (1) `∀ k ≤ 7, PalindromeProfileConjectureAt k`; (2) exact losing counts `losingCount 1` through `losingCount 15`; (3) exact odd differing-end counts `endDiffLosingCount 7, 9, 11, 13, 15 = 4, 16, 36, 88, 196`; (4) exact length-4 losing set `{w0011, w1100}`; and (5)--(10) the full worked-position properties (win/loss status, full profiles, mismatch counts, deletion maps, reply trees, and unique winning moves) for all six worked positions `w0010001`, `w0000011`/`w000011`, `w001100011`/`w00110011`, `w0010100100001`, `w0010010000011`/`w001010000011`, and `w000100100000101`/`w00010100000101`.",
       "lean_statement_sha256": "f5870e1e3fc5cff3ea4fb0c260d138227916abfaa4eb24f7f5eb21704f6b3d6b",
+      "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Challenge.lean paper_prop5_censusAndExamples matches the informal claim ledger C62. Ten groups give C29, C30, C48, C31 and the six example groups (C49–51 and C32), (C33–36 and C52–53), (C37–39 and C54), (C40–41 and C55), (C42–44 and C56), (C45–47 and C57). The C53 map includes index 3 and supplies DeletesTo in C35 by its definition. Profiles cover the ledger coordinates through half-length. Only the two listed mismatch counts and three unique successor statements are intended."
+      "justification": "The ten groups collect C29–C57 by position. The first four give the band through k=7, all 15 losing and five differing-end counts, and both length-four losses. The six examples include all 35 specified profile values from j=0 through each midpoint, two specified mismatch counts, the replies and three unique-result iff clauses. In group 6, i=3 satisfies i<5 and i<7, giving both the middle equality and DeletesTo of C35. The property list is collective, as specified by those individual clauses. No claim of a unique deletion index or of a winning move from a losing word is made."
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.losingShare_odd_le",
-      "justification": "Challenge.lean losingShare_odd_le (receipt.json spec_footguns). Both quotients are real. The power of two with exponent 2k+1 is positive, and the root of 2k+1 is positive for natural k."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.losingShare_odd_tendsto_zero",
-      "justification": "Challenge.lean losingShare_odd_tendsto_zero (receipt.json spec_footguns). The sequence divides a real cast of P by a positive real power of two for every k. No exceptional term uses a zero divisor."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.mirrorMismatches",
-      "justification": "Challenge.lean mirrorMismatches (receipt.json spec_footguns). Natural division by the fixed positive two gives floor(L/2). Finset.range excludes its upper endpoint, omitting the center and the second copy of each pair."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.paper_thm1_halfWeight",
-      "justification": "Challenge.lean paper_thm1_halfWeight (receipt.json spec_footguns). Groups five and six divide real counts by positive powers of two for both parities. Group five also divides one and three by the positive root of 2k+1."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.winningShare_even_le",
-      "justification": "Challenge.lean winningShare_even_le (receipt.json spec_footguns). Real division uses a positive power of two even at exponent zero, and the other denominator is the positive square root of 2k+1."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "PalindromeGame.winningShare_even_tendsto_zero",
-      "justification": "Challenge.lean winningShare_even_tendsto_zero (receipt.json spec_footguns). The cast of N is divided in the reals by two to a natural even exponent. This is positive as a divisor including at k=0."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "PalindromeGame.losingShare_odd_le",
-      "justification": "Challenge.lean losingShare_odd_le (receipt.json spec_footguns). The real cast of k is nonnegative. The added one makes the radicand strictly positive, so Real.sqrt has its ordinary positive value."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "PalindromeGame.paper_thm1_halfWeight",
-      "justification": "Challenge.lean paper_thm1_halfWeight (receipt.json spec_footguns). Both roots in the fifth group have real argument 2k+1≥1 even for k=0. Neither invokes the nonpositive branch of Real.sqrt."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "PalindromeGame.winningShare_even_le",
-      "justification": "Challenge.lean winningShare_even_le (receipt.json spec_footguns). Despite the even length, the radicand is 2k+1 with natural k cast to real. It is strictly positive, keeping the root in its intended domain."
-    },
-    {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.even_companion_losing",
-      "justification": "Challenge.lean even_companion_losing (receipt.json spec_footguns). The premise 1≤k makes k−1 a genuine predecessor for the band hypothesis. At the boundary the local proposition concerns length one."
+      "justification": "C26 assumes 1≤k before using the band at k−1. Thus 2(k−1)+1=2k−1, including the singleton case at k=1."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.even_companion_winning",
-      "justification": "Challenge.lean even_companion_winning (receipt.json spec_footguns). The winning form also requires 1≤k before using the band at k−1, so it refers to the preceding odd length."
+      "justification": "C27 also requires k≥1. The predecessor is exact and the winning restriction at length 2 uses the band at 0."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.losingCount_odd_lower_bound",
-      "justification": "Challenge.lean losingCount_odd_lower_bound (receipt.json spec_footguns). The condition 3≤k ensures that the natural exponent k−1 agrees with ordinary subtraction throughout."
+      "justification": "C25 assumes k≥3, so k−1≥2. At the boundary the lower bound is 2²=4 for length 7."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.losingCount_odd_telescope",
-      "justification": "Challenge.lean losingCount_odd_telescope (receipt.json spec_footguns). Membership in range (k+1) forces j≤k. The exponent k−j reaches zero at the last summand and never goes below it."
+      "justification": "In C20, j∈range(k+1) is exactly 0≤j≤k. The exponent k−j never underflows and equals zero at j=k, giving coefficient 1 even at k=0."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.losingCount_recurrence",
-      "justification": "Challenge.lean losingCount_recurrence (receipt.json spec_footguns). The hypothesis 2≤L permits removing both ends, including an empty interior when L=2. No smaller L is asserted."
+      "justification": "C19 requires L≥2. At L=2 the subproblem really has length zero, whose only word is a palindrome. Smaller L are outside the implication."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.losingShare_odd_le",
+      "justification": "C8 casts the count to ℝ and divides by the positive real 2^(2k+1). The other quotient divides 1 by √(2k+1)≥1. Neither quotient floors or divides by zero."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.losingShare_odd_le",
+      "justification": "For a natural k the real radicand 2k+1 is at least 1, so Real.sqrt is the positive root including at k=0. Its negative-input convention is irrelevant."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.losingShare_odd_tendsto_zero",
+      "justification": "C10 uses real division inside Tendsto. Every natural k gives 2^(2k+1)≥2, so every odd losing fraction has a nonzero denominator."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.mirrorMismatches",
+      "justification": "The denominator is the fixed natural 2. Finset.range (n/2) visits floor(n/2) left indices, zero for n=0,1. It skips the unpaired center."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.mirrorMismatches",
-      "justification": "Challenge.lean mirrorMismatches (receipt.json spec_footguns). For any tested i, i<floor(L/2) implies L≥2 and i≤L−1. Both subtractions are exact and both optional indices are present. Shorter words have an empty range."
+      "justification": "For i<floor(n/2), n≥2 and i<n−1−i<n. Neither subtraction truncates and both optional lookups return some. For n<2 the filter inspects no index."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.paper_prop4_evenCompanion",
-      "justification": "Challenge.lean paper_prop4_evenCompanion (receipt.json spec_footguns). Both conditional groups require 1≤k for k−1. The bounded third group contains no predecessor premise."
+      "justification": "C61 parts 1 and 2 each impose 1≤k, so k−1 is the actual predecessor in both premises. Part 3 has the finite bounds 1≤k≤8 and no predecessor premise."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.paper_thm1_halfWeight",
+      "justification": "C58 parts 5 and 6 divide real counts by positive real powers of 2, at least 2 for odd and 1 for even lengths. Both bound denominators are real roots ≥1."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.paper_thm1_halfWeight",
+      "justification": "Both instances of Real.sqrt in C58 use 2(k:ℝ)+1≥1. Neither negative input nor a zero root is possible. The root at k=0 is 1."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.paper_thm2_strip",
-      "justification": "Challenge.lean paper_thm2_strip (receipt.json spec_footguns). Group three guards L−2 by 2≤L. Group four restricts k−j to j in range (k+1), hence j≤k. The boundary terms are intentional."
+      "justification": "C59 part 3 bounds L below by 2, giving L−2≥0 in ordinary arithmetic. Part 4 sums over j<k+1, so j≤k and k−j is exact, with the last coefficient 1."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.paper_thm3_shell",
-      "justification": "Challenge.lean paper_thm3_shell (receipt.json spec_footguns). The fourth group requires k≥3, so its k−1 exponent never underflows."
+      "justification": "C60 part 4 keeps the lower endpoint 3≤k. The exponent k−1 starts at 2 and no case with a truncated predecessor enters the bound."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "PalindromeGame.profileDiff",
-      "justification": "Challenge.lean profileDiff (receipt.json spec_footguns). Only the drop offset L−j truncates. For j≥L the offset is zero and take also returns the entire word, exactly the extension in the informal claim ledger. The weight subtraction takes place in ℤ."
+      "justification": "Only the drop index n−j uses natural subtraction. At j=0 both selected pieces are empty. For j≥n take returns w and drop 0 returns w, so D=0. Both counts are cast to ℤ before subtraction, allowing D(0011,2)=−2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.winningShare_even_le",
+      "justification": "C9 divides the cast winning count by real 2^(2k)>0, equal to 1 at k=0. The upper quotient uses real 3 over √(2k+1)≥1."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "PalindromeGame.winningShare_even_le",
+      "justification": "The root in C9 uses 2k+1 even though the word length is 2k. Its real input is at least 1, including the empty-word case, so it gives a positive denominator."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "PalindromeGame.winningShare_even_tendsto_zero",
+      "justification": "C11 uses real division in the sequence on ℕ. For every k, 2^(2k) is positive, starting at 1. Tendsto refers to the real neighborhood of zero."
     }
   ],
   "domain_model_checks": [
     {
-      "decl": "PalindromeGame.IsPalindrome",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [
-        "The words are binary."
-      ],
-      "stated_in": [
-        "theorem",
-        "project.description",
-        "README.md"
-      ],
-      "restriction_excerpts": [
-        "theorem isPalindrome_wrap (a : Bool) (w : List Bool)",
-        "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
-      ],
-      "fidelity": "exact",
-      "notes": "Challenge.lean IsPalindrome agrees with the informal claim ledger. A word equals its reversal. This includes the empty list and each singleton as in Defs.lean isPalindrome_nil and isPalindrome_singleton."
-    },
-    {
-      "decl": "PalindromeGame.DeletesTo",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [
-        "A deletion removes one letter."
-      ],
-      "stated_in": [
-        "theorem",
-        "project.description",
-        "README.md"
-      ],
-      "restriction_excerpts": [
-        "DeletesTo w0000011 w000011 ∧ w0000011.eraseIdx 3 = w000011",
-        "two players alternately delete one letter",
-        "Single-letter deletion uses 0-based `w.eraseIdx i`"
-      ],
-      "fidelity": "exact",
-      "notes": "Challenge.lean DeletesTo agrees with the informal claim ledger. Some natural index strictly below the source length erases to the target. This relation describes deletion even on a palindrome. IsWinning supplies the guard on play."
-    },
-    {
       "decl": "PalindromeGame.IsWinning",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Winning position",
       "restrictions": [
-        "The words are binary."
+        "Words use the binary alphabet."
       ],
       "stated_in": [
         "theorem",
+        "definition",
         "project.description",
         "README.md"
       ],
       "restriction_excerpts": [
-        "theorem isWinning_wrap (a : Bool) (w : List Bool)",
-        "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
+        "IsWinning w",
+        "List Bool",
+        "binary word",
+        "∃ i : Fin w.length",
+        "delete one",
+        "IsWinning"
       ],
       "fidelity": "exact",
-      "notes": "Challenge.lean IsWinning agrees with the informal claim ledger. On a non-palindrome the player to move wins iff some Fin-indexed deletion leaves a palindrome or a word where the next player cannot win. Recursion decreases length. Defs.lean isWinning_iff separates terminal and losing successors."
+      "notes": "The parent must fail reversal equality. Every legal index is available. The child test accepts a palindrome or failure to win. Each recursive call decreases length by one."
     },
     {
-      "decl": "PalindromeGame.IsLosing",
+      "decl": "PalindromeGame.IsPalindrome",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Palindrome",
       "restrictions": [
-        "The words are binary."
+        "Words use the binary alphabet."
       ],
       "stated_in": [
         "theorem",
+        "definition",
         "project.description",
         "README.md"
       ],
       "restriction_excerpts": [
-        "theorem isLosing_wrap (a : Bool) (w : List Bool)",
-        "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
+        "IsPalindrome w",
+        "List Bool",
+        "binary word",
+        "w = w.reverse",
+        "palindrome",
+        "IsPalindrome"
       ],
       "fidelity": "exact",
-      "notes": "Challenge.lean IsLosing agrees with the informal claim ledger. Both palindrome status and winning must fail. A terminal word belongs to neither outcome count, as in Defs.lean not_isLosing_of_isPalindrome."
+      "notes": "Equality to the reversed list includes [] and singletons. There is no lower length bound or requirement of a move."
     },
     {
       "decl": "PalindromeGame.isWinningBool",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Computable decision procedure",
       "restrictions": [
-        "The words are binary."
+        "Words use the binary alphabet."
       ],
       "stated_in": [
         "theorem",
+        "definition",
         "project.description",
         "README.md"
       ],
       "restriction_excerpts": [
-        "theorem isWinningBool_eq_true_iff (w : List Bool)",
+        "isWinningBool w = true",
+        "List Bool",
+        "binary word",
+        "(List.finRange w.length).any",
         "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
+        "isWinningBool"
       ],
       "fidelity": "exact",
-      "notes": "Challenge.lean isWinningBool agrees with the informal claim ledger. Reject palindromes and test whether any index in finRange leads to a palindrome or recursive false. The list of indices covers all legal erasures and C1 connects the Boolean to the proposition."
-    },
-    {
-      "decl": "PalindromeGame.countOnes",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean countOnes agrees with the informal claim ledger. List.count true counts occurrences with multiplicity, including leading or trailing runs. The result is natural."
+      "notes": "The negated parent test, enumeration of Fin length, inclusive child disjunction and recursive Boolean negation match the proposition. C1 gives reflection for every list."
     },
     {
       "decl": "PalindromeGame.profileDiff",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Mirror-prefix profile",
       "restrictions": [
-        "The words are binary."
+        "Words use the binary alphabet."
       ],
       "stated_in": [
         "theorem",
+        "definition",
         "project.description",
         "README.md"
       ],
       "restriction_excerpts": [
-        "theorem profileDiff_wrap (a : Bool) (w : List Bool) (j : ℕ)",
-        "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
+        "profileDiff w j",
+        "List Bool",
+        "binary word",
+        "w.drop (w.length - j)",
+        "half-weight profile",
+        "profileDiff"
       ],
       "fidelity": "exact",
-      "notes": "Challenge.lean profileDiff agrees with the informal claim ledger. Subtract the suffix weight from the prefix weight in the integers. The suffix starts at natural L−j. Both slices are the whole word for j≥L, giving the zero extension in README.md."
+      "notes": "For every natural j, the integer difference counts prefixes minus suffixes, with overlap allowed. At j=0 and j≥length both counts agree. No half-length cutoff enters the definition."
+    },
+    {
+      "decl": "PalindromeGame.countOnes",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Weight",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "w.count true",
+        "binary word",
+        "countOnes"
+      ],
+      "fidelity": "exact",
+      "notes": "List.count true counts positions with multiplicity. The empty word has weight zero. This helper enters the theorem statements through profileDiff."
+    },
+    {
+      "decl": "PalindromeGame.IsLosing",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Losing position",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "IsLosing w",
+        "List Bool",
+        "binary word",
+        "¬ IsPalindrome w ∧ ¬ IsWinning w",
+        "non-palindrome binary word",
+        "IsLosing"
+      ],
+      "fidelity": "exact",
+      "notes": "Both exclusions are necessary. In particular no palindrome qualifies, even though all palindromes fail the winning predicate."
     },
     {
       "decl": "PalindromeGame.mirrorMismatches",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Mismatched mirror pairs",
       "restrictions": [
-        "The words are binary."
+        "Words use the binary alphabet."
       ],
       "stated_in": [
         "theorem",
+        "definition",
         "project.description",
         "README.md"
       ],
       "restriction_excerpts": [
-        "theorem losing_odd_even_mismatches {w : List Bool} {k : ℕ}",
-        "binary palindrome deletion game",
-        "Binary words `w ∈ {0, 1}^L` are represented as `List Bool`"
+        "mirrorMismatches w",
+        "List Bool",
+        "binary word",
+        "Finset.range (w.length / 2)",
+        "mirrorMismatches"
       ],
       "fidelity": "exact",
-      "notes": "Challenge.lean mirrorMismatches agrees with the informal claim ledger. Count unequal reflected bits for indices strictly below floor(L/2). The two optional lookups are in range, the middle is skipped and a pair is counted once."
+      "notes": "The filter tests each unordered reflected pair once. Optional indices are present throughout the range. Words of length zero or one give zero and an odd center is skipped."
     },
     {
       "decl": "PalindromeGame.losingCount",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Exact outcome counts, P(L)",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "losingCount L",
+        "List Bool",
+        "binary word",
+        "IsLosing (List.ofFn v)",
+        "P(L)",
+        "losingCount"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean losingCount agrees with the informal claim ledger. P(L) counts all functions from Fin L to Bool whose ordered list is losing. No identification under reversal or bit complement occurs."
+      "notes": "The cardinality filters all Fin L → Bool functions by loss, retaining one representative per word. Length zero and length one contribute no losses."
     },
     {
       "decl": "PalindromeGame.winningCount",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Exact outcome counts, N(L)",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "winningCount (2 * k)",
+        "List Bool",
+        "binary word",
+        "IsWinning (List.ofFn v)",
+        "N(2k)",
+        "winningCount"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean winningCount agrees with the informal claim ledger. N(L) counts the same full space filtered by winning. A palindrome is excluded even when L is zero."
+      "notes": "The cardinality filters all Fin L → Bool functions by winning, regardless of move multiplicity. Its domain includes all lengths even though the upper bound uses even ones."
     },
     {
       "decl": "PalindromeGame.endDiffLosingCount",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Exact outcome counts, Q(L)",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "endDiffLosingCount L",
+        "List Bool",
+        "binary word",
+        "(List.ofFn v).head? ≠ (List.ofFn v).getLast?",
+        "differing-end words",
+        "endDiffLosingCount"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean endDiffLosingCount agrees with the informal claim ledger. Q(L) counts losses with unequal optional first and last bits. The empty list has two absent ends and a singleton has identical ends."
-    },
-    {
-      "decl": "PalindromeGame.PalindromeProfileConjectureAt",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean PalindromeProfileConjectureAt agrees with the informal claim ledger. At fixed natural k, every losing word of length 2k+1 has absolute signed profile at most one at every natural j through k inclusive. There is no differing-end guard."
+      "notes": "Loss and different optional ends are both required in the finite filter. Empty ends are both none, and a singleton has two equal present ends. Q(0)=Q(1)=0."
     },
     {
       "decl": "PalindromeGame.PalindromeProfileConjecture",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Mirror-Prefix Band Conjecture, global form",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "PalindromeProfileConjecture ↔",
+        "List Bool",
+        "binary word",
+        "∀ k : ℕ, PalindromeProfileConjectureAt k",
+        "Conjecture 6 remains open.",
+        "PalindromeProfileConjecture"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean PalindromeProfileConjecture agrees with the informal claim ledger. Quantify the preceding property over all natural k without a cutoff. This defines a proposition whose status remains open in formalization.yaml."
+      "notes": "The proposition ranges over every natural k. C21 and C59 compare it with the restriction to unequal ends. No global assumption enters the count or share theorems."
     },
     {
-      "decl": "PalindromeGame.w0011",
+      "decl": "PalindromeGame.PalindromeProfileConjectureAt",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Mirror-Prefix Band Conjecture, local form",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "PalindromeProfileConjectureAt k",
+        "List Bool",
+        "binary word",
+        "∀ j ≤ k, |profileDiff w j| ≤ 1",
+        "Mirror-Prefix Band",
+        "PalindromeProfileConjectureAt"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean w0011 agrees with the informal claim ledger. The four-bit list 0011 is the first C31 alternative and the C36 reply target."
-    },
-    {
-      "decl": "PalindromeGame.w1100",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w1100 agrees with the informal claim ledger. The four-bit list 1100 is the second C31 alternative."
-    },
-    {
-      "decl": "PalindromeGame.w000011",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w000011 agrees with the informal claim ledger. The six-bit list 000011 is the C35 destination and C36 source."
-    },
-    {
-      "decl": "PalindromeGame.w0010001",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w0010001 agrees with the informal claim ledger. The seven-bit list 0010001 is the first C22 core and the C32 source."
-    },
-    {
-      "decl": "PalindromeGame.w1000100",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w1000100 agrees with the informal claim ledger. The seven-bit list 1000100 is the second C22 core."
-    },
-    {
-      "decl": "PalindromeGame.w1101110",
-      "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w1101110 agrees with the informal claim ledger. The seven-bit list 1101110 is the third C22 core."
+      "notes": "For each k the implication is for every losing word of length 2k+1 and every natural j through k inclusive. There is no extra endpoint restriction. C29 proves only k≤7."
     },
     {
       "decl": "PalindromeGame.w0111011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 7, w0111011 = 0111011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w0111011 agrees with the informal claim ledger. The seven-bit list 0111011 is the fourth C22 core."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0111011 : List Bool :=",
+        "w0111011",
+        "`w0111011`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w1101110",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 7, w1101110 = 1101110",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w1101110 : List Bool :=",
+        "w1101110",
+        "`w1101110`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w1000100",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 7, w1000100 = 1000100",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w1000100 : List Bool :=",
+        "w1000100",
+        "`w1000100`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w0010001",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 7, w0010001 = 0010001",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0010001 : List Bool :=",
+        "w0010001",
+        "`w0010001`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w1100",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 4, w1100 = 1100",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w1100 : List Bool :=",
+        "w1100",
+        "`w1100`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w0011",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 4, w0011 = 0011",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0011 : List Bool :=",
+        "w0011",
+        "`w0011`"
+      ],
+      "fidelity": "exact"
     },
     {
       "decl": "PalindromeGame.w0000011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 7, w0000011 = 0000011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w0000011 agrees with the informal claim ledger. The seven-bit list 0000011 is the C33 source with the C53 deletion map."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0000011 : List Bool :=",
+        "w0000011",
+        "`w0000011`"
+      ],
+      "fidelity": "exact"
     },
     {
-      "decl": "PalindromeGame.w00110011",
+      "decl": "PalindromeGame.DeletesTo",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Single-letter deletion",
+      "restrictions": [
+        "Words use the binary alphabet."
+      ],
+      "stated_in": [
+        "theorem",
+        "definition",
+        "project.description",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "DeletesTo",
+        "List Bool",
+        "binary word",
+        "∃ i < w.length, w' = w.eraseIdx i",
+        "delete one"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean w00110011 agrees with the informal claim ledger. The eight-bit list 00110011 is the C38 loss and C39 target."
+      "notes": "The existential permits precisely valid zero-based single erasures. It allows multiple witnesses and has none at length zero. The non-palindrome guard belongs to play, while the deletion relation itself is structural."
+    },
+    {
+      "decl": "PalindromeGame.w000011",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 6, w000011 = 000011",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w000011 : List Bool :=",
+        "w000011",
+        "`w000011`"
+      ],
+      "fidelity": "exact"
     },
     {
       "decl": "PalindromeGame.w001100011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 9, w001100011 = 001100011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w001100011 agrees with the informal claim ledger. The nine-bit list 001100011 is the C37 win and C39 source."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w001100011 : List Bool :=",
+        "w001100011",
+        "`w001100011`"
+      ],
+      "fidelity": "exact"
     },
     {
-      "decl": "PalindromeGame.w001010000011",
+      "decl": "PalindromeGame.w00110011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 8, w00110011 = 00110011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w001010000011 agrees with the informal claim ledger. The twelve-bit list 001010000011 is the C43 loss and C44 target."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w00110011 : List Bool :=",
+        "w00110011",
+        "`w00110011`"
+      ],
+      "fidelity": "exact"
     },
     {
       "decl": "PalindromeGame.w0010100100001",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 13, w0010100100001 = 0010100100001",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w0010100100001 agrees with the informal claim ledger. The thirteen-bit list 0010100100001 is the C40 loss with the C55 profile."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0010100100001 : List Bool :=",
+        "w0010100100001",
+        "`w0010100100001`"
+      ],
+      "fidelity": "exact"
     },
     {
       "decl": "PalindromeGame.w0010010000011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 13, w0010010000011 = 0010010000011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w0010010000011 agrees with the informal claim ledger. The thirteen-bit list 0010010000011 is the C42 win and C44 source."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w0010010000011 : List Bool :=",
+        "w0010010000011",
+        "`w0010010000011`"
+      ],
+      "fidelity": "exact"
     },
     {
-      "decl": "PalindromeGame.w00010100000101",
+      "decl": "PalindromeGame.w001010000011",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 12, w001010000011 = 001010000011",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w00010100000101 agrees with the informal claim ledger. The fourteen-bit list 00010100000101 is the C46 loss and C47 target."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w001010000011 : List Bool :=",
+        "w001010000011",
+        "`w001010000011`"
+      ],
+      "fidelity": "exact"
     },
     {
       "decl": "PalindromeGame.w000100100000101",
       "discipline": "econ-finance",
-      "canonical_reference": "The informal claim ledger, Game Definition and Notation; Challenge.lean.",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 15, w000100100000101 = 000100100000101",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Challenge.lean w000100100000101 agrees with the informal claim ledger. The fifteen-bit list 000100100000101 is the C45 win and C47 source."
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w000100100000101 : List Bool :=",
+        "w000100100000101",
+        "`w000100100000101`"
+      ],
+      "fidelity": "exact"
+    },
+    {
+      "decl": "PalindromeGame.w00010100000101",
+      "discipline": "econ-finance",
+      "canonical_reference": "The informal claim ledger, Game Definition and Notation — Explicit binary words, length 14, w00010100000101 = 00010100000101",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "README.md"
+      ],
+      "restriction_excerpts": [
+        "def w00010100000101 : List Bool :=",
+        "w00010100000101",
+        "`w00010100000101`"
+      ],
+      "fidelity": "exact"
     }
-  ],
-  "external_hypotheses": [],
-  "scope": {
-    "summary": "Against the informal claim ledger and Challenge.lean, this review covers 62 compared theorems, 31 definitions, 28 domain-model checks, 19 footgun sign-offs, 16 kernel-bound non-vacuity witnesses, and 46 witness-inapplicable theorems. The band remains open in general. C26 and C27 prove implications, C28 covers the bounded even range, and C59 makes no existence claim for a counterexample.",
-    "disclosures": [
-      "The computation ban was observed. I used text and structured data inspection, hashes and the output self-check. I did no game computation, witness search or arithmetic replay of the informal claim ledger.",
-      "I did not build or run Lean. Kernel status comes from receipt.json. Verify.lean directly queries 55 compared names. Solution.lean delegates C48, C53 and C58 through C62 to Bundles.lean. No separate comparator run is attested here."
-    ]
-  }
+  ]
 }

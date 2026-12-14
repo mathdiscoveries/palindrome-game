@@ -301,12 +301,12 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "PalindromeGame/Sanity.lean",
   "source_files": 12,
-  "sources_sha256": "199991994ef4c779c3b51ba30eabd2033f95a01a651cfcd1e8c04c56cf7c6de7",
+  "sources_sha256": "652961a822f1d66192b168ea144e2361a953ebc8190bb0e9c8d453714a67ebf3",
   "per_file_sha256": {
     "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
     "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
     "PalindromeGame/Bundles.lean": "73412cb06003aea56d9da3f9d920d16cdee23b2abd9149207806a3e33f1e3c5f",
-    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/Defs.lean": "38d7703f586a71e89d1302115c693c3c3a1bce3f957e5ea3b3799f8771756179",
     "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
     "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
     "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
@@ -320,7 +320,7 @@
     "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
     "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
     "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
-    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/Defs.lean": "38d7703f586a71e89d1302115c693c3c3a1bce3f957e5ea3b3799f8771756179",
     "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
     "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
     "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
@@ -516,7 +516,7 @@
       "unclosed_string": false
     },
     "PalindromeGame/Defs.lean": {
-      "code_sha256": "258849d69774f45cac84c321c94f77f6d88ede2fde342c024f303760e36aa58e",
+      "code_sha256": "a64aa90f3b70aaff6457bb9e86e2cea83043c5a393d54389038e0457277930c7",
       "code_lines": 584,
       "doc_slots": [
         [
@@ -1313,7 +1313,7 @@
     "errors": []
   },
   "declarations_verified": 175,
-  "axioms_stdout_sha256": "a5a75b8f0678de86a07baeef894355ad3a4105d549a3d86fa686185e2ceca209",
+  "axioms_stdout_sha256": "b3de1b881735a8f7640978b07d196af9dc8db12458baeb341ef4098b3f17a767",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2780,7 +2780,6 @@
       {
         "axioms": [
           "propext",
-          "Classical.choice",
           "Quot.sound"
         ],
         "bad_axioms": [],
@@ -2997,7 +2996,6 @@
       {
         "axioms": [
           "propext",
-          "Classical.choice",
           "Quot.sound"
         ],
         "bad_axioms": [],

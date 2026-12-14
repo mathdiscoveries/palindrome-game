@@ -56,7 +56,7 @@ def IsWinning (w : List Bool) : Prop :=
 termination_by w.length
 decreasing_by
   have := i.isLt
-  simp [List.length_eraseIdx, this]
+  rw [List.length_eraseIdx_of_lt this]
   omega
 
 /-- A binary word `w` is **losing** (a P-position) when it is neither a palindrome nor winning. -/
@@ -71,7 +71,7 @@ def isWinningBool (w : List Bool) : Bool :=
 termination_by w.length
 decreasing_by
   have := i.isLt
-  simp [List.length_eraseIdx, this]
+  rw [List.length_eraseIdx_of_lt this]
   omega
 
 theorem isWinningBool_eq_true_iff (w : List Bool) :
