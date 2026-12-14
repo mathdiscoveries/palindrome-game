@@ -25,7 +25,8 @@ Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palind
 ## Verification Scope and Axiom Discipline
 
 - `Challenge.lean` contains the standalone definitions and 62 compared theorem statements with intentional `sorry` proof placeholders as required by the Palomar comparator format.
-- `Solution.lean` and the audited `PalindromeGame` library contain **zero `sorry`**, **zero `native_decide`**, and depend only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Comparator checks `Solution.lean` against `Challenge.lean` across all 62 compared theorems.
+- `Solution.lean` and the audited `PalindromeGame` library contain **zero `sorry`**, **zero `native_decide`**, and depend only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`): `PalindromeGame/Verify.lean` (`PalindromeGame/axioms.out`) records `#print axioms` for 175 core library declarations, and `PalindromeGame/receipt.json` (`solution_audited_challenge_theorems`) records the Lean 4 kernel `#print axioms` results for all 7 `Solution.lean` wrapper theorems delegated to `PalindromeGame.Bundles`. Palomar's Comparator will check `Solution.lean` against `Challenge.lean` across all 62 compared theorems in the Palomar submission pipeline after submission.
+- `PalindromeGame/PaperDraft2.lean`, `PalindromeGame/VerifyDraft2.lean`, `PalindromeGame/axioms-draft2.out`, and `PalindromeGame/axioms-draft4.out` are retained as historical companion-draft snapshots and are not imported by `Solution.lean`.
 - Every binder-bearing compared theorem has a kernel-checked hypothesis-satisfiability witness in `PalindromeGame/Sanity.lean`, and all 28 exposed definitions carry positive and negative sanity tests.
 - External Python and C sweeps beyond length 15 reported in the companion preprint stay outside this Lean 4 formalization.
 

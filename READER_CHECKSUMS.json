@@ -900,24 +900,24 @@
       "path": "PalindromeGame/receipt.json",
       "source_sha256": "49ac9176a37c8424fb0e113864bd0fb9bf7cc37d7f6568111ad62a76779d336c",
       "source_lines": 3735,
-      "reader_sha256": "e223b84bacc2ab6120c6e8663f04434f34e1388f4414b94c6c2c8b497bf1a468",
-      "reader_lines": 3293,
+      "reader_sha256": "fe72f4813a5b6aca3be064b2be5144c32b5de6db1c9060455e20f89aadbd0725",
+      "reader_lines": 3326,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "abe8be88a50d0b20f848e5cac8769fbb2993c19ed6d24cbd90bdf04710fd1815",
-      "source_lines": 46,
-      "reader_sha256": "daa77dbb06583b8c3511c90e016665f23c4460cae303686d2af299e7dc42b4b5",
-      "reader_lines": 48,
+      "source_sha256": "1ded290bacd984c81bb90bc6d489d43d9df9aae11bf0a9cc83a413349d9f3f7c",
+      "source_lines": 47,
+      "reader_sha256": "aec885b0a80a02a7043e3e74667eff1f1b6d5cdbbd09207e45f55327b0265431",
+      "reader_lines": 49,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "acac57c6d359ab7a599c0f25337e2ad75f03af2ad84e2ef7c2c8ad11ce0a9f00",
-      "source_lines": 432,
-      "reader_sha256": "20ca2f89565f4606048665625e73c95e80812ce2311627e162d0fdd422d105ee",
-      "reader_lines": 428,
+      "source_sha256": "7a931c329cbc78aa23720c181ee32ca8003b99a37459f08675e7e12665ab4f0c",
+      "source_lines": 439,
+      "reader_sha256": "b571e3f11d54839c1c5ad5c04ae5910ae51d4610ff4b2d175ed133cf35896255",
+      "reader_lines": 435,
       "summary": "standalone reader metadata export"
     },
     {

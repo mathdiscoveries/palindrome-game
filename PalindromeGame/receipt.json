@@ -3283,6 +3283,39 @@
       ]
     }
   },
+  "solution_audited_challenge_theorems": {
+    "PalindromeGame.endDiffLosingCount_table_odd_le_15": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PalindromeGame.w0000011_positions_one_to_five": [],
+    "PalindromeGame.paper_thm1_halfWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PalindromeGame.paper_thm2_strip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PalindromeGame.paper_thm3_shell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PalindromeGame.paper_prop4_evenCompanion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PalindromeGame.paper_prop5_censusAndExamples": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
   "reader_copy_rewrites": {
     "lake-manifest.json": {
       "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",

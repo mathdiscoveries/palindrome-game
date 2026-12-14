@@ -168,11 +168,18 @@ review:
   status: unchecked
   reviewers: []
   notes: >-
-    Mechanically checked via lake build, the Lean 4.35.0 kernel, and
-    PalindromeGame/Verify.lean (zero sorry, zero native_decide, standard
-    axioms only across Solution.lean proofs and audited library declarations),
-    with Comparator checking Solution.lean against Challenge.lean across all
-    62 compared theorems. No human mathematician has yet refereed the proof.
+    Mechanically checked locally via lake build and the Lean 4.35.0 kernel:
+    PalindromeGame/Verify.lean (PalindromeGame/axioms.out) records #print
+    axioms for 175 core library declarations and PalindromeGame/receipt.json
+    (solution_audited_challenge_theorems) records #print axioms for all 7
+    Solution.lean wrapper theorems delegated to PalindromeGame.Bundles (zero
+    sorry, zero native_decide, standard axioms {propext, Classical.choice,
+    Quot.sound} only; PaperDraft2.lean and VerifyDraft2.lean are retained as
+    historical companion-draft snapshots not imported by Solution.lean).
+    Independent Palomar Comparator verification of Solution.lean against
+    Challenge.lean across all 62 compared theorems runs in the Palomar
+    submission pipeline after submission. No human mathematician has yet
+    refereed the proof.
 
 alignment:
   namespace: "PalindromeGame"
