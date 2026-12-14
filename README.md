@@ -1,6 +1,6 @@
 # Structural Bounds and Mirror-Profile Evidence for the Palindrome Deletion Game
 
-Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palindrome deletion game on binary words, proving all 5 of 5 proved main results of the companion preprint (exposed as 62 compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`, including the 5 headline theorem bundles `paper_thm1_halfWeight`..`paper_prop5_censusAndExamples`, all 56 supporting atomic clauses, and the computable decidability bridge `isWinningBool_eq_true_iff`).
+Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palindrome deletion game on binary words, proving all 5 of 5 proved main results of the companion preprint (exposed as 62 compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`: the 5 headline theorem bundles `paper_thm1_halfWeight` through `paper_prop5_censusAndExamples`, all 56 supporting atomic clauses, and the computable decidability bridge `isWinningBool_eq_true_iff`).
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof. This package has not been submitted to the Palomar Registry. Companion page and archive: <https://mathdiscoveries.org/results/palindrome-game>
 

@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "PalindromeGame/Verify.lean",
-  "declarations_verified": 175,
-  "axioms_stdout_sha256": "a5a75b8f0678de86a07baeef894355ad3a4105d549a3d86fa686185e2ceca209",
+  "print_axioms_statements": 175,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -298,6 +297,1023 @@
     },
     "errors": []
   },
+  "target": "PalindromeGame",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PalindromeGame/Sanity.lean",
+  "source_files": 12,
+  "sources_sha256": "199991994ef4c779c3b51ba30eabd2033f95a01a651cfcd1e8c04c56cf7c6de7",
+  "per_file_sha256": {
+    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
+    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
+    "PalindromeGame/Bundles.lean": "73412cb06003aea56d9da3f9d920d16cdee23b2abd9149207806a3e33f1e3c5f",
+    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+    "PalindromeGame/PaperDraft2.lean": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
+    "PalindromeGame/Sanity.lean": "91db03da434a73d53ab8a8be8dc6d406015407cb0416cd70e0b6ef828df02bdd",
+    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
+    "PalindromeGame/VerifyDraft2.lean": "74e298a08df9760b2838bf24434e0cf9b169a63c2775ee2e3680e735a674e303"
+  },
+  "inputs_sha256": {
+    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
+    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
+    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
+    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
+    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
+    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
+    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
+    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc"
+  },
+  "per_file_code_signatures": {
+    "PalindromeGame.lean": {
+      "code_sha256": "e09df5ec3070927c8d72b539e70919950002af4e608e4bf4d38b438cb1138be1",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/BitmaskEngine.lean": {
+      "code_sha256": "e052d184d18ad711db4dea42339dca75451f9b6b585eb2de67e651004bdd1cae",
+      "code_lines": 1178,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "mod_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          355,
+          false,
+          "mod_doc"
+        ],
+        [
+          355,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "mod_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          674,
+          false,
+          "decl_doc"
+        ],
+        [
+          681,
+          false,
+          "decl_doc"
+        ],
+        [
+          715,
+          false,
+          "decl_doc"
+        ],
+        [
+          816,
+          false,
+          "mod_doc"
+        ],
+        [
+          816,
+          false,
+          "decl_doc"
+        ],
+        [
+          833,
+          false,
+          "decl_doc"
+        ],
+        [
+          888,
+          false,
+          "decl_doc"
+        ],
+        [
+          912,
+          false,
+          "mod_doc"
+        ],
+        [
+          912,
+          false,
+          "decl_doc"
+        ],
+        [
+          916,
+          false,
+          "decl_doc"
+        ],
+        [
+          919,
+          false,
+          "decl_doc"
+        ],
+        [
+          1145,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Bundles.lean": {
+      "code_sha256": "309220ca990ff57c2794cde7425dea37e98c6f1b40fc773d81dc2497ce20adab",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Defs.lean": {
+      "code_sha256": "258849d69774f45cac84c321c94f77f6d88ede2fde342c024f303760e36aa58e",
+      "code_lines": 584,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "mod_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "mod_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          494,
+          false,
+          "mod_doc"
+        ],
+        [
+          494,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          508,
+          false,
+          "decl_doc"
+        ],
+        [
+          536,
+          false,
+          "decl_doc"
+        ],
+        [
+          550,
+          false,
+          "decl_doc"
+        ],
+        [
+          556,
+          false,
+          "mod_doc"
+        ],
+        [
+          556,
+          false,
+          "decl_doc"
+        ],
+        [
+          558,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/EvenCompanion.lean": {
+      "code_sha256": "2644927768cdbc75abd3e78ed92689d7770ab13cdc20f72317a002502566303f",
+      "code_lines": 173,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/ExamplesAndCensus.lean": {
+      "code_sha256": "06961dc9fe65ee42394c85064bb9cea49d509b0069002ecabcc90bdfa3d89d9e",
+      "code_lines": 393,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          190,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "mod_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/HalfWeight.lean": {
+      "code_sha256": "59bce5b23a67de00c3a29d6aa7b3694cab32c4fc8bdc1f41299414d3ddd23ae3",
+      "code_lines": 793,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          295,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "mod_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "mod_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          620,
+          false,
+          "decl_doc"
+        ],
+        [
+          623,
+          false,
+          "decl_doc"
+        ],
+        [
+          664,
+          false,
+          "mod_doc"
+        ],
+        [
+          680,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          740,
+          false,
+          "decl_doc"
+        ],
+        [
+          778,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/PaperDraft2.lean": {
+      "code_sha256": "d2dc0e567555ecef88cd713233371bf3c5a22564948a214c081eac80affebdbc",
+      "code_lines": 215,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Sanity.lean": {
+      "code_sha256": "d1ff04f801b1c544100281822a93de4e71d22e2629ea2db76d27057f8639545e",
+      "code_lines": 223,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/StripAndShell.lean": {
+      "code_sha256": "fd6e1df4c141277b63ed2ec2e08a7c81f4d677d9691e2a1a3de0344752f49fa4",
+      "code_lines": 418,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "mod_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/Verify.lean": {
+      "code_sha256": "1bf7348a2fa32c1778e71ee526c3a9a3cd1b12c5c8926fed86de43ea11ec23f2",
+      "code_lines": 177,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PalindromeGame/VerifyDraft2.lean": {
+      "code_sha256": "247bc2422353a1239d7a4d2c012b0071ef579ccd17006766c53cdd36894a05ed",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc",
+    "lakefile.toml": "e8b659ac3ce2b68c578bd1411436483f626599f31396ce19ce1b95e8f322b4f9"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PalindromeGame.losingCount_odd_add_pal_le_nonvacuous",
+      "PalindromeGame.sanity_w1101110_neg",
+      "PalindromeGame.sanity_w000100100000101_neg",
+      "PalindromeGame.sanity_winningCount_neg",
+      "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous",
+      "PalindromeGame.sanity_mirrorMismatches_pos",
+      "PalindromeGame.sanity_w00110011_pos",
+      "PalindromeGame.sanity_losingCount_neg",
+      "PalindromeGame.sanity_profileDiff_neg",
+      "PalindromeGame.sanity_w0010001_pos",
+      "PalindromeGame.length4_losing_iff_nonvacuous",
+      "PalindromeGame.sanity_isPalindrome_neg",
+      "PalindromeGame.sanity_w1100_pos",
+      "PalindromeGame.sanity_w0111011_pos",
+      "PalindromeGame.halfWeight_odd_winning_nonvacuous",
+      "PalindromeGame.sanity_w0010001_neg",
+      "PalindromeGame.sanity_w0010010000011_neg",
+      "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous",
+      "PalindromeGame.sanity_endDiffLosingCount_pos",
+      "PalindromeGame.sanity_w00010100000101_pos",
+      "PalindromeGame.sanity_losingCount_pos",
+      "PalindromeGame.sanity_w1100_neg",
+      "PalindromeGame.sanity_isPalindrome_pos",
+      "PalindromeGame.profileDiff_wrap_nonvacuous",
+      "PalindromeGame.isLosing_wrap_nonvacuous",
+      "PalindromeGame.halfWeight_odd_losing_nonvacuous",
+      "PalindromeGame.isWinningBool_eq_true_iff_nonvacuous",
+      "PalindromeGame.even_companion_unconditional_le_16_nonvacuous",
+      "PalindromeGame.w0000011_positions_one_to_five_nonvacuous",
+      "PalindromeGame.even_companion_winning_nonvacuous",
+      "PalindromeGame.sanity_isWinningBool_pos",
+      "PalindromeGame.sanity_w0000011_pos",
+      "PalindromeGame.sanity_w000011_neg",
+      "PalindromeGame.sanity_w001100011_pos",
+      "PalindromeGame.sanity_w000100100000101_pos",
+      "PalindromeGame.sanity_isWinningBool_neg",
+      "PalindromeGame.sanity_countOnes_pos",
+      "PalindromeGame.losing_odd_even_mismatches_nonvacuous",
+      "PalindromeGame.isLosing_shell_nonvacuous",
+      "PalindromeGame.sanity_deletesTo_neg",
+      "PalindromeGame.sanity_w0010100100001_neg",
+      "PalindromeGame.sanity_w0010100100001_pos",
+      "PalindromeGame.sanity_countOnes_neg",
+      "PalindromeGame.w0010001_explicit_replies_nonvacuous",
+      "PalindromeGame.sanity_isWinning_neg",
+      "PalindromeGame.sanity_conjecture_neg",
+      "PalindromeGame.sanity_winningCount_pos",
+      "PalindromeGame.sanity_isWinning_pos",
+      "PalindromeGame.sanity_w0011_neg",
+      "PalindromeGame.sanity_isLosing_pos",
+      "PalindromeGame.sanity_isLosing_neg",
+      "PalindromeGame.sanity_conjectureAt_neg",
+      "PalindromeGame.sanity_w1101110_pos",
+      "PalindromeGame.shell_core_losing_nonvacuous",
+      "PalindromeGame.sanity_deletesTo_pos",
+      "PalindromeGame.isPalindrome_wrap_nonvacuous",
+      "PalindromeGame.even_companion_losing_nonvacuous",
+      "PalindromeGame.losingCount_recurrence_nonvacuous",
+      "PalindromeGame.isWinning_shell_nonvacuous",
+      "PalindromeGame.sanity_w00010100000101_neg",
+      "PalindromeGame.sanity_mirrorMismatches_neg",
+      "PalindromeGame.halfWeight_even_losing_nonvacuous",
+      "PalindromeGame.winningShare_even_le_nonvacuous",
+      "PalindromeGame.sanity_conjecture_pos",
+      "PalindromeGame.sanity_w0011_pos",
+      "PalindromeGame.losingShare_odd_le_nonvacuous",
+      "PalindromeGame.isPalindrome_shell_nonvacuous",
+      "PalindromeGame.sanity_w001010000011_neg",
+      "PalindromeGame.length7_losing_iff_nonvacuous",
+      "PalindromeGame.sanity_w001010000011_pos",
+      "PalindromeGame.sanity_w0000011_neg",
+      "PalindromeGame.sanity_w00110011_neg",
+      "PalindromeGame.sanity_w1000100_pos",
+      "PalindromeGame.winningCount_even_le_three_choose_nonvacuous",
+      "PalindromeGame.losingCount_odd_lower_bound_nonvacuous",
+      "PalindromeGame.sanity_w000011_pos",
+      "PalindromeGame.sanity_w0010010000011_pos",
+      "PalindromeGame.sanity_w001100011_neg",
+      "PalindromeGame.isWinning_wrap_nonvacuous",
+      "PalindromeGame.sanity_conjectureAt_pos",
+      "PalindromeGame.losingCount_odd_telescope_nonvacuous",
+      "PalindromeGame.sanity_w0111011_neg",
+      "PalindromeGame.sanity_profileDiff_pos",
+      "PalindromeGame.sanity_endDiffLosingCount_neg",
+      "PalindromeGame.sanity_w1000100_neg"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 28,
+    "negative_tests": 28,
+    "errors": []
+  },
+  "declarations_verified": 175,
+  "axioms_stdout_sha256": "a5a75b8f0678de86a07baeef894355ad3a4105d549a3d86fa686185e2ceca209",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2266,1021 +3282,6 @@
         "PalindromeGame.sanity_winningCount_neg"
       ]
     }
-  },
-  "target": "PalindromeGame",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "PalindromeGame/Sanity.lean",
-  "source_files": 12,
-  "sources_sha256": "199991994ef4c779c3b51ba30eabd2033f95a01a651cfcd1e8c04c56cf7c6de7",
-  "per_file_sha256": {
-    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
-    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
-    "PalindromeGame/Bundles.lean": "73412cb06003aea56d9da3f9d920d16cdee23b2abd9149207806a3e33f1e3c5f",
-    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
-    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
-    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
-    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
-    "PalindromeGame/PaperDraft2.lean": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
-    "PalindromeGame/Sanity.lean": "91db03da434a73d53ab8a8be8dc6d406015407cb0416cd70e0b6ef828df02bdd",
-    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
-    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
-    "PalindromeGame/VerifyDraft2.lean": "74e298a08df9760b2838bf24434e0cf9b169a63c2775ee2e3680e735a674e303"
-  },
-  "inputs_sha256": {
-    "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",
-    "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
-    "PalindromeGame/BitmaskEngine.lean": "feb1922e3a5a5f4b6fedfa2f4def206aae318523ef3b396e75407478d18c3604",
-    "PalindromeGame/Defs.lean": "6ae3536166e02381ff6c31eef455a1c064bef714ba4aa6e7308efbf65c3b2a37",
-    "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
-    "PalindromeGame/ExamplesAndCensus.lean": "9f34f394937e7eb283e2cfc2266abc4a73790639ccce043e0c4991546e456d5d",
-    "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
-    "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc"
-  },
-  "per_file_code_signatures": {
-    "PalindromeGame.lean": {
-      "code_sha256": "e09df5ec3070927c8d72b539e70919950002af4e608e4bf4d38b438cb1138be1",
-      "code_lines": 7,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/BitmaskEngine.lean": {
-      "code_sha256": "e052d184d18ad711db4dea42339dca75451f9b6b585eb2de67e651004bdd1cae",
-      "code_lines": 1178,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          27,
-          false,
-          "mod_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "mod_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ],
-        [
-          155,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "mod_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          273,
-          false,
-          "decl_doc"
-        ],
-        [
-          297,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "decl_doc"
-        ],
-        [
-          355,
-          false,
-          "mod_doc"
-        ],
-        [
-          355,
-          false,
-          "decl_doc"
-        ],
-        [
-          363,
-          false,
-          "decl_doc"
-        ],
-        [
-          671,
-          false,
-          "mod_doc"
-        ],
-        [
-          671,
-          false,
-          "decl_doc"
-        ],
-        [
-          674,
-          false,
-          "decl_doc"
-        ],
-        [
-          681,
-          false,
-          "decl_doc"
-        ],
-        [
-          715,
-          false,
-          "decl_doc"
-        ],
-        [
-          816,
-          false,
-          "mod_doc"
-        ],
-        [
-          816,
-          false,
-          "decl_doc"
-        ],
-        [
-          833,
-          false,
-          "decl_doc"
-        ],
-        [
-          888,
-          false,
-          "decl_doc"
-        ],
-        [
-          912,
-          false,
-          "mod_doc"
-        ],
-        [
-          912,
-          false,
-          "decl_doc"
-        ],
-        [
-          916,
-          false,
-          "decl_doc"
-        ],
-        [
-          919,
-          false,
-          "decl_doc"
-        ],
-        [
-          1145,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/Bundles.lean": {
-      "code_sha256": "309220ca990ff57c2794cde7425dea37e98c6f1b40fc773d81dc2497ce20adab",
-      "code_lines": 215,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/Defs.lean": {
-      "code_sha256": "258849d69774f45cac84c321c94f77f6d88ede2fde342c024f303760e36aa58e",
-      "code_lines": 584,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "mod_doc"
-        ],
-        [
-          154,
-          false,
-          "mod_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          160,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          310,
-          false,
-          "mod_doc"
-        ],
-        [
-          310,
-          false,
-          "decl_doc"
-        ],
-        [
-          494,
-          false,
-          "mod_doc"
-        ],
-        [
-          494,
-          false,
-          "decl_doc"
-        ],
-        [
-          500,
-          false,
-          "decl_doc"
-        ],
-        [
-          508,
-          false,
-          "decl_doc"
-        ],
-        [
-          536,
-          false,
-          "decl_doc"
-        ],
-        [
-          550,
-          false,
-          "decl_doc"
-        ],
-        [
-          556,
-          false,
-          "mod_doc"
-        ],
-        [
-          556,
-          false,
-          "decl_doc"
-        ],
-        [
-          558,
-          false,
-          "decl_doc"
-        ],
-        [
-          560,
-          false,
-          "decl_doc"
-        ],
-        [
-          563,
-          false,
-          "decl_doc"
-        ],
-        [
-          566,
-          false,
-          "decl_doc"
-        ],
-        [
-          568,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/EvenCompanion.lean": {
-      "code_sha256": "2644927768cdbc75abd3e78ed92689d7770ab13cdc20f72317a002502566303f",
-      "code_lines": 173,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/ExamplesAndCensus.lean": {
-      "code_sha256": "06961dc9fe65ee42394c85064bb9cea49d509b0069002ecabcc90bdfa3d89d9e",
-      "code_lines": 393,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "mod_doc"
-        ],
-        [
-          157,
-          false,
-          "mod_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          177,
-          false,
-          "mod_doc"
-        ],
-        [
-          190,
-          false,
-          "mod_doc"
-        ],
-        [
-          214,
-          false,
-          "decl_doc"
-        ],
-        [
-          231,
-          false,
-          "decl_doc"
-        ],
-        [
-          250,
-          false,
-          "mod_doc"
-        ],
-        [
-          250,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          270,
-          false,
-          "mod_doc"
-        ],
-        [
-          270,
-          false,
-          "decl_doc"
-        ],
-        [
-          278,
-          false,
-          "decl_doc"
-        ],
-        [
-          316,
-          false,
-          "decl_doc"
-        ],
-        [
-          332,
-          false,
-          "decl_doc"
-        ],
-        [
-          337,
-          false,
-          "decl_doc"
-        ],
-        [
-          352,
-          false,
-          "decl_doc"
-        ],
-        [
-          362,
-          false,
-          "decl_doc"
-        ],
-        [
-          377,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/HalfWeight.lean": {
-      "code_sha256": "59bce5b23a67de00c3a29d6aa7b3694cab32c4fc8bdc1f41299414d3ddd23ae3",
-      "code_lines": 793,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "mod_doc"
-        ],
-        [
-          295,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          304,
-          false,
-          "decl_doc"
-        ],
-        [
-          308,
-          false,
-          "decl_doc"
-        ],
-        [
-          313,
-          false,
-          "mod_doc"
-        ],
-        [
-          313,
-          false,
-          "decl_doc"
-        ],
-        [
-          326,
-          false,
-          "mod_doc"
-        ],
-        [
-          326,
-          false,
-          "decl_doc"
-        ],
-        [
-          459,
-          false,
-          "decl_doc"
-        ],
-        [
-          543,
-          false,
-          "decl_doc"
-        ],
-        [
-          603,
-          false,
-          "decl_doc"
-        ],
-        [
-          620,
-          false,
-          "decl_doc"
-        ],
-        [
-          623,
-          false,
-          "decl_doc"
-        ],
-        [
-          664,
-          false,
-          "mod_doc"
-        ],
-        [
-          680,
-          false,
-          "decl_doc"
-        ],
-        [
-          710,
-          false,
-          "decl_doc"
-        ],
-        [
-          725,
-          false,
-          "decl_doc"
-        ],
-        [
-          740,
-          false,
-          "decl_doc"
-        ],
-        [
-          778,
-          false,
-          "decl_doc"
-        ],
-        [
-          782,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/PaperDraft2.lean": {
-      "code_sha256": "d2dc0e567555ecef88cd713233371bf3c5a22564948a214c081eac80affebdbc",
-      "code_lines": 215,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/Sanity.lean": {
-      "code_sha256": "d1ff04f801b1c544100281822a93de4e71d22e2629ea2db76d27057f8639545e",
-      "code_lines": 223,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          108,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/StripAndShell.lean": {
-      "code_sha256": "fd6e1df4c141277b63ed2ec2e08a7c81f4d677d9691e2a1a3de0344752f49fa4",
-      "code_lines": 418,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "mod_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "mod_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          311,
-          false,
-          "decl_doc"
-        ],
-        [
-          363,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/Verify.lean": {
-      "code_sha256": "1bf7348a2fa32c1778e71ee526c3a9a3cd1b12c5c8926fed86de43ea11ec23f2",
-      "code_lines": 177,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "PalindromeGame/VerifyDraft2.lean": {
-      "code_sha256": "247bc2422353a1239d7a4d2c012b0071ef579ccd17006766c53cdd36894a05ed",
-      "code_lines": 185,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "a39e495b094c799cebbfb8ea51321f58f0d9425b4b7e2fe330ea2d9260f903cc",
-    "lakefile.toml": "e8b659ac3ce2b68c578bd1411436483f626599f31396ce19ce1b95e8f322b4f9"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "PalindromeGame.losingCount_odd_add_pal_le_nonvacuous",
-      "PalindromeGame.sanity_w1101110_neg",
-      "PalindromeGame.sanity_w000100100000101_neg",
-      "PalindromeGame.sanity_winningCount_neg",
-      "PalindromeGame.conjecture_exhaustive_le_15_nonvacuous",
-      "PalindromeGame.sanity_mirrorMismatches_pos",
-      "PalindromeGame.sanity_w00110011_pos",
-      "PalindromeGame.sanity_losingCount_neg",
-      "PalindromeGame.sanity_profileDiff_neg",
-      "PalindromeGame.sanity_w0010001_pos",
-      "PalindromeGame.length4_losing_iff_nonvacuous",
-      "PalindromeGame.sanity_isPalindrome_neg",
-      "PalindromeGame.sanity_w1100_pos",
-      "PalindromeGame.sanity_w0111011_pos",
-      "PalindromeGame.halfWeight_odd_winning_nonvacuous",
-      "PalindromeGame.sanity_w0010001_neg",
-      "PalindromeGame.sanity_w0010010000011_neg",
-      "PalindromeGame.w0000011_no_immediate_palindrome_nonvacuous",
-      "PalindromeGame.sanity_endDiffLosingCount_pos",
-      "PalindromeGame.sanity_w00010100000101_pos",
-      "PalindromeGame.sanity_losingCount_pos",
-      "PalindromeGame.sanity_w1100_neg",
-      "PalindromeGame.sanity_isPalindrome_pos",
-      "PalindromeGame.profileDiff_wrap_nonvacuous",
-      "PalindromeGame.isLosing_wrap_nonvacuous",
-      "PalindromeGame.halfWeight_odd_losing_nonvacuous",
-      "PalindromeGame.isWinningBool_eq_true_iff_nonvacuous",
-      "PalindromeGame.even_companion_unconditional_le_16_nonvacuous",
-      "PalindromeGame.w0000011_positions_one_to_five_nonvacuous",
-      "PalindromeGame.even_companion_winning_nonvacuous",
-      "PalindromeGame.sanity_isWinningBool_pos",
-      "PalindromeGame.sanity_w0000011_pos",
-      "PalindromeGame.sanity_w000011_neg",
-      "PalindromeGame.sanity_w001100011_pos",
-      "PalindromeGame.sanity_w000100100000101_pos",
-      "PalindromeGame.sanity_isWinningBool_neg",
-      "PalindromeGame.sanity_countOnes_pos",
-      "PalindromeGame.losing_odd_even_mismatches_nonvacuous",
-      "PalindromeGame.isLosing_shell_nonvacuous",
-      "PalindromeGame.sanity_deletesTo_neg",
-      "PalindromeGame.sanity_w0010100100001_neg",
-      "PalindromeGame.sanity_w0010100100001_pos",
-      "PalindromeGame.sanity_countOnes_neg",
-      "PalindromeGame.w0010001_explicit_replies_nonvacuous",
-      "PalindromeGame.sanity_isWinning_neg",
-      "PalindromeGame.sanity_conjecture_neg",
-      "PalindromeGame.sanity_winningCount_pos",
-      "PalindromeGame.sanity_isWinning_pos",
-      "PalindromeGame.sanity_w0011_neg",
-      "PalindromeGame.sanity_isLosing_pos",
-      "PalindromeGame.sanity_isLosing_neg",
-      "PalindromeGame.sanity_conjectureAt_neg",
-      "PalindromeGame.sanity_w1101110_pos",
-      "PalindromeGame.shell_core_losing_nonvacuous",
-      "PalindromeGame.sanity_deletesTo_pos",
-      "PalindromeGame.isPalindrome_wrap_nonvacuous",
-      "PalindromeGame.even_companion_losing_nonvacuous",
-      "PalindromeGame.losingCount_recurrence_nonvacuous",
-      "PalindromeGame.isWinning_shell_nonvacuous",
-      "PalindromeGame.sanity_w00010100000101_neg",
-      "PalindromeGame.sanity_mirrorMismatches_neg",
-      "PalindromeGame.halfWeight_even_losing_nonvacuous",
-      "PalindromeGame.winningShare_even_le_nonvacuous",
-      "PalindromeGame.sanity_conjecture_pos",
-      "PalindromeGame.sanity_w0011_pos",
-      "PalindromeGame.losingShare_odd_le_nonvacuous",
-      "PalindromeGame.isPalindrome_shell_nonvacuous",
-      "PalindromeGame.sanity_w001010000011_neg",
-      "PalindromeGame.length7_losing_iff_nonvacuous",
-      "PalindromeGame.sanity_w001010000011_pos",
-      "PalindromeGame.sanity_w0000011_neg",
-      "PalindromeGame.sanity_w00110011_neg",
-      "PalindromeGame.sanity_w1000100_pos",
-      "PalindromeGame.winningCount_even_le_three_choose_nonvacuous",
-      "PalindromeGame.losingCount_odd_lower_bound_nonvacuous",
-      "PalindromeGame.sanity_w000011_pos",
-      "PalindromeGame.sanity_w0010010000011_pos",
-      "PalindromeGame.sanity_w001100011_neg",
-      "PalindromeGame.isWinning_wrap_nonvacuous",
-      "PalindromeGame.sanity_conjectureAt_pos",
-      "PalindromeGame.losingCount_odd_telescope_nonvacuous",
-      "PalindromeGame.sanity_w0111011_neg",
-      "PalindromeGame.sanity_profileDiff_pos",
-      "PalindromeGame.sanity_endDiffLosingCount_neg",
-      "PalindromeGame.sanity_w1000100_neg"
-    ],
-    "nonvacuous_witnesses": 16,
-    "positive_tests": 28,
-    "negative_tests": 28,
-    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {

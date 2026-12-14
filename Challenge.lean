@@ -23,10 +23,10 @@ game on binary words (`List Bool`, with `false` = `0` and `true` = `1`), its
 mirror-prefix profile `profileDiff`, exact outcome counts `losingCount`,
 `winningCount`, and `endDiffLosingCount`, the open Mirror-Prefix Band Conjecture
 `PalindromeProfileConjecture`, and all 62 compared theorems covering Theorems 1--3
-and Propositions 4--5 of the companion preprint (the 47 atomic theorems, the 10
-additional differing-end census and worked-example clauses, and the 5 headline theorem
-bundles `paper_thm1_halfWeight` through `paper_prop5_censusAndExamples`, plus the
-computable decidability equivalence `isWinningBool_eq_true_iff`).
+and Propositions 4--5 of the companion preprint (the 5 headline theorem bundles
+`paper_thm1_halfWeight` through `paper_prop5_censusAndExamples`, all 56 supporting
+atomic clauses, and the computable decidability bridge
+`isWinningBool_eq_true_iff`).
 
 Every definition reproduces `PalindromeGame.Defs` and
 `PalindromeGame.ExamplesAndCensus` verbatim. Compared theorem bodies are `sorry`

@@ -7,8 +7,9 @@ project:
     In the binary palindrome deletion game, two players alternately delete one
     letter from a non-palindrome binary word and whoever leaves a palindrome
     wins. This Lean 4 + Mathlib formalization proves all 5 of 5 proved main
-    results of the companion paper (exposed as 62 compared theorems, including
-    the 5 headline theorem bundles and the decidability bridge). For every k >= 0, odd words of length 2k+1 with
+    results of the companion paper (exposed as 62 compared theorems: the 5
+    headline theorem bundles, 56 supporting atomic clauses, and the
+    decidability bridge). For every k >= 0, odd words of length 2k+1 with
     half-weight profile d_k != 0 win and even words of length 2k with |d_k| >= 2
     lose, giving P(2k+1) + 2^(k+1) <= 2*C(2k, k), N(2k) <= 3*C(2k, k), explicit
     O(1/sqrt(k)) share bounds, and density tending to 0. Wrapping v -> a v a
@@ -41,10 +42,10 @@ sources:
     note: >-
       Companion catalog page and preprint. All 5 of 5 proved main results
       (Theorems 1-3 and Propositions 4-5) are formalized unconditionally in
-      pure-kernel Lean 4 and exposed across 62 compared theorems (including
-      the 5 headline bundles paper_thm1_halfWeight through
-      paper_prop5_censusAndExamples, all supporting atomic clauses, and the
-      decidability bridge isWinningBool_eq_true_iff). Conjecture 6 (the
+      pure-kernel Lean 4 and exposed as 62 compared theorems (the 5 headline
+      theorem bundles paper_thm1_halfWeight through
+      paper_prop5_censusAndExamples, all 56 supporting atomic clauses, and the
+      computable decidability bridge isWinningBool_eq_true_iff). Conjecture 6 (the
       Mirror-Prefix Band Conjecture) remains open; external C/Python sweeps
       beyond length 15 stay outside the Lean trust boundary. Generated and
       checked by AI systems. No human mathematician has yet refereed the
@@ -117,9 +118,10 @@ status:
   scope: >-
     Lean 4 + Mathlib formalization exposing 62 compared theorems across
     Challenge.lean, Solution.lean, and comparator.json, covering all 5 of 5
-    proved main results of the companion paper (both as 5 headline theorem
-    bundles and as 56 atomic clauses) plus the computable decidability
-    equivalence isWinningBool_eq_true_iff. All proofs in Solution.lean and
+    proved main results of the companion paper (the 5 headline theorem
+    bundles paper_thm1_halfWeight through paper_prop5_censusAndExamples, all
+    56 supporting atomic clauses, and the computable decidability bridge
+    isWinningBool_eq_true_iff). All proofs in Solution.lean and
     the PalindromeGame library have zero sorry, zero native_decide, and use
     only Lean's standard axioms (propext, Classical.choice, Quot.sound);
     Challenge.lean intentionally holds 62 sorry specification placeholders as
