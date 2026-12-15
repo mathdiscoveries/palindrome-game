@@ -1,5 +1,7 @@
 # Structural Bounds and Mirror-Profile Evidence for the Palindrome Deletion Game
 
+- **Author / Maintainer:** Tyler B. Hughes
+
 Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palindrome deletion game on binary words, proving all 5 of 5 proved main results of the companion preprint (exposed as 62 compared theorems in `Challenge.lean` / `Solution.lean` / `comparator.json`: the 5 headline theorem bundles `paper_thm1_halfWeight` through `paper_prop5_censusAndExamples`, all 56 supporting atomic clauses, and the computable decidability bridge `isWinningBool_eq_true_iff`).
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: <https://mathdiscoveries.org/results/palindrome-game>
@@ -21,6 +23,7 @@ Lean 4 (`v4.35.0`) + Mathlib formalization of the impartial single-letter palind
 4. **Theorem 3 — Shell Lifting and Exponential Lower Bound (5):** `paper_thm3_shell` together with `length7_losing_iff`, `losingCount_seven`, `shell_core_losing`, `losingCount_odd_lower_bound`.
 5. **Proposition 4 — Even-Length Profile Companion (4):** `paper_prop4_evenCompanion` together with `even_companion_losing`, `even_companion_winning`, `even_companion_unconditional_le_16`.
 6. **Proposition 5 — Pure-Kernel Exhaustive Verification (`L ≤ 15`), Exact Census, and Six Worked Positions (30):** `paper_prop5_censusAndExamples` together with `conjecture_exhaustive_le_15`, `losingCount_table_le_15`, `endDiffLosingCount_table_odd_le_15`, `length4_losing_iff`, `w0010001_losing`, `w0010001_profile`, `w0010001_mismatches`, `w0010001_explicit_replies`, `w0000011_winning`, `w0000011_profile`, `w0000011_no_immediate_palindrome`, `w0000011_positions_one_to_five`, `w0000011_middle_move_losing`, `w000011_reply_tree`, `w001100011_winning`, `w001100011_profile`, `w00110011_losing`, `w001100011_unique_winning_move`, `w0010100100001_losing`, `w0010100100001_profile`, `w0010100100001_mismatches`, `w0010010000011_winning`, `w0010010000011_profile`, `w001010000011_losing`, `w0010010000011_unique_winning_move`, `w000100100000101_winning`, `w000100100000101_profile`, `w00010100000101_losing`, `w000100100000101_unique_winning_move`.
+   `w0010001_explicit_replies` and the matching clause of the bundle say that after each of the seven deletions from `0010001` some reply leaves a palindrome. They do not name the replies. The library lemma `w0010001_four_moves` in `PalindromeGame/ExamplesAndCensus.lean` proves a table of specific replies, and it is not one of the 62 compared theorems.
 
 ## Verification Scope and Axiom Discipline
 

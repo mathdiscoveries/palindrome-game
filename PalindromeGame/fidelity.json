@@ -15,7 +15,7 @@
       "The receipt lists 79 definitions across the wider library audit. Its compared surface contains 31, consisting of 28 domain definitions and three decision instances. The requested econ-finance tag is metadata for this binary game.",
       "C58 groups both real limits as part 6. C62 collects the properties specified per example in C29–C57, including all 35 profile values at indices 0 through the respective midpoints. The three uniqueness equivalences distinguish legal result words, allowing distinct indices for a common result.",
       "C21 and C59 reduce the conjecture. C26, C27 and the first two parts of C61 assume only the relevant previous odd case. The global band is left open. The empty open_problems and external_hypotheses arrays follow the brief for the compared claims.",
-      "A separate Python replay covered all 131071 binary words at lengths 0 through 16. It checks finite cases only. The companion preprint, larger sweeps and any publication state are outside this comparison."
+      "A reported external check in Python covered all 131071 binary words at lengths 0 through 16. Its code and output are not supplied here, and it is not part of the Lean evidence. The companion archive at https://mathdiscoveries.org/results/palindrome-game has a separate Python census of all words at lengths 1 through 17. Both check finite cases only. The companion preprint, larger sweeps and any publication state are outside this comparison."
     ]
   },
   "claims": [
@@ -347,7 +347,7 @@
       "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "All 15 equalities are simultaneous, indexed from length 1 through 15. The rendered and replayed counts in order agree, including zeros at 1, 2, 3, 5 and the final 708."
+      "justification": "All 15 equalities are simultaneous, indexed from length 1 through 15. The rendered counts agree in order with the reported external check, including zeros at 1, 2, 3, 5 and the final 708."
     },
     {
       "claim_id": "C31",
@@ -358,7 +358,7 @@
       "nonvacuous_witness": "PalindromeGame.length4_losing_iff_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Exactly length four is required. The losing iff lists both 0011 and 1100. The independent classification over all 16 words found just these two."
+      "justification": "Exactly length four is required. The losing iff lists both 0011 and 1100. The reported external check over all 16 words found just these two."
     },
     {
       "claim_id": "C32",
@@ -369,7 +369,7 @@
       "nonvacuous_witness": "PalindromeGame.w0010001_explicit_replies_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "Every i in 0..6 has a reply j in 0..5 on the shortened word. In order one valid list of j values is 0,0,5,5,5,5,2. The existential depends on i."
+      "justification": "Every i in 0..6 has a reply j in 0..5 on the shortened word. In order one valid list of j values is 0,0,5,5,5,5,2. The existential depends on i. The statement says only that a reply exists and names none. The library lemma PalindromeGame.w0010001_four_moves, which is not a compared theorem, proves a table of specific replies."
     },
     {
       "claim_id": "C33",
@@ -556,7 +556,7 @@
       "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "The unconditional IsLosing assertion uses the core 0010001. It is one of the four losses in the independent length-seven classification."
+      "justification": "The unconditional IsLosing assertion uses the core 0010001. It is one of the four length-seven losing words listed in C22."
     },
     {
       "claim_id": "C50",
@@ -699,7 +699,7 @@
       "nonvacuous_witness": null,
       "fidelity": "exact",
       "counts_as_lean": true,
-      "justification": "The ten groups collect C29–C57 by position. The first four give the band through k=7, all 15 losing and five differing-end counts, and both length-four losses. The six examples include all 35 specified profile values from j=0 through each midpoint, two specified mismatch counts, the replies and three unique-result iff clauses. In group 6, i=3 satisfies i<5 and i<7, giving both the middle equality and DeletesTo of C35. The property list is collective, as specified by those individual clauses. No claim of a unique deletion index or of a winning move from a losing word is made."
+      "justification": "The ten groups collect C29–C57 by position. The first four give the band through k=7, all 15 losing and five differing-end counts, and both length-four losses. The six examples include all 35 specified profile values from j=0 through each midpoint, two specified mismatch counts, the replies and three unique-result iff clauses. For 0010001 the bundle says only that a palindromic reply exists after each deletion. In group 6, i=3 satisfies i<5 and i<7, giving both the middle equality and DeletesTo of C35. The property list is collective, as specified by those individual clauses. No claim of a unique deletion index or of a winning move from a losing word is made."
     }
   ],
   "footgun_signoffs": [
@@ -1096,7 +1096,8 @@
         "w0111011",
         "`w0111011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The seven entries read 0111011 from left to right, with false = 0 and true = 1. This is the complement of the reversal of 0010001, one of the four length-7 losing words in Theorem 3 (C22)."
     },
     {
       "decl": "PalindromeGame.w1101110",
@@ -1113,7 +1114,8 @@
         "w1101110",
         "`w1101110`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The seven entries read 1101110 from left to right, with false = 0 and true = 1. This is the complement of 0010001, one of the four length-7 losing words in Theorem 3 (C22)."
     },
     {
       "decl": "PalindromeGame.w1000100",
@@ -1130,7 +1132,8 @@
         "w1000100",
         "`w1000100`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The seven entries read 1000100 from left to right, with false = 0 and true = 1. This is the reversal of 0010001, one of the four length-7 losing words in Theorem 3 (C22)."
     },
     {
       "decl": "PalindromeGame.w0010001",
@@ -1147,7 +1150,8 @@
         "w0010001",
         "`w0010001`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The seven entries read 0010001 from left to right, with false = 0 and true = 1. This is one of the four length-7 losing words in Theorem 3 (C22) and the first worked position of Proposition 5 (C49)."
     },
     {
       "decl": "PalindromeGame.w1100",
@@ -1164,7 +1168,8 @@
         "w1100",
         "`w1100`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The four entries read 1100 from left to right, with false = 0 and true = 1. This is one of the two length-4 losing words in Proposition 5 (C31)."
     },
     {
       "decl": "PalindromeGame.w0011",
@@ -1181,7 +1186,8 @@
         "w0011",
         "`w0011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The four entries read 0011 from left to right, with false = 0 and true = 1. This is one of the two length-4 losing words in Proposition 5 (C31) and a word reached by the replies in C36."
     },
     {
       "decl": "PalindromeGame.w0000011",
@@ -1198,7 +1204,8 @@
         "w0000011",
         "`w0000011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The seven entries read 0000011 from left to right, with false = 0 and true = 1. This is a winning worked position of Proposition 5 (C33)."
     },
     {
       "decl": "PalindromeGame.DeletesTo",
@@ -1238,7 +1245,8 @@
         "w000011",
         "`w000011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The six entries read 000011 from left to right, with false = 0 and true = 1. This is the losing word left by the middle deletion from 0000011 (C35) and the starting word of the replies in C36."
     },
     {
       "decl": "PalindromeGame.w001100011",
@@ -1255,7 +1263,8 @@
         "w001100011",
         "`w001100011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The nine entries read 001100011 from left to right, with false = 0 and true = 1. This is a winning worked position of Proposition 5 (C37), with its one winning result given in C39."
     },
     {
       "decl": "PalindromeGame.w00110011",
@@ -1272,7 +1281,8 @@
         "w00110011",
         "`w00110011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The eight entries read 00110011 from left to right, with false = 0 and true = 1. This is a losing word (C38) and the only winning result of a deletion from 001100011 (C39)."
     },
     {
       "decl": "PalindromeGame.w0010100100001",
@@ -1289,7 +1299,8 @@
         "w0010100100001",
         "`w0010100100001`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The thirteen entries read 0010100100001 from left to right, with false = 0 and true = 1. This is a losing worked position of Proposition 5 (C40) with four mismatched mirror pairs (C41)."
     },
     {
       "decl": "PalindromeGame.w0010010000011",
@@ -1306,7 +1317,8 @@
         "w0010010000011",
         "`w0010010000011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The thirteen entries read 0010010000011 from left to right, with false = 0 and true = 1. This is a winning worked position of Proposition 5 (C42), with its one winning result given in C44."
     },
     {
       "decl": "PalindromeGame.w001010000011",
@@ -1323,7 +1335,8 @@
         "w001010000011",
         "`w001010000011`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The twelve entries read 001010000011 from left to right, with false = 0 and true = 1. This is a losing word (C43) and the only winning result of a deletion from 0010010000011 (C44)."
     },
     {
       "decl": "PalindromeGame.w000100100000101",
@@ -1340,7 +1353,8 @@
         "w000100100000101",
         "`w000100100000101`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The fifteen entries read 000100100000101 from left to right, with false = 0 and true = 1. This is a winning worked position of Proposition 5 (C45), with its one winning result given in C47."
     },
     {
       "decl": "PalindromeGame.w00010100000101",
@@ -1357,7 +1371,8 @@
         "w00010100000101",
         "`w00010100000101`"
       ],
-      "fidelity": "exact"
+      "fidelity": "exact",
+      "notes": "The fourteen entries read 00010100000101 from left to right, with false = 0 and true = 1. This is a losing word (C46) and the only winning result of a deletion from 000100100000101 (C47)."
     }
   ]
 }

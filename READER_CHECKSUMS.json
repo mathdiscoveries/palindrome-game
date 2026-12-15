@@ -521,15 +521,15 @@
     },
     {
       "path": "PalindromeGame/fidelity.json",
-      "source_sha256": "2141efd2c506b07542a293c063f2a89e61c8bba52b50b0557856e0e5495b1aea",
+      "source_sha256": "d7db676d8a6c8dcaae182d49ca2a232475f3deb54031f501fd881229be2b7ccc",
       "source_lines": 1483,
-      "reader_sha256": "232d0b8c7cc0307bce8e72b25dac4309c496f43b7003103c5284724c3903d39a",
-      "reader_lines": 1363,
+      "reader_sha256": "c9539cb29b5214fc084ac2aec724d61ddc2f0d648a97744eb919602712e089bb",
+      "reader_lines": 1378,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "PalindromeGame/receipt.json",
-      "source_sha256": "fb2906e93488ad50936e68c83829883165e355ed6c72115fd8d6fa94b21c2102",
+      "source_sha256": "abd4ef51921e8e9fa01e7afd9cd517c0af59d2a39cb3c9e9d81e7d4baade428f",
       "source_lines": 3724,
       "reader_sha256": "1c39220be9d5df745b6a1fbc6ec3cbec3eee1216fe3dd924e320fca8e78b5ce0",
       "reader_lines": 3324,
@@ -537,17 +537,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "08d018f3d6cba30d0ff14e3bac0b4bffd4b4b06cb1d2650cf1779a55148ceb59",
-      "source_lines": 57,
-      "reader_sha256": "7414d0e0531f3fd2cb717479f2d20e31138bea86f93b9efcb3fcc0973be38a53",
-      "reader_lines": 59,
+      "source_sha256": "b9cd6629d4d1b549c768ac37f35f1a32d7836bf9b0f09a611195ab8a6c35bca5",
+      "source_lines": 60,
+      "reader_sha256": "036cd74289402afb7da42e139b0991d2e2c9b6f46b148ecd3f69ff1db285ce1a",
+      "reader_lines": 62,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c8e263213add49b63e352de4d7d45e46afa33652a15f6cb02c196f32fbdd0129",
+      "source_sha256": "9c7d7567913b2566930536db128f0c1bad522bed7316a14c19ea611add4d59de",
       "source_lines": 441,
-      "reader_sha256": "20234e6b165e964f97907ef53360ca1ffc363cd90f7b9ed8b00c928c1419b053",
+      "reader_sha256": "768924fe5a54f2afdc31a7436bcfae8af94f97c0be501d80aac4f39dd1d89166",
       "reader_lines": 437,
       "summary": "standalone reader metadata export"
     },

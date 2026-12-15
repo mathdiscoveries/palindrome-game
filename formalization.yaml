@@ -310,7 +310,7 @@ alignment:
       lean: "PalindromeGame.length4_losing_iff"
       module: "Challenge"
       status: proved
-    - source: "Proposition 5(3): worked position 0010001 explicit palindromic replies"
+    - source: "Proposition 5(3): worked position 0010001, a palindromic reply exists after every deletion"
       lean: "PalindromeGame.w0010001_explicit_replies"
       module: "Challenge"
       status: proved
@@ -374,7 +374,7 @@ alignment:
       lean: "PalindromeGame.w000100100000101_unique_winning_move"
       module: "Challenge"
       status: proved
-    - source: "Proposition 5(2): exact differing-end odd losing counts Q(7)..Q(15) = 4, 16, 36, 88, 196"
+    - source: "Proposition 5(2): exact differing-end losing counts Q(7), Q(9), Q(11), Q(13), Q(15) = 4, 16, 36, 88, 196"
       lean: "PalindromeGame.endDiffLosingCount_table_odd_le_15"
       module: "Challenge"
       status: proved
@@ -430,7 +430,7 @@ alignment:
       lean: "PalindromeGame.paper_prop4_evenCompanion"
       module: "Challenge"
       status: proved
-    - source: "Proposition 5 headline bundle: exhaustive L <= 15 verification, P(1..15), Q(7..15), length-4 losing set, and all six worked positions"
+    - source: "Proposition 5 headline bundle: exhaustive L <= 15 verification, P(1)..P(15), Q(7), Q(9), Q(11), Q(13), Q(15), length-4 losing set, and all six worked positions"
       lean: "PalindromeGame.paper_prop5_censusAndExamples"
       module: "Challenge"
       status: proved
