@@ -404,13 +404,16 @@ theorem w0010001_profile :
 theorem w0010001_mismatches : mirrorMismatches w0010001 = 2 := by
   decide
 
-/-- Explicit 4-row hand table for `0010001`: every single-letter deletion yields one of four
-words (`010001`, `000001`, `001001`, `001000`), and each has a 1-move reply leaving a
-palindrome (`10001`, `00000`, `00100`, `00000`). -/
+/-- Worked position `0010001` (Proposition 5(3)): after each of the seven single-letter
+deletions, some single-letter deletion leaves a palindrome. This states existence only; the
+specific replies are checked separately by `w0010001_four_moves`. -/
 theorem w0010001_explicit_replies :
     (∀ i < 7, ∃ j < 6, IsPalindrome ((w0010001.eraseIdx i).eraseIdx j)) := by
   decide
 
+/- Explicit replies for `0010001`: the seven single-letter deletions give four distinct words
+(`010001`, `000001`, `001001`, `001000`), and one further deletion leaves the palindrome
+`10001`, `00000`, `00100` or `00000` respectively. -/
 theorem w0010001_four_moves :
     w0010001.eraseIdx 0 = [false, true, false, false, false, true] ∧
     w0010001.eraseIdx 1 = [false, true, false, false, false, true] ∧

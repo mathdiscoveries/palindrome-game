@@ -12,8 +12,8 @@ import Mathlib.Tactic
 /-!
 # Pure-Kernel Bitmask DP Engine and SWAR Popcount Verifier
 
-Provides an `O(L^2)` GMP-bitmask dynamic programming solver (`gameState L`) and
-profile-band automaton (`outOfBandMask L`) together with an `O(L)` SWAR bit-population counter
+Provides a GMP-bitmask dynamic programming solver (`gameState L`) and
+profile-band automaton (`outOfBandMask L`) together with a SWAR bit-population counter
 (`swarPopcount L`), ALL proved 100% sound and complete against the faithful `List Bool` game
 definitions (`IsPalindrome`, `IsWinning`, `IsLosing`, `profileDiff`, `losingCount`).
 
@@ -196,7 +196,7 @@ theorem wordToBits_eraseIdx {w : List Bool} {i : ℕ} (hi : i < w.length) :
       have h2 : ¬ (k + 1 < w.length) := by omega
       simp only [h1, h2, ↓reduceDIte]
 
-/-! ### Fast `O(r)` periodic bitmask builder `repDoub` -/
+/-! ### Periodic bitmask builder `repDoub` -/
 
 /-- Mask of `n` low `1`-bits: `2^n - 1`. -/
 def onesMask (n : ℕ) : ℕ :=
@@ -432,7 +432,7 @@ theorem testBit_palMask (L x : ℕ) (hx : x < 2 ^ L) :
         bitsToWord_getElem L x i h1, bitsToWord_getElem L x (L - 1 - i) h2] at heq
     exact Option.some.inj heq
 
-/-! ### Top-down `O(L)` bit-spreading and `insertBitMask` -/
+/-! ### Top-down bit-spreading and `insertBitMask` -/
 
 /-- Spread `2^(r+k)` chunks of width `W` from stride `2 * W * 2^k` to stride `2 * W` in `k`
 bitwise passes. -/
@@ -778,7 +778,7 @@ def nextGameState (L : ℕ) (st : ℕ × ℕ × ℕ) : ℕ × ℕ × ℕ :=
   (p, w, l)
 
 /-- Exact bitmask DP computing `(palMask L, winMask L, loseMask L)` for all `2^L` words of
-length `L` in `O(L^3)` total GMP bitwise operations. -/
+length `L`. -/
 def gameState : ℕ → ℕ × ℕ × ℕ
   | 0 => (1, 0, 0)
   | L + 1 => nextGameState L (gameState L)
@@ -1032,7 +1032,7 @@ theorem conjectureAt_of_mask_disjoint (k : ℕ)
   rw [hbw] at hbit0
   exact hbit0 j hj
 
-/-! ### Exact `O(L)` SWAR bit-population counter for `losingCount L` -/
+/-! ### Exact SWAR bit-population counter for `losingCount L` -/
 
 /-- One SWAR reduction step combining adjacent `2^s`-bit fields into `2^(s+1)`-bit sums. -/
 def swarStep (L s M : ℕ) : ℕ :=

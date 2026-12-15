@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "PalindromeGame",
   "spec_module": "Challenge",
-  "sources_sha256": "652961a822f1d66192b168ea144e2361a953ebc8190bb0e9c8d453714a67ebf3",
+  "sources_sha256": "f6cfe0569f7ec66ac0d24d9ee3cd389e97cad3d06d35ebad2eb777c5624e0179",
   "external_hypotheses": [],
   "open_problems": [],
   "verdict": "PASS",
@@ -1374,5 +1374,6 @@
       "fidelity": "exact",
       "notes": "The fourteen entries read 00010100000101 from left to right, with false = 0 and true = 1. This is a losing word (C46) and the only winning result of a deletion from 000100100000101 (C47)."
     }
-  ]
+  ],
+  "shipped_source_files": 12
 }
