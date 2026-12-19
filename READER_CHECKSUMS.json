@@ -696,16 +696,16 @@
     },
     {
       "path": "PalindromeGame/fidelity.json",
-      "source_sha256": "d7db676d8a6c8dcaae182d49ca2a232475f3deb54031f501fd881229be2b7ccc",
-      "source_lines": 1483,
-      "reader_sha256": "376fb50e2218e8a8370f4584bb4a040ab65554ca6a795db4887782e4c3d29566",
-      "reader_lines": 1379,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "6eb26c2c568bd8a4b64cc0ac2010b0afa4f507aa768fb7e424c3ca477d8f57d6",
+      "source_lines": 959,
+      "reader_sha256": "7db3e2d3a6c0affabe8eec29e904fd933925edd58e85ba3ba3c562c363237878",
+      "reader_lines": 864,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "PalindromeGame/receipt.json",
-      "source_sha256": "3215273c0e8d533c08a37a166ea616dc3e1fa55c8374fd638fb893b2b9f0b8a5",
-      "source_lines": 3747,
+      "source_sha256": "b1c7ca5714484e3f9f66577d57d5290961134a50838453406ad6924e1e65c039",
+      "source_lines": 3749,
       "reader_sha256": "58b961a2ccdc14ea42631cfe70bc3ebfcde3f5a0beacebde6c425aa1d710bdde",
       "reader_lines": 3324,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
