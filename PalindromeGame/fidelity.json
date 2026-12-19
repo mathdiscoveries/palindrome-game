@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "PalindromeGame",
   "spec_module": "Challenge",
-  "sources_sha256": "f6cfe0569f7ec66ac0d24d9ee3cd389e97cad3d06d35ebad2eb777c5624e0179",
+  "sources_sha256": "52a13e8a59f670bf584b568a0afb98ef4eef427843bcef5744f582ae472ce08d",
   "external_hypotheses": [],
   "open_problems": [],
   "verdict": "PASS",

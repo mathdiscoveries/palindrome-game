@@ -301,7 +301,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "PalindromeGame/Sanity.lean",
   "source_files": 12,
-  "sources_sha256": "f6cfe0569f7ec66ac0d24d9ee3cd389e97cad3d06d35ebad2eb777c5624e0179",
+  "sources_sha256": "52a13e8a59f670bf584b568a0afb98ef4eef427843bcef5744f582ae472ce08d",
   "per_file_sha256": {
     "PalindromeGame.lean": "a68645d20be595469351fffef4e7cd57e9266f4719aacbb5121cbd35724601b3",
     "PalindromeGame/BitmaskEngine.lean": "bff10bc3d4170960536b3cfc8aaad8f0f7df9048081325c6a760af8d27c9140a",
@@ -310,7 +310,7 @@
     "PalindromeGame/EvenCompanion.lean": "2a50849b9aaa155f331d083a8581c1e8e6e351bf0800dc2a3c82450e01295c20",
     "PalindromeGame/ExamplesAndCensus.lean": "ec98c7a16920045f68fa521c8f5bf7847eb027b2a172bf26c7aa01a00f8ab699",
     "PalindromeGame/HalfWeight.lean": "afbac51a6f637dab91d6985c0638b0bf31e17d581f2d0a025be0ad09f2dac4c1",
-    "PalindromeGame/PaperDraft2.lean": "b92109634332ccd21dfda0e66d225635cdf781ef09815d375aad171986e0b34d",
+    "PalindromeGame/PaperDraft2.lean": "27be348208c8080b64d21c0b03c4235ba5417d56d1b3e2ba69ac26fc46e30014",
     "PalindromeGame/Sanity.lean": "91db03da434a73d53ab8a8be8dc6d406015407cb0416cd70e0b6ef828df02bdd",
     "PalindromeGame/StripAndShell.lean": "7d257a103af8cdb8cdb4f195eced66e08f7254f30f8ad894959f7b36d307c89d",
     "PalindromeGame/Verify.lean": "9923b752ff0d72bbeb72ee33ede6377e1c1f7984437e5a2e68dbb99fe1ffdf8c",

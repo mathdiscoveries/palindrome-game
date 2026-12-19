@@ -214,11 +214,16 @@ and Worked Examples):**
    binary words with `k ≤ 7`);
 2. Exact losing counts `P(1)..P(15) = 0, 0, 0, 2, 0, 22, 4, 122, 24, 606, 84, 2854, 256, 12810,
    708` (across all `65,534` words of lengths `1 ≤ L ≤ 15`), exact differing-end odd counts
-   `Q(7)..Q(15) = 4, 16, 36, 88, 196`, and exact losing sets at `L = 4` (`{0011, 1100}`) and
-   `L = 7` (`C_7`);
-3. All six worked positions (`0010001`, `0000011`/`000011`, `001100011`/`00110011`,
+   `Q(7)..Q(15) = 4, 16, 36, 88, 196`, and the exact losing set at `L = 4` (`{0011, 1100}`).
+   The exact losing set at `L = 7` (`C_7`) is not part of this bundle; the separately compared
+   theorem `length7_losing_iff` proves it;
+3. Six worked positions (`0010001`, `0000011`/`000011`, `001100011`/`00110011`,
    `0010100100001`, `0010010000011`/`001010000011`, and `000100100000101`/`00010100000101`)
-   with exact profiles, mismatch counts, explicit reply tables, and unique winning moves. -/
+   with their win/loss values and the exact profile of the first word in each, mismatch counts
+   for `0010001` and `0010100100001`, a reply tree for `000011`, and unique winning moves for
+   `001100011`, `0010010000011` and `000100100000101`. For `0010001` the bundle proves only that
+   some reply leaves a palindrome after each of the seven deletions. It does not name the
+   replies; the library lemma `w0010001_four_moves`, which is not a compared theorem, does. -/
 theorem paper_prop5_censusAndExamples :
     (∀ k ≤ 7, PalindromeProfileConjectureAt k) ∧
     (losingCount 1 = 0 ∧ losingCount 2 = 0 ∧ losingCount 3 = 0 ∧
