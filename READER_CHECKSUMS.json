@@ -696,15 +696,15 @@
     },
     {
       "path": "PalindromeGame/fidelity.json",
-      "source_sha256": "6eb26c2c568bd8a4b64cc0ac2010b0afa4f507aa768fb7e424c3ca477d8f57d6",
+      "source_sha256": "4d1df23f3be70eea306acf7915512987d17c4281827dea4670fb129f81e71970",
       "source_lines": 959,
-      "reader_sha256": "7db3e2d3a6c0affabe8eec29e904fd933925edd58e85ba3ba3c562c363237878",
+      "reader_sha256": "7f7d10b1d00eecadde4fa4e8aa9d08f4090706b0569e8edfa2b85b5b2a40e7db",
       "reader_lines": 864,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "PalindromeGame/receipt.json",
-      "source_sha256": "b1c7ca5714484e3f9f66577d57d5290961134a50838453406ad6924e1e65c039",
+      "source_sha256": "83da7df4f7038850310ab1c4aac6973c35fa22680717547096013a4c4d512b1a",
       "source_lines": 3749,
       "reader_sha256": "58b961a2ccdc14ea42631cfe70bc3ebfcde3f5a0beacebde6c425aa1d710bdde",
       "reader_lines": 3324,

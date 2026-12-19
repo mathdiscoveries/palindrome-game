@@ -15,7 +15,7 @@
       "Conjecture 6 remains open. The odd band is proved through length 15. The general even companion uses the local preceding band and its losing criterion is unconditional through length 16.",
       "C59 includes the minimal-counterexample implication without asserting existence.",
       "C32 gives existence of replies. C39, C44 and C47 single out successor words even when several indices produce them.",
-      "The audit uses supplied kernel evidence and independent finite checks. No new Lean build or Palomar comparison was run."
+      "Kernel status and axiom results come solely from the shipped receipt.json and axiom outputs. No new Lean build or Palomar Comparator run was executed."
     ]
   },
   "claims": [
