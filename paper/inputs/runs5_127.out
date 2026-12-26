@@ -1,0 +1,130 @@
+L=2 R<=5 words=4 N=2
+L=3 R<=5 words=8 P=0 enddiff=0 viol=0 dk!=0=0 max|d_j|=0 byruns:
+L=4 R<=5 words=16 N=10
+L=5 R<=5 words=32 P=0 enddiff=0 viol=0 dk!=0=0 max|d_j|=0 byruns:
+L=6 R<=5 words=62 N=32
+L=7 R<=5 words=114 P=4 enddiff=4 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:4
+L=8 R<=5 words=198 N=84
+L=9 R<=5 words=326 P=16 enddiff=8 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:8 5:8
+L=10 R<=5 words=512 N=176
+L=11 R<=5 words=772 P=36 enddiff=12 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:12 5:24
+L=12 R<=5 words=1124 N=308
+L=13 R<=5 words=1588 P=64 enddiff=16 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:16 5:48
+L=14 R<=5 words=2186 N=480
+L=15 R<=5 words=2942 P=100 enddiff=20 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:20 5:80
+L=16 R<=5 words=3882 N=692
+L=17 R<=5 words=5034 P=144 enddiff=24 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:24 5:120
+L=18 R<=5 words=6428 N=944
+L=19 R<=5 words=8096 P=196 enddiff=28 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:28 5:168
+L=20 R<=5 words=10072 N=1236
+L=21 R<=5 words=12392 P=256 enddiff=32 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:32 5:224
+L=22 R<=5 words=15094 N=1568
+L=23 R<=5 words=18218 P=324 enddiff=36 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:36 5:288
+L=24 R<=5 words=21806 N=1940
+L=25 R<=5 words=25902 P=400 enddiff=40 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:40 5:360
+L=26 R<=5 words=30552 N=2352
+L=27 R<=5 words=35804 P=484 enddiff=44 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:44 5:440
+L=28 R<=5 words=41708 N=2804
+L=29 R<=5 words=48316 P=576 enddiff=48 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:48 5:528
+L=30 R<=5 words=55682 N=3296
+L=31 R<=5 words=63862 P=676 enddiff=52 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:52 5:624
+L=32 R<=5 words=72914 N=3828
+L=33 R<=5 words=82898 P=784 enddiff=56 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:56 5:728
+L=34 R<=5 words=93876 N=4400
+L=35 R<=5 words=105912 P=900 enddiff=60 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:60 5:840
+L=36 R<=5 words=119072 N=5012
+L=37 R<=5 words=133424 P=1024 enddiff=64 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:64 5:960
+L=38 R<=5 words=149038 N=5664
+L=39 R<=5 words=165986 P=1156 enddiff=68 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:68 5:1088
+L=40 R<=5 words=184342 N=6356
+L=41 R<=5 words=204182 P=1296 enddiff=72 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:72 5:1224
+L=42 R<=5 words=225584 N=7088
+L=43 R<=5 words=248628 P=1444 enddiff=76 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:76 5:1368
+L=44 R<=5 words=273396 N=7860
+L=45 R<=5 words=299972 P=1600 enddiff=80 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:80 5:1520
+L=46 R<=5 words=328442 N=8672
+L=47 R<=5 words=358894 P=1764 enddiff=84 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:84 5:1680
+L=48 R<=5 words=391418 N=9524
+L=49 R<=5 words=426106 P=1936 enddiff=88 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:88 5:1848
+L=50 R<=5 words=463052 N=10416
+L=51 R<=5 words=502352 P=2116 enddiff=92 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:92 5:2024
+L=52 R<=5 words=544104 N=11348
+L=53 R<=5 words=588408 P=2304 enddiff=96 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:96 5:2208
+L=54 R<=5 words=635366 N=12320
+L=55 R<=5 words=685082 P=2500 enddiff=100 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:100 5:2400
+L=56 R<=5 words=737662 N=13332
+L=57 R<=5 words=793214 P=2704 enddiff=104 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:104 5:2600
+L=58 R<=5 words=851848 N=14384
+L=59 R<=5 words=913676 P=2916 enddiff=108 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:108 5:2808
+L=60 R<=5 words=978812 N=15476
+L=61 R<=5 words=1047372 P=3136 enddiff=112 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:112 5:3024
+L=62 R<=5 words=1119474 N=16608
+L=63 R<=5 words=1195238 P=3364 enddiff=116 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:116 5:3248
+L=64 R<=5 words=1274786 N=17780
+L=65 R<=5 words=1358242 P=3600 enddiff=120 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:120 5:3480
+L=66 R<=5 words=1445732 N=18992
+L=67 R<=5 words=1537384 P=3844 enddiff=124 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:124 5:3720
+L=68 R<=5 words=1633328 N=20244
+L=69 R<=5 words=1733696 P=4096 enddiff=128 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:128 5:3968
+L=70 R<=5 words=1838622 N=21536
+L=71 R<=5 words=1948242 P=4356 enddiff=132 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:132 5:4224
+L=72 R<=5 words=2062694 N=22868
+L=73 R<=5 words=2182118 P=4624 enddiff=136 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:136 5:4488
+L=74 R<=5 words=2306656 N=24240
+L=75 R<=5 words=2436452 P=4900 enddiff=140 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:140 5:4760
+L=76 R<=5 words=2571652 N=25652
+L=77 R<=5 words=2712404 P=5184 enddiff=144 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:144 5:5040
+L=78 R<=5 words=2858858 N=27104
+L=79 R<=5 words=3011166 P=5476 enddiff=148 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:148 5:5328
+L=80 R<=5 words=3169482 N=28596
+L=81 R<=5 words=3333962 P=5776 enddiff=152 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:152 5:5624
+L=82 R<=5 words=3504764 N=30128
+L=83 R<=5 words=3682048 P=6084 enddiff=156 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:156 5:5928
+L=84 R<=5 words=3865976 N=31700
+L=85 R<=5 words=4056712 P=6400 enddiff=160 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:160 5:6240
+L=86 R<=5 words=4254422 N=33312
+L=87 R<=5 words=4459274 P=6724 enddiff=164 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:164 5:6560
+L=88 R<=5 words=4671438 N=34964
+L=89 R<=5 words=4891086 P=7056 enddiff=168 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:168 5:6888
+L=90 R<=5 words=5118392 N=36656
+L=91 R<=5 words=5353532 P=7396 enddiff=172 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:172 5:7224
+L=92 R<=5 words=5596684 N=38388
+L=93 R<=5 words=5848028 P=7744 enddiff=176 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:176 5:7568
+L=94 R<=5 words=6107746 N=40160
+L=95 R<=5 words=6376022 P=8100 enddiff=180 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:180 5:7920
+L=96 R<=5 words=6653042 N=41972
+L=97 R<=5 words=6938994 P=8464 enddiff=184 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:184 5:8280
+L=98 R<=5 words=7234068 N=43824
+L=99 R<=5 words=7538456 P=8836 enddiff=188 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:188 5:8648
+L=100 R<=5 words=7852352 N=45716
+L=101 R<=5 words=8175952 P=9216 enddiff=192 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:192 5:9024
+L=102 R<=5 words=8509454 N=47648
+L=103 R<=5 words=8853058 P=9604 enddiff=196 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:196 5:9408
+L=104 R<=5 words=9206966 N=49620
+L=105 R<=5 words=9571382 P=10000 enddiff=200 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:200 5:9800
+L=106 R<=5 words=9946512 N=51632
+L=107 R<=5 words=10332564 P=10404 enddiff=204 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:204 5:10200
+L=108 R<=5 words=10729748 N=53684
+L=109 R<=5 words=11138276 P=10816 enddiff=208 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:208 5:10608
+L=110 R<=5 words=11558362 N=55776
+L=111 R<=5 words=11990222 P=11236 enddiff=212 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:212 5:11024
+L=112 R<=5 words=12434074 N=57908
+L=113 R<=5 words=12890138 P=11664 enddiff=216 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:216 5:11448
+L=114 R<=5 words=13358636 N=60080
+L=115 R<=5 words=13839792 P=12100 enddiff=220 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:220 5:11880
+L=116 R<=5 words=14333832 N=62292
+L=117 R<=5 words=14840984 P=12544 enddiff=224 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:224 5:12320
+L=118 R<=5 words=15361478 N=64544
+L=119 R<=5 words=15895546 P=12996 enddiff=228 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:228 5:12768
+L=120 R<=5 words=16443422 N=66836
+L=121 R<=5 words=17005342 P=13456 enddiff=232 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:232 5:13224
+L=122 R<=5 words=17581544 N=69168
+L=123 R<=5 words=18172268 P=13924 enddiff=236 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:236 5:13688
+L=124 R<=5 words=18777756 N=71540
+L=125 R<=5 words=19398252 P=14400 enddiff=240 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:240 5:14160
+L=126 R<=5 words=20034002 N=73952
+L=127 R<=5 words=20685254 P=14884 enddiff=244 viol=0 dk!=0=0 max|d_j|=1 byruns: 4:244 5:14640
+
+real	7m1.721s
+user	0m53.302s
+sys	0m0.682s

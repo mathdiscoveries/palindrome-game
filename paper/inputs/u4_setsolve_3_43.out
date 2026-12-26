@@ -1,0 +1,254 @@
+Sun Nov 22 11:41:49 UTC 2026
+setsolve L0=3 L1=43 balanced_only=0 H=2 slice=0/1
+  build n=2: G_c=1 (P_c=0 pal_c=1) insertions=2 unique canonical N=1 Ibits=0 Rbits=1 passes=1
+n=2 even: N=2 (canonical 1) candidates=2 lookups=2
+  N profile (min,max): (-1,0):1 (0,1):1
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=3 odd: P=0 (canonical 0, found with repeats 0) boundary(-1,1)=0
+  P profile (min,max):
+  mismatched pairs m:
+  P by min(ones,zeros):
+  P by number of runs:
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=1 MiB
+  build n=4: G_c=2 (P_c=0 pal_c=2) insertions=8 unique canonical N=3 Ibits=1 Rbits=2 passes=2
+n=4 even: N=10 (canonical 3) candidates=6 lookups=10
+  N profile (min,max): (-1,0):5 (0,1):5
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=5 odd: P=0 (canonical 0, found with repeats 0) boundary(-1,1)=0
+  P profile (min,max):
+  mismatched pairs m:
+  P by min(ones,zeros):
+  P by number of runs:
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=1 MiB
+  build n=6: G_c=4 (P_c=0 pal_c=4) insertions=24 unique canonical N=9 Ibits=2 Rbits=3 passes=2
+n=6 even: N=34 (canonical 9) candidates=18 lookups=31
+  N profile (min,max): (-1,0):17 (0,1):17
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=7 odd: P=4 (canonical 1, found with repeats 1) boundary(-1,1)=0
+  P profile (min,max): (-1,0):2 (0,1):2
+  mismatched pairs m: 2:4
+  P by min(ones,zeros): 2:4
+  P by number of runs: 4:4
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=1 MiB
+  build n=8: G_c=9 (P_c=1 pal_c=8) insertions=73 unique canonical N=30 Ibits=4 Rbits=3 passes=2
+n=8 even: N=118 (canonical 30) candidates=60 lookups=113
+  N profile (min,max): (-2,0):2 (-1,0):53 (-1,1):8 (0,1):53 (0,2):2
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=9 odd: P=24 (canonical 6, found with repeats 6) boundary(-1,1)=0
+  P profile (min,max): (-1,0):12 (0,1):12
+  mismatched pairs m: 2:24
+  P by min(ones,zeros): 2:12 3:8 4:4
+  P by number of runs: 4:8 5:8 6:8
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=10: G_c=22 (P_c=6 pal_c=16) insertions=226 unique canonical N=97 Ibits=5 Rbits=4 passes=2
+n=10 even: N=386 (canonical 97) candidates=194 lookups=393
+  N profile (min,max): (-2,0):12 (-1,0):155 (-1,1):52 (0,1):155 (0,2):12
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=11 odd: P=84 (canonical 21, found with repeats 21) boundary(-1,1)=0
+  P profile (min,max): (-1,0):42 (0,1):42
+  mismatched pairs m: 2:80 4:4
+  P by min(ones,zeros): 2:24 3:20 4:28 5:12
+  P by number of runs: 4:12 5:24 6:12 7:24 8:12
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=12: G_c=53 (P_c=21 pal_c=32) insertions=657 unique canonical N=295 Ibits=7 Rbits=4 passes=2
+n=12 even: N=1178 (canonical 295) candidates=590 lookups=1270
+  N profile (min,max): (-2,0):48 (-1,0):433 (-1,1):216 (0,1):433 (0,2):48
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=13 odd: P=256 (canonical 64, found with repeats 64) boundary(-1,1)=12
+  P profile (min,max): (-1,0):122 (-1,1):12 (0,1):122
+  mismatched pairs m: 2:216 4:40
+  P by min(ones,zeros): 2:40 3:36 4:92 5:48 6:40
+  P by number of runs: 4:16 5:48 6:16 7:72 8:40 9:48 10:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=14: G_c=128 (P_c=64 pal_c=64) insertions=1856 unique canonical N=862 Ibits=8 Rbits=5 passes=2
+n=14 even: N=3446 (canonical 862) candidates=1724 lookups=3740
+  N profile (min,max): (-2,0):160 (-2,1):4 (-1,0):1171 (-1,1):776 (-1,2):4 (0,1):1171 (0,2):160
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=15 odd: P=708 (canonical 177, found with repeats 177) boundary(-1,1)=68
+  P profile (min,max): (-1,0):320 (-1,1):68 (0,1):320
+  mismatched pairs m: 2:528 4:180
+  P by min(ones,zeros): 2:60 3:56 4:224 5:132 6:148 7:88
+  P by number of runs: 4:20 5:80 6:20 7:152 8:92 9:200 10:48 11:80 12:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=16: G_c=305 (P_c=177 pal_c=128) insertions=5057 unique canonical N=2418 Ibits=10 Rbits=5 passes=2
+n=16 even: N=9670 (canonical 2418) candidates=4836 lookups=10603
+  N profile (min,max): (-2,0):492 (-2,1):30 (-1,0):3077 (-1,1):2472 (-1,2):30 (0,1):3077 (0,2):492
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=17 odd: P=1848 (canonical 462, found with repeats 462) boundary(-1,1)=264
+  P profile (min,max): (-1,0):792 (-1,1):264 (0,1):792
+  mismatched pairs m: 2:1212 4:620 6:16
+  P by min(ones,zeros): 2:84 3:80 4:460 5:312 6:440 7:236 8:236
+  P by number of runs: 4:24 5:120 6:24 7:272 8:180 9:536 10:124 11:376 12:64 13:112 14:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=18: G_c=718 (P_c=462 pal_c=256) insertions=13386 unique canonical N=6547 Ibits=11 Rbits=6 passes=2
+n=18 even: N=26186 (canonical 6547) candidates=13094 lookups=28592
+  N profile (min,max): (-2,0):1438 (-2,1):132 (-1,0):7873 (-1,1):7300 (-1,2):132 (0,1):7873 (0,2):1438
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=19 odd: P=4616 (canonical 1154, found with repeats 1154) boundary(-1,1)=852
+  P profile (min,max): (-1,0):1882 (-1,1):852 (0,1):1882
+  mismatched pairs m: 2:2660 4:1836 6:120
+  P by min(ones,zeros): 2:112 3:108 4:836 5:624 6:1152 7:620 8:692 9:472
+  P by number of runs: 4:28 5:168 6:28 7:440 8:300 9:1168 10:248 11:1160 12:236 13:616 14:64 15:144 16:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=20: G_c=1666 (P_c=1154 pal_c=512) insertions=34474 unique canonical N=17196 Ibits=13 Rbits=6 passes=2
+n=20 even: N=68782 (canonical 17196) candidates=34392 lookups=74232
+  N profile (min,max): (-2,0):4020 (-2,1):482 (-1,0):19685 (-1,1):20408 (-1,2):482 (0,1):19685 (0,2):4020
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=21 odd: P=11128 (canonical 2782, found with repeats 2782) boundary(-1,1)=2468
+  P profile (min,max): (-1,0):4330 (-1,1):2468 (0,1):4330
+  mismatched pairs m: 2:5668 4:4860 6:600
+  P by min(ones,zeros): 2:144 3:140 4:1388 5:1104 6:2624 7:1540 8:1916 9:1108 10:1164
+  P by number of runs: 4:32 5:224 6:32 7:664 8:452 9:2208 10:412 11:2824 12:628 13:2248 14:260 15:888 16:64 17:176 18:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=22: G_c=3806 (P_c=2782 pal_c=1024) insertions=86514 unique canonical N=43950 Ibits=14 Rbits=7 passes=2
+n=22 even: N=175798 (canonical 43950) candidates=87900 lookups=186381
+  N profile (min,max): (-2,0):10802 (-2,1):1556 (-1,0):48287 (-1,1):54508 (-1,2):1556 (0,1):48287 (0,2):10802
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=23 odd: P=26060 (canonical 6515, found with repeats 6515) boundary(-1,1)=6644
+  P profile (min,max): (-1,0):9708 (-1,1):6644 (0,1):9708
+  mismatched pairs m: 2:11840 4:11920 6:2276 8:24
+  P by min(ones,zeros): 2:180 3:176 4:2164 5:1800 6:5352 7:3428 8:4872 9:2720 10:3096 11:2272
+  P by number of runs: 4:36 5:288 6:36 7:952 8:648 9:3776 10:636 11:5856 12:1356 13:6328 14:732 15:3656 16:280 17:1192 18:64 19:208 20:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=2 MiB
+  build n=24: G_c=8563 (P_c=6515 pal_c=2048) insertions=212027 unique canonical N=109647 Ibits=15 Rbits=8 passes=2
+n=24 even: N=438586 (canonical 109647) candidates=219294 lookups=455864
+  N profile (min,max): (-2,0):28094 (-2,1):4638 (-1,0):116439 (-1,1):140244 (-1,2):4638 (0,1):116439 (0,2):28094
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=25 odd: P=59488 (canonical 14872, found with repeats 14872) boundary(-1,1)=16880
+  P profile (min,max): (-1,0):21304 (-1,1):16880 (0,1):21304
+  mismatched pairs m: 2:24396 4:27688 6:7212 8:192
+  P by min(ones,zeros): 2:220 3:216 4:3224 5:2760 6:10044 7:6888 8:11264 9:6456 10:8040 11:5008 12:5368
+  P by number of runs: 4:40 5:360 6:40 7:1312 8:900 9:6024 10:920 11:10904 12:2588 13:14896 14:1644 15:11448 16:900 17:5408 18:256 19:1528 20:64 21:240 22:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=3 MiB
+  build n=26: G_c=18968 (P_c=14872 pal_c=4096) insertions=508040 unique canonical N=267478 Ibits=16 Rbits=9 passes=2
+n=26 even: N=1069910 (canonical 267478) candidates=534956 lookups=1088213
+  N profile (min,max): (-2,0):71112 (-2,1):12978 (-1,0):276395 (-1,1):348940 (-1,2):12978 (0,1):276395 (0,2):71112
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=27 odd: P=132912 (canonical 33228, found with repeats 33228) boundary(-1,1)=41000
+  P profile (min,max): (-1,0):45956 (-1,1):41000 (0,1):45956
+  mismatched pairs m: 2:49800 4:61808 6:20348 8:956
+  P by min(ones,zeros): 2:264 3:260 4:4628 5:4052 6:17696 7:12788 8:23940 9:14344 10:19604 11:11536 12:13424 13:10376
+  P by number of runs: 4:44 5:440 6:44 7:1752 8:1208 9:9136 10:1284 11:18768 12:4556 13:30976 14:3248 15:29632 16:2372 17:18656 18:848 19:7448 20:252 21:1896 22:64 23:272 24:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.0s sort+check=0.0s  peak_rss=4 MiB
+  build n=28: G_c=41420 (P_c=33228 pal_c=8192) insertions=1192988 unique canonical N=639649 Ibits=18 Rbits=9 passes=2
+n=28 even: N=2558594 (canonical 639649) candidates=1279298 lookups=2544702
+  N profile (min,max): (-2,0):175812 (-2,1):34424 (-1,0):646923 (-1,1):844276 (-1,2):34424 (0,1):646923 (0,2):175812
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=29 odd: P=291560 (canonical 72890, found with repeats 72890) boundary(-1,1)=96112
+  P profile (min,max): (-1,0):97724 (-1,1):96112 (0,1):97724
+  mismatched pairs m: 2:100992 4:133976 6:52796 8:3792 10:4
+  P by min(ones,zeros): 2:312 3:308 4:6444 5:5736 6:29640 7:22340 8:47508 9:29748 10:44516 11:26180 12:33100 13:21928 14:23800
+  P by number of runs: 4:48 5:528 6:48 7:2280 8:1580 9:13304 10:1720 11:30472 12:7548 13:58856 14:5860 15:67104 16:5464 17:53032 18:2308 19:27800 20:828 21:9848 22:252 23:2296 24:64 25:304 26:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.0s scan=0.1s sort+check=0.0s  peak_rss=9 MiB
+  build n=30: G_c=89274 (P_c=72890 pal_c=16384) insertions=2751110 unique canonical N=1502603 Ibits=19 Rbits=10 passes=2
+n=30 even: N=6010410 (canonical 1502603) candidates=3005206 lookups=5845052
+  N profile (min,max): (-2,0):425762 (-2,1):87256 (-1,0):1494951 (-1,1):1994472 (-1,2):87256 (0,1):1494951 (0,2):425762
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=31 odd: P=629628 (canonical 157407, found with repeats 157407) boundary(-1,1)=218924
+  P profile (min,max): (-1,0):205352 (-1,1):218924 (0,1):205352
+  mismatched pairs m: 2:203892 4:284160 6:128712 8:12800 10:64
+  P by min(ones,zeros): 2:364 3:360 4:8744 5:7888 6:47544 7:37120 8:89284 9:58028 10:94660 11:56896 12:77916 13:48180 14:56916 15:45728
+  P by number of runs: 4:52 5:624 6:52 7:2904 8:2020 9:18744 10:2244 11:47216 12:11828 13:104424 14:9884 15:137680 16:11556 17:131064 18:5400 19:85448 20:2316 21:39304 22:824 23:12648 24:252 25:2728 26:64 27:336 28:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.1s scan=0.2s sort+check=0.0s  peak_rss=17 MiB
+  build n=32: G_c=190175 (P_c=157407 pal_c=32768) insertions=6243007 unique canonical N=3474019 Ibits=20 Rbits=11 passes=2
+n=32 even: N=13896074 (canonical 3474019) candidates=6948038 lookups=13220202
+  N profile (min,max): (-2,0):1012306 (-2,1):213424 (-1,0):3414699 (-1,1):4615216 (-1,2):213424 (0,1):3414699 (0,2):1012306
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=33 odd: P=1341836 (canonical 335459, found with repeats 335459) boundary(-1,1)=487104
+  P profile (min,max): (-1,0):427366 (-1,1):487104 (0,1):427366
+  mismatched pairs m: 2:410372 4:593024 6:299444 8:38552 10:444
+  P by min(ones,zeros): 2:420 3:416 4:11608 5:10580 6:73588 7:59112 8:160300 9:107604 10:190332 11:117484 12:173544 13:105376 14:134904 15:93924 16:102644
+  P by number of runs: 4:56 5:728 6:56 7:3632 8:2536 9:25688 10:2852 11:70448 12:17844 13:175296 14:15728 15:261872 16:22772 17:291856 18:11600 19:227312 20:5728 21:129384 22:2252 23:53600 24:824 25:15880 26:252 27:3192 28:64 29:368 30:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.3s scan=0.4s sort+check=0.0s  peak_rss=37 MiB
+  build n=34: G_c=400995 (P_c=335459 pal_c=65536) insertions=13969289 unique canonical N=7919757 Ibits=21 Rbits=12 passes=2
+n=34 even: N=31679026 (canonical 7919757) candidates=15839514 lookups=29512670
+  N profile (min,max): (-2,0):2368608 (-2,1):506278 (-1,0):7717973 (-1,1):10493308 (-1,2):506278 (0,1):7717973 (0,2):2368608
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=35 odd: P=2827624 (canonical 706906, found with repeats 706906) boundary(-1,1)=1062868
+  P profile (min,max): (-1,0):882378 (-1,1):1062868 (0,1):882378
+  mismatched pairs m: 2:824208 4:1222884 6:672000 8:106324 10:2208
+  P by min(ones,zeros): 2:480 3:476 4:15120 5:13900 6:110472 7:90864 8:276364 9:191076 10:365252 11:231108 12:366432 13:223828 14:308748 15:199372 16:237564 17:196568
+  P by number of runs: 4:60 5:840 6:60 7:4472 8:3132 9:34392 10:3560 11:101840 12:26040 13:281432 14:24004 15:468624 16:41728 17:599272 18:23352 19:542368 20:13184 21:368152 22:5428 23:187488 24:2248 25:71128 26:824 27:19576 28:252 29:3688 30:64 31:400 32:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=0.6s scan=1.1s sort+check=0.0s  peak_rss=71 MiB
+  build n=36: G_c=837978 (P_c=706906 pal_c=131072) insertions=30874114 unique canonical N=17830715 Ibits=22 Rbits=13 passes=2
+n=36 even: N=71322858 (canonical 17830715) candidates=35661430 lookups=65154616
+  N profile (min,max): (-2,0):5463982 (-2,1):1170344 (-1,0):17277863 (-1,1):23498480 (-1,2):1170344 (0,1):17277863 (0,2):5463982
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=37 odd: P=5902220 (canonical 1475555, found with repeats 1475555) boundary(-1,1)=2282076
+  P profile (min,max): (-1,0):1810072 (-1,1):2282076 (0,1):1810072
+  mismatched pairs m: 2:1653008 4:2499644 6:1466648 8:274020 10:8896 12:4
+  P by min(ones,zeros): 2:544 3:540 4:19372 5:17932 6:161584 7:135524 8:460136 9:326476 10:673396 11:435436 12:737668 13:457492 14:676148 15:423500 16:546384 17:395956 18:434132
+  P by number of runs: 4:64 5:960 6:64 7:5432 8:3816 9:45128 10:4364 11:143352 12:37024 13:435352 14:35356 15:798064 16:72656 17:1151352 18:43868 19:1188344 20:28848 21:936888 22:12112 23:566496 24:5396 25:263112 26:2248 27:92352 28:824 29:23768 30:252 31:4216 32:64 33:432 34:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=1.3s scan=2.7s sort+check=0.1s  peak_rss=128 MiB
+  build n=38: G_c=1737699 (P_c=1475555 pal_c=262144) insertions=67508117 unique canonical N=39704712 Ibits=24 Rbits=13 passes=2
+n=38 even: N=158818846 (canonical 39704712) candidates=79409424 lookups=142479025
+  N profile (min,max): (-2,0):12447114 (-2,1):2646042 (-1,0):38345561 (-1,1):51941412 (-1,2):2646042 (0,1):38345561 (0,2):12447114
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=39 odd: P=12222116 (canonical 3055529, found with repeats 3055529) boundary(-1,1)=4834916
+  P profile (min,max): (-1,0):3693600 (-1,1):4834916 (0,1):3693600
+  mismatched pairs m: 2:3312040 4:5076748 6:3132864 8:669788 10:30612 12:64
+  P by min(ones,zeros): 2:612 3:608 4:24460 5:22776 6:231016 7:196972 8:743140 9:539692 10:1198560 11:789896 12:1424176 13:898896 14:1416372 15:881960 16:1222832 17:819528 18:980532 19:830088
+  P by number of runs: 4:68 5:1088 6:68 7:6520 8:4592 9:58192 10:5280 11:197208 12:51412 13:652752 14:50592 15:1304128 16:121172 17:2094728 18:78528 19:2427432 20:59416 21:2182928 22:25776 23:1527608 24:11984 25:840400 26:5384 27:359960 28:2248 29:117768 30:824 31:28488 32:252 33:4776 34:64 35:464 36:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=2.8s scan=5.9s sort+check=0.2s  peak_rss=317 MiB
+  build n=40: G_c=3579817 (P_c=3055529 pal_c=524288) insertions=146248209 unique canonical N=87560550 Ibits=25 Rbits=14 passes=2
+n=40 even: N=350242198 (canonical 87560550) candidates=175121100 lookups=309062244
+  N profile (min,max): (-2,0):28040126 (-2,1):5870368 (-1,0):84439745 (-1,1):113541720 (-1,2):5870368 (0,1):84439745 (0,2):28040126
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=41 odd: P=25140996 (canonical 6285249, found with repeats 6285249) boundary(-1,1)=10130940
+  P profile (min,max): (-1,0):7505028 (-1,1):10130940 (0,1):7505028
+  mismatched pairs m: 2:6631916 4:10263232 6:6581976 8:1569436 10:93992 12:444
+  P by min(ones,zeros): 2:684 3:680 4:30488 5:28528 6:323748 7:279904 8:1168408 9:866448 10:2068820 11:1385788 12:2650160 13:1701764 14:2846516 15:1783412 16:2640172 17:1701788 18:2203436 19:1649632 20:1810620
+  P by number of runs: 4:72 5:1224 6:72 7:7744 8:5468 9:73896 10:6304 11:265960 12:70004 13:952784 14:70584 15:2058064 16:194840 17:3641200 18:134340 19:4679216 20:117068 21:4729192 22:51920 23:3762088 24:25440 25:2391976 26:11864 27:1211128 28:5384 29:482224 30:2248 31:147904 32:824 33:33768 34:252 35:5368 36:64 37:496 38:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=6.2s scan=13.7s sort+check=0.4s  peak_rss=565 MiB
+  build n=42: G_c=7333825 (P_c=6285249 pal_c=1048576) insertions=314305899 unique canonical N=191461061 Ibits=26 Rbits=15 passes=2
+n=42 even: N=765844242 (canonical 191461061) candidates=382922122 lookups=665798133
+  N profile (min,max): (-2,0):62544040 (-2,1):12813496 (-1,0):184639717 (-1,1):245849736 (-1,2):12813496 (0,1):184639717 (0,2):62544040
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=43 odd: P=51429900 (canonical 12857475, found with repeats 12857475) boundary(-1,1)=21035416
+  P profile (min,max): (-1,0):15197242 (-1,1):21035416 (0,1):15197242
+  mismatched pairs m: 2:13273944 4:20679944 6:13654032 8:3555200 10:264560 12:2220
+  P by min(ones,zeros): 2:760 3:756 4:37564 5:35300 6:445684 7:389944 8:1793836 9:1355436 10:3474744 11:2361532 12:4774236 13:3114184 14:5509644 15:3491144 16:5489244 17:3486168 18:4843908 19:3351492 20:4014072 21:3460252
+  P by number of runs: 4:76 5:1368 6:76 7:9112 8:6448 9:92576 10:7452 11:352464 12:93620 13:1358752 14:96368 15:3152016 16:303692 17:6088944 18:221152 19:8589096 20:220724 21:9642544 22:101276 23:8595120 24:51660 25:6204944 26:24716 27:3626832 28:11860 29:1704120 30:5384 31:634624 32:2248 33:183320 34:824 35:39640 36:252 37:5992 38:64 39:528 40:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=13.0s scan=33.3s sort+check=0.9s  peak_rss=1079 MiB
+TOTAL S1 violations: 0; other check violations: 0
+      128.42 real        82.62 user         0.90 sys
+          1130905600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               69377  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 183  voluntary context switches
+              135074  involuntary context switches
+        509088952343  instructions retired
+        218828010392  cycles elapsed
+           638830008  peak memory footprint
+exit=0
+Sun Nov 22 11:43:58 UTC 2026

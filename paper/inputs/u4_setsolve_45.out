@@ -1,0 +1,35 @@
+Sun Nov 22 12:02:13 UTC 2026
+setsolve L0=45 L1=45 balanced_only=0 H=8 slice=0/1
+read 12857475 canonical P words of length 43
+  build n=44: G_c=14954627 (P_c=12857475 pal_c=2097152) insertions=670861063 unique canonical N=415541612 Ibits=27 Rbits=16 passes=8
+n=44 even: N=1662166446 (canonical 415541612) candidates=831083224 lookups=1425856960
+  N profile (min,max): (-2,0):138280244 (-2,1):27580162 (-1,0):401199405 (-1,1):528046824 (-1,2):27580162 (0,1):401199405 (0,2):138280244
+  S2B violations (N with |d_k|>=2): 0; S4-direct violations (N reaching +-3 or both +-2): 0
+L=45 odd: P=104730072 (canonical 26182518, found with repeats 26182518) boundary(-1,1)=43351840
+  P profile (min,max): (-1,0):30689116 (-1,1):43351840 (0,1):30689116
+  mismatched pairs m: 2:26560844 4:41572076 6:28052692 8:7838568 10:696580 12:9312
+  P by min(ones,zeros): 2:840 3:836 4:45804 5:43200 6:603864 7:533780 8:2696104 9:2071876 10:5695244 11:3921992 12:8359224 13:5527640 14:10310432 15:6618296 16:11004856 17:6979868 18:10334120 19:6837960 20:8858052 21:6811760 22:7474324
+  P by number of runs: 4:80 5:1520 6:80 7:10632 8:7540 9:114584 10:8720 11:459944 12:123296 13:1898456 14:129080 15:4703504 16:460908 17:9848344 18:351916 19:15120344 20:400196 21:18673088 22:191240 23:18440216 24:103304 25:14903384 26:48608 27:9881208 28:24656 29:5354672 30:11860 31:2349512 32:5384 33:822440 34:2248 35:224608 36:824 37:46136 38:252 39:6648 40:64 41:560 42:16
+  S1 violations (P with some |d_j|>=2): 0; S2A violations (P with d_k!=0): 0; S3 parity violations: 0
+  cpu: build=53.6s scan=70.9s sort+check=1.6s  peak_rss=1718 MiB
+TOTAL S1 violations: 0; other check violations: 0
+      174.13 real       125.03 user         1.25 sys
+          1801633792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              110323  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1144  voluntary context switches
+              192469  involuntary context switches
+        966229557904  instructions retired
+        336570299349  cycles elapsed
+          1699497592  peak memory footprint
+exit=0
+Sun Nov 22 12:05:07 UTC 2026

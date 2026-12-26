@@ -1,0 +1,2303 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "python_box",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no_losing_words_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no_losing_words_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "length4_losing_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "no_losing_words_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "length7_losing_set",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "core_losing",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "core_profile",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "core_mismatches",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "core_replies",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w0000011",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w000011_replies",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w001100011",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "l9_orbit",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w0010100100001",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w0010010000011",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "w000100100000101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "opt_line",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dual_solver_words",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_even_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_companion_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_upper_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_share_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "band_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_weight_odd_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_parity_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "upper_bound_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "share_bound_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "recurrence_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "shell_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "telescope_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_majority",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_weight4_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_weight4_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_weight4_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_weight4_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_weight4_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "control_endpoint",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "control_tight_cores",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "control_one_sided",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "control_parity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_overlap_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_odd_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_clean_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fig_census_agrees",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_even18_majority",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_local_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_census_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_vs_fig_L39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_clean_L45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_L45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_vs_local_n16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_even_n44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "setsolve_odd_complete",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_vs_census_L25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_local_vs_fig_L9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_local_vs_fig_L11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_local_vs_fig_L13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_local_vs_fig_L15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_local_vs_fig_L17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_miss_fit",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "boundary_monotone",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sibling_prefix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sibling_fail",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sibling_again",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sibling_again_flat",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_lowwt5_63.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_lowwt6_63.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_runs5_127.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_runs6_127.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_runs7_71.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "subgame_runs8_51.out",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lookahead_growth",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "census_table": "$7$ & $4$ & $4$ & $4$ & $40$ & $0$ & $0.0$ & --- & $2$ \\\\\n$9$ & $24$ & $16$ & $8$ & $140$ & $0$ & $0.0$ & $4$ & $2$ \\\\\n$11$ & $84$ & $36$ & $16$ & $504$ & $0$ & $0.0$ & $4$ & $4$ \\\\\n$13$ & $256$ & $88$ & $32$ & $1848$ & $12$ & $4.7$ & $8$ & $4$ \\\\\n$15$ & $708$ & $196$ & $64$ & $6864$ & $68$ & $9.6$ & $16$ & $4$ \\\\\n\\midrule\n$17$ & $1848$ & $432$ & $128$ & $25{,}740$ & $264$ & $14.3$ & $24$ & $6$ \\\\\n\\midrule\n$19$ & $4616$ & $920$ & $256$ & $97{,}240$ & $852$ & $18.5$ & $32$ & $6$ \\\\\n$21$ & $11{,}128$ & $1896$ & $512$ & $369{,}512$ & $2468$ & $22.2$ & $40$ & $6$ \\\\\n$23$ & $26{,}060$ & $3804$ & $1024$ & $1{,}410{,}864$ & $6644$ & $25.5$ & $48$ & $8$ \\\\\n$25$ & $59{,}488$ & $7368$ & $2048$ & $5{,}408{,}312$ & $16{,}880$ & $28.4$ & $56$ & $8$ \\\\\n$27$ & $132{,}912$ & $13{,}936$$^{\\dagger}$ & $4096$ & $20{,}801{,}200$ & $41{,}000$ & $30.8$ & $64$ & $8$ \\\\\n$29$ & $291{,}560$ & $25{,}736$$^{\\dagger}$ & $8192$ & $80{,}233{,}200$ & $96{,}112$ & $33.0$ & $72$ & $10$ \\\\\n$31$ & $629{,}628$ & $46{,}508$$^{\\dagger}$ & $16{,}384$ & $310{,}235{,}040$ & $218{,}924$ & $34.8$ & --- & $10$ \\\\\n$33$ & $1{,}341{,}836$ & $82{,}580$$^{\\dagger}$ & $32{,}768$ & $1.21 \\times 10^{9}$ & $487{,}104$ & $36.3$ & --- & $10$ \\\\\n$35$ & $2{,}827{,}624$ & $143{,}952$$^{\\dagger}$ & $65{,}536$ & $4.67 \\times 10^{9}$ & $1{,}062{,}868$ & $37.6$ & --- & $10$ \\\\\n$37$ & $5{,}902{,}220$ & $246{,}972$$^{\\dagger}$ & $131{,}072$ & $1.82 \\times 10^{10}$ & $2{,}282{,}076$ & $38.7$ & --- & $12$ \\\\\n$39$ & $12{,}222{,}116$ & $417{,}676$$^{\\dagger}$ & $262{,}144$ & $7.07 \\times 10^{10}$ & $4{,}834{,}916$ & $39.6$ & --- & $12$ \\\\\n$41$ & $25{,}140{,}996$ & $696{,}764$$^{\\dagger}$ & $524{,}288$ & $2.76 \\times 10^{11}$ & $10{,}130{,}940$ & $40.3$ & --- & $12$ \\\\\n$43$ & $51{,}429{,}900$ & $1{,}147{,}908$$^{\\dagger}$ & $1{,}048{,}576$ & $1.08 \\times 10^{12}$ & $21{,}035{,}416$ & $40.9$ & --- & $12$ \\\\\n$45$ & $104{,}730{,}072$ & $1{,}870{,}272$$^{\\dagger}$ & $2{,}097{,}152$ & $4.21 \\times 10^{12}$ & $43{,}351{,}840$ & $41.4$ & --- & $12$ \\\\"
+  },
+  "values": {
+    "bdry_ext": {
+      "auxiliary": false,
+      "key": "bdry_ext",
+      "note": "Boundary words at L = 45",
+      "ratio": null,
+      "raw": "43351840",
+      "tex": "43{,}351{,}840",
+      "word": null
+    },
+    "bdry_first": {
+      "auxiliary": false,
+      "key": "bdry_first",
+      "note": "Boundary words at L = 13",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bdry_first_L": {
+      "auxiliary": false,
+      "key": "bdry_first_L",
+      "note": "First odd L with a boundary word",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "bdry_local": {
+      "auxiliary": false,
+      "key": "bdry_local",
+      "note": "Boundary words at L = 17",
+      "ratio": null,
+      "raw": "264",
+      "tex": "264",
+      "word": "two hundred sixty-four"
+    },
+    "core_moves": {
+      "auxiliary": false,
+      "key": "core_moves",
+      "note": "Distinct first moves from 0010001",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "cross_lmax": {
+      "auxiliary": false,
+      "key": "cross_lmax",
+      "note": "Largest length of the dual-solver cross-check",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "cross_words": {
+      "auxiliary": false,
+      "key": "cross_words",
+      "note": "Words cross-checked by both solvers",
+      "ratio": null,
+      "raw": "16380",
+      "tex": "16{,}380",
+      "word": "sixteen thousand three hundred eighty"
+    },
+    "ctrl_end_count": {
+      "auxiliary": false,
+      "key": "ctrl_end_count",
+      "note": "Out-of-band losing words of length 7 under endpoint moves",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "ctrl_end_first": {
+      "auxiliary": false,
+      "key": "ctrl_end_first",
+      "note": "First such word",
+      "ratio": null,
+      "raw": "0000101",
+      "tex": "0000101",
+      "word": null
+    },
+    "ctrl_two_sided": {
+      "auxiliary": false,
+      "key": "ctrl_two_sided",
+      "note": "Losing words of length 13 touching both -1 and +1",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "cum_p_ext": {
+      "auxiliary": false,
+      "key": "cum_p_ext",
+      "note": "Losing words over all odd L = 7 to 45",
+      "ratio": null,
+      "raw": "204753080",
+      "tex": "204{,}753{,}080",
+      "word": null
+    },
+    "even_ext_max": {
+      "auxiliary": false,
+      "key": "even_ext_max",
+      "note": "Largest even length in set solver",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "even_major_hi": {
+      "auxiliary": false,
+      "key": "even_major_hi",
+      "note": "Largest even L of the local census",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "even_major_lo": {
+      "auxiliary": false,
+      "key": "even_major_lo",
+      "note": "First even L with P(L) > N(L)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "fig_lmax": {
+      "auxiliary": false,
+      "key": "fig_lmax",
+      "note": "Largest L of the archived C table",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "la_first": {
+      "auxiliary": false,
+      "key": "la_first",
+      "note": "First L where the lookahead rule fails",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "la_last": {
+      "auxiliary": false,
+      "key": "la_last",
+      "note": "Last L of the lookahead log",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "la_list": {
+      "auxiliary": false,
+      "key": "la_list",
+      "note": "Lookahead failures at L = 11 to 19",
+      "ratio": null,
+      "raw": "8, 88, 568, 2564, 9980",
+      "tex": "$8$, $88$, $568$, $2564$, $9980$",
+      "word": null
+    },
+    "lmax_ext": {
+      "auxiliary": false,
+      "key": "lmax_ext",
+      "note": "Largest odd length of the external census",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "lmax_local": {
+      "auxiliary": false,
+      "key": "lmax_local",
+      "note": "Largest length of the local census",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "n_even18": {
+      "auxiliary": false,
+      "key": "n_even18",
+      "note": "Archived even census N(18)",
+      "ratio": null,
+      "raw": "26186",
+      "tex": "26{,}186",
+      "word": "twenty-six thousand one hundred eighty-six"
+    },
+    "n_even_first": {
+      "auxiliary": false,
+      "key": "n_even_first",
+      "note": "N(8)",
+      "ratio": null,
+      "raw": "118",
+      "tex": "118",
+      "word": "one hundred eighteen"
+    },
+    "nm_fit_hi_k": {
+      "auxiliary": false,
+      "key": "nm_fit_hi_k",
+      "note": "k at the last logged length",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "nm_fit_lo": {
+      "auxiliary": false,
+      "key": "nm_fit_lo",
+      "note": "First length on the near-miss line",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "nm_fit_lo_k": {
+      "auxiliary": false,
+      "key": "nm_fit_lo_k",
+      "note": "k at the first fitted length",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "nm_hi": {
+      "auxiliary": false,
+      "key": "nm_hi",
+      "note": "Last near-miss length in the log",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "nm_icpt_k": {
+      "auxiliary": false,
+      "key": "nm_icpt_k",
+      "note": "Intercept of the near-miss line in k",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "nm_icpt_l": {
+      "auxiliary": false,
+      "key": "nm_icpt_l",
+      "note": "Intercept of the near-miss line in L",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "nm_list": {
+      "auxiliary": false,
+      "key": "nm_list",
+      "note": "One-move near-miss counts for L = 9 to 29",
+      "ratio": null,
+      "raw": "4, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72",
+      "tex": "$4$, $4$, $8$, $16$, $24$, $32$, $40$, $48$, $56$, $64$, $72$",
+      "word": null
+    },
+    "nm_lo": {
+      "auxiliary": false,
+      "key": "nm_lo",
+      "note": "First near-miss length",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "nm_local_hi": {
+      "auxiliary": false,
+      "key": "nm_local_hi",
+      "note": "Largest locally replayed near-miss L",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "nm_slope_k": {
+      "auxiliary": false,
+      "key": "nm_slope_k",
+      "note": "Slope of the near-miss line in k",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "nm_slope_l": {
+      "auxiliary": false,
+      "key": "nm_slope_l",
+      "note": "Slope of the near-miss line in L",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "odd_words_lean": {
+      "auxiliary": false,
+      "key": "odd_words_lean",
+      "note": "Odd words of length at most 15",
+      "ratio": null,
+      "raw": "43690",
+      "tex": "43{,}690",
+      "word": "forty-three thousand six hundred ninety"
+    },
+    "opt_moves": {
+      "auxiliary": false,
+      "key": "opt_moves",
+      "note": "Moves in optimal play from 000100100000101",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "p7": {
+      "auxiliary": false,
+      "key": "p7",
+      "note": "Number of losing words of length 7",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "p_bdry_first": {
+      "auxiliary": false,
+      "key": "p_bdry_first",
+      "note": "P(13)",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "p_even18": {
+      "auxiliary": false,
+      "key": "p_even18",
+      "note": "Archived even census P(18)",
+      "ratio": null,
+      "raw": "235446",
+      "tex": "235{,}446",
+      "word": "two hundred thirty-five thousand four hundred forty-six"
+    },
+    "p_even_first": {
+      "auxiliary": false,
+      "key": "p_even_first",
+      "note": "P(8)",
+      "ratio": null,
+      "raw": "122",
+      "tex": "122",
+      "word": "one hundred twenty-two"
+    },
+    "p_ext": {
+      "auxiliary": false,
+      "key": "p_ext",
+      "note": "P(45)",
+      "ratio": null,
+      "raw": "104730072",
+      "tex": "104{,}730{,}072",
+      "word": null
+    },
+    "p_local": {
+      "auxiliary": false,
+      "key": "p_local",
+      "note": "P(17)",
+      "ratio": null,
+      "raw": "1848",
+      "tex": "1848",
+      "word": "one thousand eight hundred forty-eight"
+    },
+    "q_census_hi": {
+      "auxiliary": false,
+      "key": "q_census_hi",
+      "note": "Largest L of the NumPy census",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "ratio_ext": {
+      "auxiliary": false,
+      "key": "ratio_ext",
+      "note": "P(45) / 2^23",
+      "ratio": null,
+      "raw": "12.48",
+      "tex": "12.48",
+      "word": null
+    },
+    "ratio_ext_exp": {
+      "auxiliary": false,
+      "key": "ratio_ext_exp",
+      "note": "Exponent 23 = k + 1 at L = 45",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "share_ext": {
+      "auxiliary": false,
+      "key": "share_ext",
+      "note": "Boundary share at L = 45 (percent)",
+      "ratio": null,
+      "raw": "41.4",
+      "tex": "41.4",
+      "word": null
+    },
+    "share_first": {
+      "auxiliary": false,
+      "key": "share_first",
+      "note": "Boundary share at L = 13 (percent)",
+      "ratio": null,
+      "raw": "4.7",
+      "tex": "4.7",
+      "word": null
+    },
+    "share_local": {
+      "auxiliary": false,
+      "key": "share_local",
+      "note": "Boundary share at L = 17 (percent)",
+      "ratio": null,
+      "raw": "14.3",
+      "tex": "14.3",
+      "word": null
+    },
+    "sib_again_lo": {
+      "auxiliary": false,
+      "key": "sib_again_lo",
+      "note": "First L of the second failure",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "sib_again_obs": {
+      "auxiliary": false,
+      "key": "sib_again_obs",
+      "note": "Observed maximum at 41",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "sib_again_pred": {
+      "auxiliary": false,
+      "key": "sib_again_pred",
+      "note": "Predicted maximum at 41",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "sib_back_hi": {
+      "auxiliary": false,
+      "key": "sib_back_hi",
+      "note": "Last L where it holds again",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "sib_back_hi_n": {
+      "auxiliary": false,
+      "key": "sib_back_hi_n",
+      "note": "Words reaching the predicted maximum at L = 39",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "sib_back_lo": {
+      "auxiliary": false,
+      "key": "sib_back_lo",
+      "note": "First L where it holds again",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    },
+    "sib_back_lo_n": {
+      "auxiliary": false,
+      "key": "sib_back_lo_n",
+      "note": "Words reaching the predicted maximum at L = 37",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "sib_fail": {
+      "auxiliary": false,
+      "key": "sib_fail",
+      "note": "First failure of the sibling law",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "sib_hold_hi": {
+      "auxiliary": false,
+      "key": "sib_hold_hi",
+      "note": "Last L of the initial run",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "sib_obs": {
+      "auxiliary": false,
+      "key": "sib_obs",
+      "note": "Observed maximum at L = 35",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "sib_pred": {
+      "auxiliary": false,
+      "key": "sib_pred",
+      "note": "Predicted maximum at L = 35",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "sub_run0": {
+      "auxiliary": false,
+      "key": "sub_run0",
+      "note": "Run cap of a few-run subgame",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "sub_run0_L": {
+      "auxiliary": false,
+      "key": "sub_run0_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "127",
+      "tex": "127",
+      "word": "one hundred twenty-seven"
+    },
+    "sub_run1": {
+      "auxiliary": false,
+      "key": "sub_run1",
+      "note": "Run cap of a few-run subgame",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "sub_run1_L": {
+      "auxiliary": false,
+      "key": "sub_run1_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "77",
+      "tex": "77",
+      "word": "seventy-seven"
+    },
+    "sub_run2": {
+      "auxiliary": false,
+      "key": "sub_run2",
+      "note": "Run cap of a few-run subgame",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "sub_run2_L": {
+      "auxiliary": false,
+      "key": "sub_run2_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "51",
+      "tex": "51",
+      "word": "fifty-one"
+    },
+    "sub_run3": {
+      "auxiliary": true,
+      "key": "sub_run3",
+      "note": "Run cap of a few-run subgame",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "sub_run3_L": {
+      "auxiliary": true,
+      "key": "sub_run3_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "sub_wt0": {
+      "auxiliary": false,
+      "key": "sub_wt0",
+      "note": "Weight cap of a low-weight subgame",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "sub_wt0_L": {
+      "auxiliary": false,
+      "key": "sub_wt0_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "63",
+      "tex": "63",
+      "word": "sixty-three"
+    },
+    "sub_wt1": {
+      "auxiliary": false,
+      "key": "sub_wt1",
+      "note": "Weight cap of a low-weight subgame",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "sub_wt1_L": {
+      "auxiliary": false,
+      "key": "sub_wt1_L",
+      "note": "Largest odd L of that subgame",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "tab_lo": {
+      "auxiliary": true,
+      "key": "tab_lo",
+      "note": "First row of Table 1",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "words_lean": {
+      "auxiliary": true,
+      "key": "words_lean",
+      "note": "Words of lengths 1 to 15",
+      "ratio": null,
+      "raw": "65534",
+      "tex": "65{,}534",
+      "word": "sixty-five thousand five hundred thirty-four"
+    },
+    "words_local": {
+      "auxiliary": false,
+      "key": "words_local",
+      "note": "Words solved by the local census",
+      "ratio": null,
+      "raw": "262142",
+      "tex": "262{,}142",
+      "word": "two hundred sixty-two thousand one hundred forty-two"
+    }
+  }
+}

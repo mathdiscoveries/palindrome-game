@@ -1,0 +1,152 @@
+L=1  words 2  palindromes 2  losing P(L) 0  winning 0
+L=2  words 4  palindromes 2  losing P(L) 0  winning 2
+L=3  words 8  palindromes 4  losing P(L) 0  winning 4
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): 
+  boundary class (-1,1): 0, share 0.000
+  Q(L) = 0; P(L) = 2 P(L-2) + Q(L): OK
+  strip lemma: 0 words a v a checked, 0 differ
+L=4  words 16  palindromes 4  losing P(L) 2  winning 10
+  half-weight (even): non-palindromes with |d_k| >= 2: 2, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 0 words, of them winning: 0
+  strip lemma: 4 words a v a checked, 0 differ
+L=5  words 32  palindromes 8  losing P(L) 0  winning 24
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): 
+  boundary class (-1,1): 0, share 0.000
+  Q(L) = 0; P(L) = 2 P(L-2) + Q(L): OK
+  strip lemma: 8 words a v a checked, 0 differ
+L=6  words 64  palindromes 8  losing P(L) 22  winning 34
+  half-weight (even): non-palindromes with |d_k| >= 2: 14, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 2 words, of them winning: 0
+  strip lemma: 24 words a v a checked, 0 differ
+L=7  words 128  palindromes 16  losing P(L) 4  winning 108
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 2, (0,1): 2
+  boundary class (-1,1): 0, share 0.000
+  Q(L) = 4; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 2 (YE01 formula 2*floor((L+1)/6) = 2)
+  strip lemma: 48 words a v a checked, 0 differ
+  shell theorem: 4 words X c X^R checked, 0 winning
+L=8  words 256  palindromes 16  losing P(L) 122  winning 118
+  half-weight (even): non-palindromes with |d_k| >= 2: 74, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 20 words, of them winning: 0
+  strip lemma: 112 words a v a checked, 0 differ
+L=9  words 512  palindromes 32  losing P(L) 24  winning 456
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 12, (0,1): 12
+  boundary class (-1,1): 0, share 0.000
+  Q(L) = 16; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 2 (YE01 formula 2*floor((L+1)/6) = 2)
+  strip lemma: 224 words a v a checked, 0 differ
+  shell theorem: 8 words X c X^R checked, 0 winning
+L=10  words 1024  palindromes 32  losing P(L) 606  winning 386
+  half-weight (even): non-palindromes with |d_k| >= 2: 352, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 134 words, of them winning: 0
+  strip lemma: 480 words a v a checked, 0 differ
+L=11  words 2048  palindromes 64  losing P(L) 84  winning 1900
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 42, (0,1): 42
+  boundary class (-1,1): 0, share 0.000
+  Q(L) = 36; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 4 (YE01 formula 2*floor((L+1)/6) = 4)
+  strip lemma: 960 words a v a checked, 0 differ
+  shell theorem: 16 words X c X^R checked, 0 winning
+L=12  words 4096  palindromes 64  losing P(L) 2854  winning 1178
+  half-weight (even): non-palindromes with |d_k| >= 2: 1588, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 758 words, of them winning: 0
+  strip lemma: 1984 words a v a checked, 0 differ
+L=13  words 8192  palindromes 128  losing P(L) 256  winning 7808
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 122, (-1,1): 12, (0,1): 122
+  boundary class (-1,1): 12, share 0.047
+  Q(L) = 88; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 4 (YE01 formula 2*floor((L+1)/6) = 4)
+  strip lemma: 3968 words a v a checked, 0 differ
+  shell theorem: 32 words X c X^R checked, 0 winning
+L=14  words 16384  palindromes 128  losing P(L) 12810  winning 3446
+  half-weight (even): non-palindromes with |d_k| >= 2: 6946, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 3912 words, of them winning: 0
+  strip lemma: 8064 words a v a checked, 0 differ
+L=15  words 32768  palindromes 256  losing P(L) 708  winning 31804
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 320, (-1,1): 68, (0,1): 320
+  boundary class (-1,1): 68, share 0.096
+  Q(L) = 196; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 4 (YE01 formula 2*floor((L+1)/6) = 4)
+  strip lemma: 16128 words a v a checked, 0 differ
+  shell theorem: 64 words X c X^R checked, 0 winning
+L=16  words 65536  palindromes 256  losing P(L) 55610  winning 9670
+  half-weight (even): non-palindromes with |d_k| >= 2: 29786, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 19074 words, of them winning: 0
+  strip lemma: 32512 words a v a checked, 0 differ
+L=17  words 131072  palindromes 512  losing P(L) 1848  winning 128712
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 792, (-1,1): 264, (0,1): 792
+  boundary class (-1,1): 264, share 0.143
+  Q(L) = 432; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 6 (YE01 formula 2*floor((L+1)/6) = 6)
+  strip lemma: 65024 words a v a checked, 0 differ
+  shell theorem: 128 words X c X^R checked, 0 winning
+L=18  words 262144  palindromes 512  losing P(L) 235446  winning 26186
+  half-weight (even): non-palindromes with |d_k| >= 2: 126008, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 89490 words, of them winning: 0
+  strip lemma: 130560 words a v a checked, 0 differ
+L=19  words 524288  palindromes 1024  losing P(L) 4616  winning 518648
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 1882, (-1,1): 852, (0,1): 1882
+  boundary class (-1,1): 852, share 0.185
+  Q(L) = 920; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 6 (YE01 formula 2*floor((L+1)/6) = 6)
+  strip lemma: 261120 words a v a checked, 0 differ
+  shell theorem: 256 words X c X^R checked, 0 winning
+L=20  words 1048576  palindromes 1024  losing P(L) 978770  winning 68782
+  half-weight (even): non-palindromes with |d_k| >= 2: 527900, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 408384 words, of them winning: 0
+  strip lemma: 523264 words a v a checked, 0 differ
+L=21  words 2097152  palindromes 2048  losing P(L) 11128  winning 2083976
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 4330, (-1,1): 2468, (0,1): 4330
+  boundary class (-1,1): 2468, share 0.222
+  Q(L) = 1896; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 6 (YE01 formula 2*floor((L+1)/6) = 6)
+  strip lemma: 1046528 words a v a checked, 0 differ
+  shell theorem: 512 words X c X^R checked, 0 winning
+L=22  words 4194304  palindromes 2048  losing P(L) 4016458  winning 175798
+  half-weight (even): non-palindromes with |d_k| >= 2: 2195580, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 1825094 words, of them winning: 0
+  strip lemma: 2095104 words a v a checked, 0 differ
+L=23  words 8388608  palindromes 4096  losing P(L) 26060  winning 8358452
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 9708, (-1,1): 6644, (0,1): 9708
+  boundary class (-1,1): 6644, share 0.255
+  Q(L) = 3804; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 8 (YE01 formula 2*floor((L+1)/6) = 8)
+  strip lemma: 4190208 words a v a checked, 0 differ
+  shell theorem: 1024 words X c X^R checked, 0 winning
+L=24  words 16777216  palindromes 4096  losing P(L) 16334534  winning 438586
+  half-weight (even): non-palindromes with |d_k| >= 2: 9080772, of them winning: 0
+  even companion: profile reaches +-3 or both +-2: 8024510 words, of them winning: 0
+  strip lemma: 8384512 words a v a checked, 0 differ
+L=25  words 33554432  palindromes 8192  losing P(L) 59488  winning 33486752
+  claim (YE02): losing words with some |d_j| >= 2: 0
+  half-weight (odd): losing words with d_k != 0: 0
+  profile classes (lowest, highest d_j): (-1,0): 21304, (-1,1): 16880, (0,1): 21304
+  boundary class (-1,1): 16880, share 0.284
+  Q(L) = 7368; P(L) = 2 P(L-2) + Q(L): OK
+  most mismatched mirror pairs in a losing word: 8 (YE01 formula 2*floor((L+1)/6) = 8)
+  strip lemma: 16769024 words a v a checked, 0 differ
+  shell theorem: 2048 words X c X^R checked, 0 winning
+odd P(L), L = 3..25: 0, 0, 4, 24, 84, 256, 708, 1848, 4616, 11128, 26060, 59488
+done in 123 s
