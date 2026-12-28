@@ -114,6 +114,25 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Neighbouring result on word subtraction games removing suffixes from a prescribed subtraction set; abstract and Scholar snippet read in prior-work logging, the full text was not read."
+  - title: "Mutually Abelian-Bordered Binary Words"
+    authors:
+      - "Anuran Maity"
+      - "K. V. Krishna"
+    id: "arXiv:2509.20773"
+    type: paper
+    location: "https://arxiv.org/abs/2509.20773"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A Finite Automaton Approach to Combinatorial Games"
+    authors:
+      - "Kai Liang"
+    id: "arXiv:2608.13273"
+    type: paper
+    location: "https://arxiv.org/abs/2608.13273"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
