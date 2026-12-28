@@ -977,6 +977,16 @@
     },
     {
       "detail": "",
+      "name": "census_even20_22_majority",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_threshold_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
       "name": "setsolve_clean_L7",
       "ok": true
     },

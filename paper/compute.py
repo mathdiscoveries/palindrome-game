@@ -1,10 +1,11 @@
-"""Hermetic exact computation for the palindrome deletion game (Draft 4).
+"""Hermetic exact computation for the palindrome deletion game (Draft 5).
 
-Every number the manuscript prints outside the Lean-pinned statements is
-derived here and emitted through `Emitter`; nothing is read
-from the manuscript. The script uses only the Python standard library and
-reads only the declared archived logs of external computations in
-`inputs/`:
+The numbers for 1 <= L <= 2 * K_LOCAL + 1 are recomputed here and those
+of the external runs are derived from their archived logs; both are emitted
+through `Emitter`, and nothing is read from the manuscript. The terms of
+OEIS A362368 quoted in Section 6 are not computed here. The script uses
+only the Python standard library and reads only the declared archived
+logs of external computations in `inputs/`:
 
 * `census.out`: an independent NumPy census of every word of length
   L <= 25 (counts, profile classes and structural checks);
@@ -514,9 +515,10 @@ def run_census(e, log):
                 if lo <= -3 or hi >= 3 or (lo <= -2 and hi >= 2):
                     rec['ec'] += 1
                     rec['ec_win'] += not lose[x]
-        # Theorem 2: a v a has the status of v, for every v.
-        if L >= 3:
-            pal2, lose2 = dp[L - 2]
+        # Theorem 2: a v a has the status of v, for every v. At L = 2 the
+        # inner word is empty: a palindrome, neither winning nor losing.
+        if L >= 2:
+            pal2, lose2 = dp[L - 2] if L > 2 else ([1], [0])
             for v in range(1 << (L - 2)):
                 for a in (0, 1):
                     x = (a << (L - 1)) | (v << 1) | a
@@ -661,6 +663,9 @@ def run_external(e, dp, stats, near, log):
     e.check('fig_census_agrees', agree)
     e.emit('fig_lmax', max(fig), note='Largest L of the archived C table')
     e.check('census_even18_majority', census[18]['P'] > census[18]['N'])
+    e.check('census_even20_22_majority',
+            all(census[L]['P'] > census[L]['N'] for L in (20, 22)))
+    e.check('even_threshold_k12', 6 * comb(24, 12) < 4 ** 12 - 2 ** 12)
     e.emit('p_even18', census[18]['P'], note='Archived even census P(18)')
     e.emit('n_even18', census[18]['N'], note='Archived even census N(18)')
 
